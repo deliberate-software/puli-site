@@ -362,6 +362,9 @@
 .q-pricing { box-sizing: border-box; min-height: calc(100svh - var(--menu-h) + 2px); display: flex; flex-direction: column; justify-content: center; }
 .q-pricing > .q-wrap { width: 100%; }
 .q-pricing .q-head { margin-bottom: 40px; }  /* a little closer to the plans, so the whole section fits a laptop screen */
+.q-pricing .q-head { max-width: none; }
+.q-pricing .q-lede { max-width: 66.667%; }  /* two thirds of the column, for the longer lede (Alan, Dec 3); the whole width on a phone */
+@media (max-width: 760px) { .q-pricing .q-lede { max-width: none; } }
 .q-plans { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px; }
 .q-plan__head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding-bottom: 16px; border-bottom: 1px solid var(--ink); }
 .q-plan__head h3 { font-family: var(--sans); font-size: 22px; font-weight: 500; letter-spacing: -0.01em; }
