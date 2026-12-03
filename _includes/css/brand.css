@@ -284,7 +284,10 @@
 .q-hero__head { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: 24px 64px; align-items: end; }
 .q-hero__title { grid-column: 1 / -1; text-align: center; font-family: var(--serif); font-weight: 300; font-size: clamp(44px, 5.4vw, 72px); line-height: 1; letter-spacing: -0.03em; text-wrap: balance; }
 .q-hero__aside { grid-column: 1 / -1; }
-.q-hero__sub { margin: 0 auto; text-align: center; max-width: 46em; font-size: 19px; line-height: 1.5; color: var(--muted); }
+.q-hero__sub { margin: 0 auto; text-align: center; max-width: 58em; font-size: 19px; line-height: 1.5; color: var(--muted); }
+/* Two lines on a wide screen, broken after "the way." (Alan, Dec 2); narrower, it wraps where it falls. */
+.q-hero__sub strong { font-weight: 550; }
+@media (max-width: 1160px) { .q-hero__break { display: none; } }
 
 .q-shot { margin: 48px 0 0; }
 .q-shot img { display: block; width: 100%; height: auto; border-radius: 1.3% / 2.1%;
@@ -330,6 +333,7 @@
 
 /* Pricing fills one screen under the menu bar, its heading and both plans together (Alan, Nov 19); taller content
    simply grows it. */
+.q-section--teal .q-pen__stand-in { --glass: color-mix(in srgb, var(--ink) 5%, transparent); }  /* a stand-in on dark teal: see-through, not cream */
 .q-pricing { box-sizing: border-box; min-height: calc(100svh - var(--menu-h) + 2px); display: flex; flex-direction: column; justify-content: center; }
 .q-pricing > .q-wrap { width: 100%; }
 .q-pricing .q-head { margin-bottom: 40px; }  /* a little closer to the plans, so the whole section fits a laptop screen */
@@ -349,7 +353,9 @@
 .q-founder { padding: 96px 0; }
 /* A full screen to itself (Alan, Nov 25): at least the window's height under the menu bar, the note centered in it, so
    the download section's icon never creeps up into view under it. */
-.is-puli .q-founder { min-height: calc(100svh - var(--menu-h)); display: flex; flex-direction: column; justify-content: center; }
+/* About, opened from the menu, fills the rest of the screen and 2px more (Alan, Dec 2): a heading jumped to stops 80px
+   down (scroll-padding-top, in site.css), so no light teal shows beneath it, and its poppies still show. */
+.is-puli .q-founder { box-sizing: border-box; min-height: calc(100svh - 80px + 2px); display: flex; flex-direction: column; justify-content: center; }
 .is-puli .q-founder > .q-founder__inner { width: 100%; }
 .q-founder__inner { max-width: 860px; }
 .q-founder__quote { margin: 28px 0 0; }
@@ -470,7 +476,7 @@
 .is-puli .waitlist__bar .field__row input::placeholder { color: #5C5D61; }
 .is-puli .waitlist__bar .button { white-space: nowrap; flex: none; min-height: 42px; }
 .is-puli .waitlist__bar .waitlist__note { max-width: 500px; font-size: 13px; line-height: 1.45; color: #C3D3CF; }
-.is-puli .waitlist__bar .waitlist__note a { color: #FBF8F3; }
+.is-puli .waitlist__bar .waitlist__note a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }  /* the Policy link: the note's color, underlined (Alan, Dec 2) */
 .is-puli .waitlist__bar :focus-visible { outline-color: #FBF8F3; }
 /* Stacked where the row won't fit (Alan, Nov 26: the note was squeezed to a word a line): the line, then the field and
    button, always on one line, the field taking what's left, then the note. */

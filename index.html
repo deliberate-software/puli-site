@@ -30,7 +30,7 @@ body_class: is-puli
     <div class="q-hero__head">
       <h1 class="q-hero__title" id="q-title">Herd your thoughts.</h1>
       <div class="q-hero__aside">
-        <p class="q-hero__sub">Your notes about the people you work with, the projects you work on, and the promises made&nbsp;along&nbsp;the&nbsp;way, filed for you, in the privacy of your own&nbsp;Mac. For&nbsp;free.&nbsp;Forever.</p>
+        <p class="q-hero__sub">Your notes about the people you work with, the projects you work on, and the promises made&nbsp;along&nbsp;the&nbsp;way.<br class="q-hero__break"> Organized as you write. Ready when you need&nbsp;them. In the privacy of your own&nbsp;Mac. <strong>For&nbsp;free.&nbsp;Forever.</strong></p>
       </div>
     </div>
 
@@ -109,7 +109,7 @@ body_class: is-puli
       <article class="q-pen">
         <div class="q-pen__copy">
           <p class="q-pen__kicker">Promises</p>
-          <h3 class="q-pen__title">Every one in one place.</h3>
+          <h3 class="q-pen__title">Every task in one place.</h3>
           <p>Start a line with <span class="q-code">[]</span>, and it’s a task. Give it a due date and a priority, and Puli gathers every task from every note into one list, so nothing wanders off.</p>
         </div>
         {% include pen-shot.html name="promises" label="the Tasks list" alt="Puli’s Tasks list: your tasks and promises others made to you, with priorities and due dates." shot="the free Tasks list, sorted by priority, from Fernwood: your tasks and promises others made to you, with priorities and due dates." %}
@@ -118,16 +118,89 @@ body_class: is-puli
   </div>
 </section>
 
-<section class="q-section q-section--teal q-pricing" id="free" aria-labelledby="pricing-heading">
-  <img class="q-ewe q-ewe--lower q-ewe--lying" src="{{ '/assets/images/puli/pack/pack-lying.avif' | relative_url }}" alt="" width="300" height="201" aria-hidden="true" loading="lazy">
-  {%- comment -%} grass at either end of the lying sheep, pinned to the border; its middle open (Alan, Nov 19) {%- endcomment %}
-  <img class="q-tuft-at" src="{{ '/assets/images/puli/meadow/grass-flat-2.avif' | relative_url }}" alt="" width="167" height="95" style="--f: -0.107; --tw: 42px; --b: 0px" aria-hidden="true" loading="lazy">
-  <img class="q-tuft-at q-tuft-at--flip" src="{{ '/assets/images/puli/meadow/grass-flat-5.avif' | relative_url }}" alt="" width="158" height="85" style="--f: 0.001; --tw: 46px; --b: 0px" aria-hidden="true" loading="lazy">
-  <img class="q-tuft-at q-tuft-at--flip" src="{{ '/assets/images/puli/meadow/grass-flat-2.avif' | relative_url }}" alt="" width="167" height="95" style="--f: 1.0; --tw: 44px; --b: 0px" aria-hidden="true" loading="lazy">
-  <img class="q-tuft-at" src="{{ '/assets/images/puli/meadow/grass-flat-5.avif' | relative_url }}" alt="" width="158" height="85" style="--f: 1.013; --tw: 40px; --b: 0px" aria-hidden="true" loading="lazy">
+<section class="q-section q-section--teal q-lessons" id="lessons" aria-labelledby="lessons-heading">
+  {%- comment -%} Foliage in the left margin (Alan, Dec 2): poppies, with grass at either side {%- endcomment %}
+  {% include poppy.html n=2 set="meadow" side="left" w=130 %}
+  <img class="q-tuft-at q-tuft-at--left" src="{{ '/assets/images/puli/meadow/grass-flat-1.avif' | relative_url }}" alt="" width="180" height="86" style="--f: 0.15; --tw: 46px; --b: 0px" aria-hidden="true" loading="lazy">
+  <img class="q-tuft-at q-tuft-at--left q-tuft-at--flip" src="{{ '/assets/images/puli/meadow/grass-flat-10.avif' | relative_url }}" alt="" width="128" height="126" style="--f: 0.88; --tw: 40px; --b: 0px" aria-hidden="true" loading="lazy">
+  {%- comment -%} Puli in a play bow in the right margin (Alan, Dec 2), with grass at her front paws, under her, and at her back feet {%- endcomment %}
+  <img class="q-ewe q-ewe--lower" src="{{ '/assets/images/puli/pack/pack-bow.avif' | relative_url }}" alt="" width="480" height="382" aria-hidden="true" loading="lazy">
+  <img class="q-tuft-at" src="{{ '/assets/images/puli/meadow/grass-flat-2.avif' | relative_url }}" alt="" width="167" height="95" style="--f: 0.06; --tw: 44px; --b: 0px" aria-hidden="true" loading="lazy">
+  <img class="q-tuft-at q-tuft-at--flip" src="{{ '/assets/images/puli/meadow/grass-flat-5.avif' | relative_url }}" alt="" width="158" height="85" style="--f: 0.5; --tw: 36px; --b: 0px" aria-hidden="true" loading="lazy">
+  <img class="q-tuft-at" src="{{ '/assets/images/puli/meadow/grass-flat-1.avif' | relative_url }}" alt="" width="180" height="86" style="--f: 0.94; --tw: 42px; --b: 0px" aria-hidden="true" loading="lazy">
   <div class="q-wrap">
     <header class="q-head">
-      <p class="q-caps q-caps--body"><span class="q-num">03</span>Pricing</p>
+      <p class="q-caps q-caps--body"><span class="q-num">03</span>Lessons</p>
+      <h2 class="q-h2" id="lessons-heading">Lessons teach Puli new&nbsp;tricks.</h2>
+    </header>
+    {%- comment -%} Section 03 (Alan, Dec 2): a row for each lesson, as in How Puli Works, each with its screenshot from How
+      Lessons Work. Suggestions isn't here. {%- endcomment %}
+    <div class="q-pens" aria-label="The lessons">
+      <article class="q-pen">
+        <div class="q-pen__copy">
+          <p class="q-pen__kicker">Today</p>
+          <h3 class="q-pen__title">Walk into every meeting prepared.</h3>
+          <p>See your day beside your notes: your meetings, from your Mac’s calendar, and what’s due. Click a meeting to see who’s coming and what you wrote last time. Then click Take Notes, and the note starts with everyone tagged.</p>
+        </div>
+        {% include lesson-shot.html name="today" alt="Today beside a meeting note: the day’s schedule, with the 1:1 chosen, and the top tasks due, by priority." %}
+      </article>
+      <article class="q-pen">
+        <div class="q-pen__copy">
+          <p class="q-pen__kicker">Triage</p>
+          <h3 class="q-pen__title">Know who’s on the hook for what.</h3>
+          <p>Group your tasks by owner to see what each person promised you, or by project to see what each one is waiting on. Narrow the list to what’s past due, or due this week.</p>
+        </div>
+        {% include lesson-shot.html name="triage" alt="The Tasks list grouped by owner: your own tasks, then the promises others made to you." %}
+      </article>
+      <article class="q-pen">
+        <div class="q-pen__copy">
+          <p class="q-pen__kicker">Progress</p>
+          <h3 class="q-pen__title">Track where every project stands.</h3>
+          <p>Give your projects stages, like To do, Doing, and Done, and each one becomes a card on a board. Drag a card to move it along. Click it to see the project’s people, notes, and open tasks.</p>
+        </div>
+        {% include lesson-shot.html name="progress" alt="The Projects board: projects in To do, In progress, In review, and Done, each with its people and open tasks." %}
+      </article>
+      <article class="q-pen">
+        <div class="q-pen__copy">
+          <p class="q-pen__kicker">Explore</p>
+          <h3 class="q-pen__title">See the bigger picture.</h3>
+          <p>The Graph draws every person, group, and project in your notes, sized by how often they come up. The more notes two share, the closer they sit. Click one to see who and what it’s tied to most.</p>
+        </div>
+        {% include lesson-shot.html name="explore" alt="The Graph: the journal’s people, orgs, and projects, joined by the notes they share." %}
+      </article>
+      <article class="q-pen">
+        <div class="q-pen__copy">
+          <p class="q-pen__kicker">Themes</p>
+          <h3 class="q-pen__title">Make each journal feel like home.</h3>
+          <p>Give each journal its own colors, from five light themes and five dark, so you know at a glance which journal you’re in.</p>
+        </div>
+        {% include lesson-shot.html name="themes" alt="One note in six themes: Cream, Frost, and Sage, and beneath each, its dark partner, Graphite, Ink, and Pine." width="2122" height="947" %}
+      </article>
+      <article class="q-pen">
+        <div class="q-pen__copy">
+          <p class="q-pen__kicker">Typography</p>
+          <h3 class="q-pen__title">Make every word a pleasure to read.</h3>
+          <p>Give each journal its own fonts, from ten pairings of headings and text: serif, sans, mono, even handwriting. Then choose how far apart your lines are, and how wide your note is in Focus.</p>
+        </div>
+        {% include lesson-shot.html name="typography" alt="One note in four typefaces: Editorial, Book, Modern, and Writer." width="2122" height="1400" %}
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="q-section q-section--pasture q-pricing" id="free" aria-labelledby="pricing-heading">
+  {% include poppy.html n=3 set="meadow" side="left" w=120 %}
+  {% include poppy.html n=5 set="meadow" side="right" w=140 %}
+  <div class="q-tufts" aria-hidden="true">
+    <img src="{{ '/assets/images/puli/meadow/grass-flat-1.avif' | relative_url }}" alt="" style="left: max(60px, 4%); width: 110px" loading="lazy">
+    <img src="{{ '/assets/images/puli/meadow/grass-flat-5.avif' | relative_url }}" alt="" style="left: 22%; width: 88px" loading="lazy">
+    <img src="{{ '/assets/images/puli/meadow/grass-flat-10.avif' | relative_url }}" alt="" style="left: 46%; width: 62px" loading="lazy">
+    <img src="{{ '/assets/images/puli/meadow/grass-flat-2.avif' | relative_url }}" alt="" style="left: 68%; width: 96px" loading="lazy">
+    <img src="{{ '/assets/images/puli/meadow/grass-flat-4.avif' | relative_url }}" alt="" style="left: 90%; width: 70px" loading="lazy">
+  </div>
+  <div class="q-wrap">
+    <header class="q-head">
+      <p class="q-caps q-caps--body"><span class="q-num">04</span>Pricing</p>
       <h2 class="q-h2" id="pricing-heading">Free. Forever.</h2>
       <p class="q-lede">Taking notes and capturing tasks are always free. You can teach Puli new tricks by purchasing lessons.</p>
     </header>
@@ -153,7 +226,6 @@ body_class: is-puli
           <li><strong>Triage</strong> Know who’s on the hook for what</li>
           <li><strong>Progress</strong> Track where every project stands</li>
           <li><strong>Explore</strong> See the bigger picture</li>
-          <li><strong>Suggestions</strong> Let Puli do the tagging</li>
           <li><strong>Themes</strong> Make each journal feel like home</li>
           <li><strong>Typography</strong> Make every word a pleasure to read</li>
         </ul>
@@ -163,19 +235,16 @@ body_class: is-puli
   </div>
 </section>
 
-<section class="q-section q-section--pasture" id="beliefs" aria-labelledby="beliefs-heading">
-  {% include poppy.html n=3 set="meadow" side="left" w=120 %}
-  {% include poppy.html n=5 set="meadow" side="right" w=140 %}
-  <div class="q-tufts" aria-hidden="true">
-    <img src="{{ '/assets/images/puli/meadow/grass-flat-1.avif' | relative_url }}" alt="" style="left: max(60px, 4%); width: 110px" loading="lazy">
-    <img src="{{ '/assets/images/puli/meadow/grass-flat-5.avif' | relative_url }}" alt="" style="left: 22%; width: 88px" loading="lazy">
-    <img src="{{ '/assets/images/puli/meadow/grass-flat-10.avif' | relative_url }}" alt="" style="left: 46%; width: 62px" loading="lazy">
-    <img src="{{ '/assets/images/puli/meadow/grass-flat-2.avif' | relative_url }}" alt="" style="left: 68%; width: 96px" loading="lazy">
-    <img src="{{ '/assets/images/puli/meadow/grass-flat-4.avif' | relative_url }}" alt="" style="left: 90%; width: 70px" loading="lazy">
-  </div>
+<section class="q-section q-section--teal" id="beliefs" aria-labelledby="beliefs-heading">
+  <img class="q-ewe q-ewe--lower q-ewe--lying" src="{{ '/assets/images/puli/pack/pack-lying.avif' | relative_url }}" alt="" width="300" height="201" aria-hidden="true" loading="lazy">
+  {%- comment -%} grass at either end of the lying sheep, pinned to the border; its middle open (Alan, Nov 19) {%- endcomment %}
+  <img class="q-tuft-at" src="{{ '/assets/images/puli/meadow/grass-flat-2.avif' | relative_url }}" alt="" width="167" height="95" style="--f: -0.107; --tw: 42px; --b: 0px" aria-hidden="true" loading="lazy">
+  <img class="q-tuft-at q-tuft-at--flip" src="{{ '/assets/images/puli/meadow/grass-flat-5.avif' | relative_url }}" alt="" width="158" height="85" style="--f: 0.001; --tw: 46px; --b: 0px" aria-hidden="true" loading="lazy">
+  <img class="q-tuft-at q-tuft-at--flip" src="{{ '/assets/images/puli/meadow/grass-flat-2.avif' | relative_url }}" alt="" width="167" height="95" style="--f: 1.0; --tw: 44px; --b: 0px" aria-hidden="true" loading="lazy">
+  <img class="q-tuft-at" src="{{ '/assets/images/puli/meadow/grass-flat-5.avif' | relative_url }}" alt="" width="158" height="85" style="--f: 1.013; --tw: 40px; --b: 0px" aria-hidden="true" loading="lazy">
   <div class="q-wrap">
     <header class="q-head q-head--wide">
-      <p class="q-caps q-caps--body"><span class="q-num">04</span>Promises</p>
+      <p class="q-caps q-caps--body"><span class="q-num">05</span>Promises</p>
       <h2 class="q-h2" id="beliefs-heading">Three promises.</h2>
     </header>
     <div class="q-cols">
@@ -195,7 +264,7 @@ body_class: is-puli
   </div>
 </section>
 
-<section class="q-section q-section--teal" id="questions" aria-labelledby="questions-heading">
+<section class="q-section q-section--pasture" id="questions" aria-labelledby="questions-heading">
   <img class="q-ewe q-ewe--left q-ewe--low q-ewe--lower q-ewe--lowest q-ewe--running" src="{{ '/assets/images/puli/pack/pack-running.avif' | relative_url }}" alt="" width="300" height="166" aria-hidden="true" loading="lazy">
   {%- comment -%} a wall of short grass along the border, a little longer than the sheep (Alan, Nov 19) {%- endcomment %}
   <img class="q-tuft-at q-tuft-at--left q-tuft-at--flip" src="{{ '/assets/images/puli/meadow/grass-flat-5.avif' | relative_url }}" alt="" width="158" height="85" style="--f: -0.04; --tw: 44px; --b: 0px" aria-hidden="true" loading="lazy">
@@ -211,7 +280,7 @@ body_class: is-puli
   <img class="q-tuft-at q-tuft-at--left q-tuft-at--flip" src="{{ '/assets/images/puli/meadow/grass-flat-1.avif' | relative_url }}" alt="" width="180" height="86" style="--f: 1; --tw: 46px; --b: 0px" aria-hidden="true" loading="lazy">
   <div class="q-wrap q-faq">
     <header class="q-head">
-      <p class="q-caps q-caps--body"><span class="q-num">05</span>Questions</p>
+      <p class="q-caps q-caps--body"><span class="q-num">06</span>Questions</p>
       <h2 class="q-h2" id="questions-heading">Questions?</h2>
       <p class="q-lede">Still curious? <a href="mailto:{{ site.email }}">Ask us.</a></p>
     </header>
@@ -246,9 +315,10 @@ body_class: is-puli
   </div>
 </section>
 
-<section class="q-founder q-section--pasture" id="about" aria-labelledby="about-heading">
+<section class="q-founder q-section--teal" id="about" aria-labelledby="about-heading">
+  {% include poppy.html n=4 set="meadow" side="right" w=150 %}
   <div class="q-wrap q-founder__inner">
-    <h2 class="q-caps q-caps--body" id="about-heading"><span class="q-num">06</span>About</h2>
+    <h2 class="q-caps q-caps--body" id="about-heading"><span class="q-num">07</span>About</h2>
     <blockquote class="q-founder__quote">
       <p>After a decade of managing people and many years of recorded meetings, I realized I didn’t need to capture more information. And I didn’t need transcripts of everything that was said. What I needed was a place to capture my thoughts and surface them again when relevant.</p>
       <p>I built Puli to herd thoughts into all the right places, so relevant context arrives just in time, right where it’s needed.</p>
@@ -317,7 +387,7 @@ body_class: is-puli
             <button class="button button--inverse" type="submit">Keep me posted</button>
           </div>
         </div>
-        <p class="waitlist__note">Only Puli news, now and then.<br>We believe in privacy. See our policy below.</p>
+        <p class="waitlist__note">Only Puli news, now and then.<br>We believe in your privacy. See our <a href="{{ '/privacy/' | relative_url }}">Policy</a>.</p>
       </form>
     </div>
   </div>

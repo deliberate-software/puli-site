@@ -350,14 +350,15 @@ main:has(> .waitlist:last-child) + .site-footer { border-top: 0; }
   font-weight: 600; font-size: 10px; line-height: 1; letter-spacing: 0.3em; text-transform: uppercase;
   color: var(--muted); padding-left: 1px;  /* the M's stem under the D's */
 }
-.footer__links { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
-/* The copyright ends the main row; the trademarks run beneath it, from the left. */
-.footer__copyright { margin: 0; font-size: 12px; text-align: right; }
-.footer__trademarks { grid-column: 1 / -1; margin: 0; font-size: 11px; text-align: left; text-wrap: pretty; }
+.footer__links { grid-column: 2 / -1; display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 20px; }
+/* Two rows (Alan, Dec 2): the name at the left and the menu at the right; beneath them, the trademarks at the left and
+   the copyright at the right. */
+.footer__copyright { grid-row: 2; grid-column: 3; margin: 0; font-size: 12px; text-align: right; white-space: nowrap; }
+.footer__trademarks { grid-row: 2; grid-column: 1 / 3; margin: 0; font-size: 11px; text-align: left; text-wrap: pretty; }
 .footer__trademarks a { text-decoration: underline; text-underline-offset: 2px; }  /* the Trademarks link, as a link (Nov 19) */
 @media (max-width: 720px) {
   .footer { grid-template-columns: minmax(0, 1fr); align-items: start; }
   .footer__links { justify-content: flex-start; }
-  .footer__copyright { text-align: left; }
+  .footer__links, .footer__copyright, .footer__trademarks { grid-column: 1; grid-row: auto; text-align: left; }
 }
 
