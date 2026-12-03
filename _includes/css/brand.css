@@ -553,6 +553,16 @@
   left: calc(var(--cx) - var(--w) / 2 + var(--w) * var(--f) - var(--tws) / 2); }
 #questions .q-tuft-at--flip { transform: scaleX(-1); }
 @media (max-width: 1559px) { #questions { padding-bottom: 196px; } }
+/* Pricing's walking Puli (Alan, Dec 2), 175px, between the margin's other dogs and Questions' running one, with her
+   wall of grass a little bigger too: centered in the margin where it's wide enough, otherwise 12px in from the window's edge. */
+@media (min-width: 1380px) {
+  #free .q-ewe, #free .q-tuft-at, #free .q-ewe-shadow { --w: 175px; --cx: max(calc(var(--w) / 2 + 12px), calc(var(--gutter) / 2)); right: auto; }
+  #free .q-ewe { left: calc(var(--cx) - var(--w) / 2); }
+  #free .q-ewe-shadow { width: calc(var(--w) * 0.78); left: calc(var(--cx) - var(--w) / 2 + var(--w) * 0.08); }  /* under her paws, tail to nose */
+  #free .q-tuft-at { --k: 1.1; left: calc(var(--cx) - var(--w) / 2 + var(--w) * var(--f) - var(--tws) / 2); }
+}
+/* Where she's pushed toward the window's edge, under the Free list's foot, the section leaves her room (as for Questions). */
+@media (min-width: 1380px) and (max-width: 1499px) { #free { padding-bottom: 140px; } }
 
 @media (prefers-reduced-motion: reduce) {
   .q-link span, .q-faq__list summary::after { transition: none; }

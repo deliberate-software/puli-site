@@ -28,6 +28,8 @@ markdown: kramdown
 # _layouts/redirect.html, which keeps the #section a link named. GitHub Pages runs this plugin (Nov 24).
 plugins:
   - jekyll-redirect-from
+  # /sitemap.xml, every page but those marked `sitemap: false` and the redirects; robots.txt points to it (Dec 2).
+  - jekyll-sitemap
 
 # Every page is Puli's: its menu bar, colors, and type (assets/css/puli.css).
 defaults:
