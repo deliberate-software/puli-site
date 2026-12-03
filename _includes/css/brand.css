@@ -363,8 +363,11 @@
 .q-pricing > .q-wrap { width: 100%; }
 .q-pricing .q-head { margin-bottom: 40px; }  /* a little closer to the plans, so the whole section fits a laptop screen */
 .q-pricing .q-head { max-width: none; }
-.q-pricing .q-lede { max-width: 66.667%; }  /* two thirds of the column, for the longer lede (Alan, Dec 3); the whole width on a phone */
-@media (max-width: 760px) { .q-pricing .q-lede { max-width: none; } }
+/* Room enough for the whole section on one laptop screen, the walking Puli and her poppies at its foot (Alan, Dec 3):
+   less above, and the plans' rows a little closer. */
+.q-pricing { padding-top: 72px; }
+.q-pricing .q-plan li { padding: 8px 0; }
+.q-pricing .q-lede { max-width: none; }  /* the whole column, for the longer lede (Alan, Dec 3) */
 .q-plans { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px; }
 .q-plan__head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding-bottom: 16px; border-bottom: 1px solid var(--ink); }
 .q-plan__head h3 { font-family: var(--sans); font-size: 22px; font-weight: 500; letter-spacing: -0.01em; }
@@ -554,7 +557,7 @@
   #free .q-tuft-at { --k: 1.1; left: calc(var(--cx) - var(--w) / 2 + var(--w) * var(--f) - var(--tws) / 2); }
 }
 /* Where she's pushed toward the window's edge, under the Free list's foot, the section leaves her room (as for Questions). */
-@media (min-width: 1380px) and (max-width: 1499px) { #free { padding-bottom: 140px; } }
+@media (min-width: 1380px) and (max-width: 1499px) { #free { padding-bottom: 96px; } }
 
 @media (prefers-reduced-motion: reduce) {
   .q-link span, .q-faq__list summary::after { transition: none; }
