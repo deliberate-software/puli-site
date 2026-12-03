@@ -19,7 +19,7 @@ Puli is named for a Hungarian herding dog with a corded coat. Say it POO-lee. A 
 Every section has one job. If a line fits none of them, cut it.
 
 1. **The hero.** Headline: "Herd your thoughts." Subhead: "Your notes about the people you work with, the projects you work on, and the promises made along the way. Organized as you write. Ready when you need them. In the privacy of your own Mac. Free forever." Then a "Join the beta" button and a real screenshot of the app.
-2. **Why Puli.** "Thoughts are fleeting. Write them down." Transcripts only capture what was said; a note captures what you thought. "Preferably somewhere with good recall." A note about Dana and the Q3 launch belongs to both.
+2. **Why Puli.** "Thoughts are fleeting. Write them down." Transcripts only capture what was said; a note captures what you thought. "Keep them in context, not folders." A note about Dana and the Q3 launch belongs to both.
 3. **How Puli Works.** "Just start writing. Puli takes it from there." The three pillars:
    - **People:** everyone you talk to has a page.
    - **Projects:** every project keeps its own thread.
