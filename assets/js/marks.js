@@ -34,7 +34,7 @@
 
 // Screenshots: clicking one shows it enlarged, letterboxed. Click again or press Escape to close.
 // Guide shots are links to their image (without dialog support, the link just opens it). Home page shots are images
-// marked data-full (and data-full-dark), naming the full-size file to show, so the page itself can load a smaller copy
+// marked data-full, naming the full-size file to show, so the page itself can load a smaller copy
 // and the big one loads only when asked for. Those images take keyboard focus, and Return or Space opens them too.
 (function () {
   "use strict";
@@ -49,7 +49,6 @@
   view.appendChild(big);
   document.body.appendChild(view);
   view.addEventListener("click", function () { view.close(); });
-  var dark = window.matchMedia("(prefers-color-scheme: dark)");
 
   function open(img, src) {
     big.src = src;
@@ -67,7 +66,7 @@
     link.addEventListener("click", function (event) {
       var img = link.querySelector("img");
       event.preventDefault();
-      open(img, img.currentSrc || img.src);   // the light or dark shot, whichever the page is showing
+      open(img, img.currentSrc || img.src);
     });
   });
 
@@ -76,7 +75,7 @@
     img.tabIndex = 0;
     img.setAttribute("role", "button");
     img.setAttribute("aria-label", "Enlarge: " + img.alt);
-    function show() { open(img, (dark.matches && img.dataset.fullDark) || img.dataset.full); }
+    function show() { open(img, img.dataset.full); }
     img.addEventListener("click", show);
     img.addEventListener("keydown", function (event) {
       if (event.key === "Enter" || event.key === " ") { event.preventDefault(); show(); }

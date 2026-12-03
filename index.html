@@ -7,8 +7,8 @@ body_class: is-puli
 {%- comment -%}
   The home page, in the Quiet Instrument direction. BRAND.md sets out its sections, top to bottom; Alan sets the copy
   line by line. If a line fits no section, cut it. The three pillars are How Puli Works (People, Projects, Promises).
-  The hero shows the screenshot at /assets/images/puli/hero.png (about 2400px wide), and hero-dark.png in dark
-  mode; capture both at the same window size. (The typed stand-in note is gone: Alan, Nov 20.)
+  The hero shows the screenshot at /assets/images/puli/hero.png (about 2400px wide). The site is light only (Alan,
+  Dec 3). (The typed stand-in note is gone: Alan, Nov 20.)
   What the screenshot shows (Alan, Nov 18): meeting notes in the editor; the calendar and contextual
   information in the context pane; and the sidebar, though maybe not the notes list.
 {%- endcomment -%}
@@ -30,7 +30,9 @@ body_class: is-puli
     <div class="q-hero__head">
       <h1 class="q-hero__title" id="q-title">Herd your thoughts.</h1>
       <div class="q-hero__aside">
-        <p class="q-hero__sub">Your notes about the people you work with, the projects you work on, and the promises made&nbsp;along&nbsp;the&nbsp;way.<br class="q-hero__break"> Organized as you write. Ready when you need&nbsp;them. In the privacy of your own&nbsp;Mac. <strong>For&nbsp;free.&nbsp;Forever.</strong></p>
+        <p class="q-hero__sub">Your notes about the people you work with, the projects you work on, and the promises made&nbsp;along&nbsp;the&nbsp;way.<br class="q-hero__break"> Organized as you write. Ready when you need&nbsp;them. In the privacy of your own&nbsp;Mac. <strong>Free&nbsp;forever.</strong></p>
+        {%- comment -%} Join the beta (Alan, Dec 3): down to the sign-up in the closing meadow, the cursor in its field. {%- endcomment %}
+        <p class="q-hero__actions"><a class="nav__cta q-hero__cta" href="{{ '/' | relative_url }}#join">Join the beta</a></p>
       </div>
     </div>
 
@@ -38,10 +40,8 @@ body_class: is-puli
       smaller windows. The hero is the first thing anyone sees, so it loads ahead of everything else. Click it to see it
       enlarged, at full size (data-full; see marks.js). {%- endcomment %}
     <figure class="q-shot"><picture>
-      <source srcset="{{ '/assets/images/puli/hero-dark-1200.avif' | relative_url }} 1200w, {{ '/assets/images/puli/hero-dark.avif' | relative_url }} 2122w" sizes="(min-width: 1100px) 1000px, 92vw" type="image/avif" media="(prefers-color-scheme: dark)">
-      <source srcset="{{ '/assets/images/puli/hero-dark.png' | relative_url }}" media="(prefers-color-scheme: dark)">
       <source srcset="{{ '/assets/images/puli/hero-1200.avif' | relative_url }} 1200w, {{ '/assets/images/puli/hero.avif' | relative_url }} 2122w" sizes="(min-width: 1100px) 1000px, 92vw" type="image/avif">
-      <img src="{{ '/assets/images/puli/hero.png' | relative_url }}" width="2122" height="1404" fetchpriority="high" data-full="{{ '/assets/images/puli/hero.avif' | relative_url }}" data-full-dark="{{ '/assets/images/puli/hero-dark.avif' | relative_url }}" alt="Puli on a Mac: a 1:1 note with Maya Chen, with her page open beside it.">
+      <img src="{{ '/assets/images/puli/hero.png' | relative_url }}" width="2122" height="1404" fetchpriority="high" data-full="{{ '/assets/images/puli/hero.avif' | relative_url }}" alt="Puli on a Mac: a 1:1 note with Maya Chen, with her page open beside it.">
     </picture></figure>
   </div>
 </section>
@@ -123,11 +123,12 @@ body_class: is-puli
   {% include poppy.html n=2 set="meadow" side="left" w=130 %}
   <img class="q-tuft-at q-tuft-at--left" src="{{ '/assets/images/puli/meadow/grass-flat-1.avif' | relative_url }}" alt="" width="180" height="86" style="--f: 0.15; --tw: 46px; --b: 0px" aria-hidden="true" loading="lazy">
   <img class="q-tuft-at q-tuft-at--left q-tuft-at--flip" src="{{ '/assets/images/puli/meadow/grass-flat-10.avif' | relative_url }}" alt="" width="128" height="126" style="--f: 0.88; --tw: 40px; --b: 0px" aria-hidden="true" loading="lazy">
-  {%- comment -%} Puli in a play bow in the right margin (Alan, Dec 2), with grass at her front paws, under her, and at her back feet {%- endcomment %}
-  <img class="q-ewe q-ewe--lower" src="{{ '/assets/images/puli/pack/pack-bow.avif' | relative_url }}" alt="" width="480" height="382" aria-hidden="true" loading="lazy">
-  <img class="q-tuft-at" src="{{ '/assets/images/puli/meadow/grass-flat-2.avif' | relative_url }}" alt="" width="167" height="95" style="--f: 0.06; --tw: 44px; --b: 0px" aria-hidden="true" loading="lazy">
-  <img class="q-tuft-at q-tuft-at--flip" src="{{ '/assets/images/puli/meadow/grass-flat-5.avif' | relative_url }}" alt="" width="158" height="85" style="--f: 0.5; --tw: 36px; --b: 0px" aria-hidden="true" loading="lazy">
-  <img class="q-tuft-at" src="{{ '/assets/images/puli/meadow/grass-flat-1.avif' | relative_url }}" alt="" width="180" height="86" style="--f: 0.94; --tw: 42px; --b: 0px" aria-hidden="true" loading="lazy">
+  {%- comment -%} Puli begging in the right margin, facing into the page (Alan, Dec 3), as she does for a treat in the
+    closing meadow, narrower (--k), so she's about as tall as the others, with grass at either paw and between them (Alan, Dec 3) {%- endcomment %}
+  <img class="q-ewe q-ewe--lower q-ewe--flip" src="{{ '/assets/images/puli/tricks/puli-begging.avif' | relative_url }}" alt="" width="334" height="550" style="--k: 0.75" aria-hidden="true" loading="lazy">
+  <img class="q-tuft-at q-tuft-at--flip" src="{{ '/assets/images/puli/meadow/grass-flat-5.avif' | relative_url }}" alt="" width="158" height="85" style="--k: 0.75; --f: 0.9; --tw: 40px; --b: 0px" aria-hidden="true" loading="lazy">
+  <img class="q-tuft-at" src="{{ '/assets/images/puli/meadow/grass-flat-1.avif' | relative_url }}" alt="" width="180" height="86" style="--k: 0.75; --f: 0.08; --tw: 40px; --b: 0px" aria-hidden="true" loading="lazy">
+  <img class="q-tuft-at" src="{{ '/assets/images/puli/meadow/grass-flat-2.avif' | relative_url }}" alt="" width="167" height="95" style="--k: 0.75; --f: 0.5; --tw: 34px; --b: 0px" aria-hidden="true" loading="lazy">
   <div class="q-wrap">
     <header class="q-head">
       <p class="q-caps q-caps--body"><span class="q-num">03</span>Lessons</p>
@@ -319,10 +320,37 @@ body_class: is-puli
   </div>
 </section>
 
-<section class="q-founder q-section--teal" id="about" aria-labelledby="about-heading">
-  {% include poppy.html n=4 set="meadow" side="right" w=150 %}
+<section class="q-section q-section--teal q-proof" id="proof" aria-labelledby="proof-heading">
+  {%- comment -%} Puli in a play bow in the right margin (Alan, Dec 2; moved from 03 and a fifth larger, --k, Dec 3), with grass at her front paws, under her, and at her back feet {%- endcomment %}
+  <img class="q-ewe q-ewe--lower" src="{{ '/assets/images/puli/pack/pack-bow.avif' | relative_url }}" alt="" width="480" height="382" style="--k: 1.2" aria-hidden="true" loading="lazy">
+  <img class="q-tuft-at" src="{{ '/assets/images/puli/meadow/grass-flat-2.avif' | relative_url }}" alt="" width="167" height="95" style="--k: 1.2; --f: 0.06; --tw: 44px; --b: 0px" aria-hidden="true" loading="lazy">
+  <img class="q-tuft-at q-tuft-at--flip" src="{{ '/assets/images/puli/meadow/grass-flat-5.avif' | relative_url }}" alt="" width="158" height="85" style="--k: 1.2; --f: 0.5; --tw: 36px; --b: 0px" aria-hidden="true" loading="lazy">
+  <img class="q-tuft-at" src="{{ '/assets/images/puli/meadow/grass-flat-1.avif' | relative_url }}" alt="" width="180" height="86" style="--k: 1.2; --f: 0.94; --tw: 42px; --b: 0px" aria-hidden="true" loading="lazy">
+  <div class="q-wrap">
+    <header class="q-head q-head--wide">
+      <p class="q-caps q-caps--body"><span class="q-num">07</span>Proof</p>
+      <h2 class="q-h2" id="proof-heading">Who’s a good dog?</h2>
+    </header>
+    {%- comment -%} Section 06 (Alan, Dec 3): the testers' words, each on a cream card, two to a row; the big opening mark
+      is drawn by the card, so each quote is written without its own marks. Beside them, a card in the app icon's teal asks the reader
+      to join the beta and say what they think. {%- endcomment %}
+    <div class="q-quotes">
+      <figure class="q-quote">
+        <blockquote><p>I need this. This is amazing! I can’t wait to use it at work!</p></blockquote>
+        <figcaption><span class="q-quote__name">Adolfo von Zastrow</span> <span class="q-quote__role">Principal Engineer, Cisco</span></figcaption>
+      </figure>
+      <div class="q-invite">
+        <h3 class="q-invite__title">Your turn.</h3>
+        <p>Join the beta. Take Puli for a walk with one of our sample journals. Or better yet, import your own data and watch Puli get to work. Then let us know what you think.</p>
+        <p class="q-invite__actions"><a class="nav__cta q-hero__cta" href="{{ '/' | relative_url }}#join">Join the beta</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="q-founder q-section--pasture" id="about" aria-labelledby="about-heading">  {%- comment -%} pale, Questions teal, and no poppies (Alan, Dec 3) {%- endcomment %}
   <div class="q-wrap q-founder__inner">
-    <h2 class="q-caps q-caps--body" id="about-heading"><span class="q-num">07</span>About</h2>
+    <h2 class="q-caps q-caps--body" id="about-heading"><span class="q-num">08</span>About</h2>
     <blockquote class="q-founder__quote">
       <p>After a decade of managing people and many years of recorded meetings, I realized I didn’t need to capture more information. And I didn’t need transcripts of everything that was said. What I needed was a place to capture my thoughts and surface them again when relevant.</p>
       <p>I built Puli to herd thoughts into all the right places, so relevant context arrives just in time, right where it’s needed.</p>
@@ -336,8 +364,7 @@ body_class: is-puli
 
 <section class="waitlist" id="download" aria-label="Download Puli" tabindex="-1">
   {%- comment -%} The scene (Alan, Nov 25): the icon and the line from the App Store's closing frame in the sky, the
-    whole pasture below, edge to edge; then the form in one dark teal bar between the scene and the footer.
-    The bar takes its height from the scene, so the section stays the same height. {%- endcomment %}
+    whole pasture below, edge to edge, and the sign-up in the grass. {%- endcomment %}
   <div class="waitlist__scene">
     {%- comment -%} The link preview's meadow along the foot of the page (Alan, Nov 19): painted grass, poppies and three
       sheep at the site's scale, each placed by its center along the section's width. Fewer on phones. {%- endcomment %}
@@ -376,24 +403,17 @@ body_class: is-puli
       <p class="waitlist__title">Puli: A good dog for busy humans.</p>
       <p class="waitlist__byline">Made on purpose by Deliberate Software</p>
     </div>
-  </div>
-  <div class="waitlist__bar">
-    <div class="container">
-      {%- comment -%} The mailing list (Alan, Nov 19): Kit's form, the one the old waitlist used, with the same tag.
-        The wording is a draft. {%- endcomment %}
-      <form class="waitlist__form waitlist__form--list" id="keep-posted" action="{{ site.kit.form_action }}" method="post">
-        <input type="hidden" name="tags[]" value="{{ app.kit_tag_id }}">
-        <p class="waitlist__lead">Hear about Puli’s new tricks.</p>
-        <div class="field">
-          <label for="list-email">Email address</label>
-          <div class="field__row">
-            <input id="list-email" name="email_address" type="email" autocomplete="email" placeholder="you@example.com" required>
-            <button class="button button--inverse" type="submit">Keep me posted</button>
-          </div>
-        </div>
-        <p class="waitlist__note">Only Puli news, now and then.<br>We believe in your privacy. See our <a href="{{ '/privacy/' | relative_url }}">Policy</a>.</p>
-      </form>
-    </div>
+    {%- comment -%} The sign-up (Alan, Dec 3), back at the foot of the page so the way there passes the pasture: just the
+      field and the button, centered near the bottom of the scene, in the grass. Kit's form, the one the old waitlist
+      used, with the same tag. The field is framed like the message box in the Claude app. Every Join the beta comes
+      down here and puts the cursor in the field (#join; a script below). Confirm and Thanks point to the privacy
+      policy. {%- endcomment %}
+    <form class="q-join" id="join" action="{{ site.kit.form_action }}" method="post">
+      <input type="hidden" name="tags[]" value="{{ app.kit_tag_id }}">
+      <label class="q-join__label" for="join-email">Email address</label>
+      <input class="q-join__email" id="join-email" name="email_address" type="email" autocomplete="email" placeholder="you@example.com" required>
+      <button class="nav__cta q-hero__cta q-join__button" type="submit">Join the beta</button>
+    </form>
   </div>
 </section>
 
@@ -498,17 +518,29 @@ body_class: is-puli
 </script>
 
 <script>
-  // "Keep me posted" (Alan, Nov 19): after the jump to the closing section, keyboard focus starts there too, so the next
-  // Tab lands in the email field, not back at the top of the page. Focus moves without scrolling, so the jump stays put.
+  // Join the beta (Alan, Dec 3): every button that says it brings you down to the closing scene, the pasture and the
+  // sign-up in its grass, and puts the cursor in the email field. Here on the home page, a click scrolls down; from
+  // another page, the link arrives with #join (or the old #download) and the page opens there.
   (function () {
-    var section = document.getElementById("download");
-    if (!section) return;
-    function arrive() { if (location.hash === "#download") section.focus({ preventScroll: true }); }
-    window.addEventListener("hashchange", arrive);
-    document.querySelectorAll('a[href$="#download"]').forEach(function (a) {
-      a.addEventListener("click", function () { setTimeout(function () { section.focus({ preventScroll: true }); }, 0); });
+    var field = document.getElementById("join-email"), scene = document.getElementById("download");
+    if (!field || !scene) return;
+    function join(smooth) {
+      scene.scrollIntoView({ behavior: smooth ? "smooth" : "instant", block: "start" });   // instant, not auto: the page scrolls smoothly by default
+      field.focus({ preventScroll: true });
+    }
+    document.querySelectorAll('a[href$="#join"]').forEach(function (a) {
+      a.addEventListener("click", function (event) { event.preventDefault(); join(true); });
     });
-    arrive();
+    function arrive(smooth) {
+      if (location.hash !== "#join" && location.hash !== "#download") return;
+      history.replaceState(null, "", location.pathname + location.search);
+      join(smooth);
+    }
+    window.addEventListener("hashchange", function () { arrive(true); });
+    if (location.hash === "#join" || location.hash === "#download") {
+      arrive(false);
+      window.addEventListener("load", function () { join(false); });
+    }
   })();
 </script>
 

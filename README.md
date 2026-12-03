@@ -32,7 +32,7 @@ Every page wears Puli's brand (`_config.yml` defaults). Pages marked `published:
 | `assets/licenses/` | The license texts for Puli's open source code (GRDB, SQLCipher), exactly as upstream ships them. |
 | `assets/fonts/` | The site's fonts, all WOFF2 with their OFL licenses: Instrument Sans (variable, 400 to 700, Latin and Latin Extended), and IBM Plex Serif Light and Light Italic in `plex/`, as IBM publishes them (split by script). `OFL-Newsreader.txt` stays for the acknowledgements page: the app bundles Newsreader, though the site doesn't use it. |
 | (source material) | The art originals, raw captures, desktop fonts, and the scripts that draw the site's images (AVIFs, How Lessons Work's grids, the link preview, the promo film) live in the private repo `deliberate-software/puli-assets`, checked out beside this one at `~/dev/puli-assets`. Not published. |
-| `_includes/css/site.css`, `_includes/css/brand.css` | All styles: the base, then Puli's brand. Light and dark mode follow the visitor's system setting. `assets/css/puli.css` joins and minifies them into the one stylesheet pages load; edit these two, not that. |
+| `_includes/css/site.css`, `_includes/css/brand.css` | All styles: the base, then Puli's brand. The site is light only, whatever the visitor's system setting (Alan, Dec 3). `assets/css/puli.css` joins and minifies them into the one stylesheet pages load; edit these two, not that. |
 | `assets/js/marks.js` | Opens and closes the phone menu, and opens screenshots enlarged when clicked (images marked `data-full` name the full-size file). |
 | `confirm.html` | Where Kit sends people right after they sign up, asking them to confirm their email. |
 | `thanks.html` | Where Kit sends people after they click the confirmation link. |

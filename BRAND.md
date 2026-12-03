@@ -18,7 +18,7 @@ Puli is named for a Hungarian herding dog with a corded coat. Say it POO-lee. A 
 
 Every section has one job. If a line fits none of them, cut it.
 
-1. **The hero.** Headline: "Herd your thoughts." Subhead: "Your notes about the people you work with, the projects you work on, and the promises made along the way. Organized as you write. Ready when you need them. In the privacy of your own Mac. For free. Forever." Then a real screenshot of the app.
+1. **The hero.** Headline: "Herd your thoughts." Subhead: "Your notes about the people you work with, the projects you work on, and the promises made along the way. Organized as you write. Ready when you need them. In the privacy of your own Mac. Free forever." Then a "Join the beta" button and a real screenshot of the app.
 2. **Why Puli.** "Thoughts are fleeting. Write them down." Transcripts only capture what was said; a note captures what you thought. "Preferably somewhere with good recall." A note about Dana and the Q3 launch belongs to both.
 3. **How Puli Works.** "Just start writing. Puli takes it from there." The three pillars:
    - **People:** everyone you talk to has a page.
@@ -27,16 +27,16 @@ Every section has one job. If a line fits none of them, cut it.
 4. **Lessons.** "Lessons teach Puli new tricks." A row each for Today, Triage, Progress, Explore, Themes, and Typography, with its screenshot.
 5. **Pricing.** "Free. Forever." Taking notes and capturing tasks are always free. Lessons teach Puli new tricks.
 6. **Trust.** "We promise." We will never abuse your privacy. We will never steal your attention. We will never revoke your purchases.
-7. **Questions,** then **About:** Alan's note, signed.
-8. **The mailing list:** "Hear when Puli learns new tricks." Until launch, a plain "Coming soon to the Mac App Store." stands in for Apple's badge.
+7. **Questions,** then **Proof:** "Who’s a good dog?" Testers' words, a quote to a card, and an invitation to join the beta.
+8. **About:** Alan's note, signed.
+9. **The closing scene:** the icon, "Puli: A good dog for busy humans.", and the pasture, with the sign-up in the grass: just the email field and "Join the beta" (Dec 3). Every "Join the beta" button brings you down to it, so everyone reaches the pasture.
 
 ## The look
 
-By day the page is pale teal, with light screenshots and a cream menu bar. By night it's ink teal, a near-black teal, with dark screenshots. Nothing is graphite at night.
+The page is pale teal, with light screenshots and a cream menu bar. There's no dark version: the site looks the same whatever the visitor's Mac is set to (Dec 3).
 
-- **Colors by day:** pale teal `#CFE1DD`, charcoal `#1F2023` text, muted `#44514E`, lines `#B1C9C4`. The app's amber `#8A4B08` is the one accent.
-- **Colors by night:** the page `#10201F`, teal bands `#0A1615`, the menu bar and mailing list `#132826`, warm white `#FBF8F3` text, muted `#A9BFBB`, lines `#22383A` and `#2C4643`. Light amber `#FAC775` is the accent.
-- **Menu bar:** the app editor's cream `#FBF9F4` with charcoal `#27282B` text by day; ink teal by night. It shows the icon, "Puli for Mac", and the links.
+- **Colors:** pale teal `#CFE1DD`, charcoal `#1F2023` text, muted `#44514E`, lines `#B1C9C4`. The app's amber `#8A4B08` is the one accent.
+- **Menu bar:** the app editor's cream `#FBF9F4` with charcoal `#27282B` text. It shows the icon, "Puli for Mac", and the links.
 - **Tags:** pills in the app's colors. People are blue, organizations plum, projects green.
 - **Type:** headings in IBM Plex Serif Light; text in Instrument Sans, the app's text face. On pages, h2 is 44px and h3 is Plex Serif Light at 26px, with no bold lead-ins.
 - **No italics,** except Alan's About note on the home page, which reads like a quote.
@@ -51,7 +51,7 @@ Painted illustrations, not photos, so the site feels like software: grass, poppi
 - **The sheep** appear only far off: a painted pasture with the flock grazing in the distance, behind the meadow at the foot of the home page. Never a sheep up close, big enough to have a face.
 - **The meadow:** grass and poppies throughout the home page. Every other page has a strip of meadow along its foot; about one page in five has a Puli there, and the 404 has the large sniffer, sniffing a tuft of grass.
 - **The film:** the sample meeting plays Alan's video of the Puli herding the flock into the fold. It's the one place sheep come up close, faces and all: the page is an easter egg, and the joke needs them.
-- The art is always full color, by day and by night: never dim or filter it.
+- The art is always full color: never dim or filter it.
 - The originals are in the private `puli-assets` repo, in `art/` (`pack/` for the Puli, `pasture/` for the flock, `meadow/` for the grass and poppies); the site's AVIFs are drawn from them with its `site/avif.swift`.
 
 ## Words
