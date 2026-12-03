@@ -23,11 +23,12 @@ Every section has one job. If a line fits none of them, cut it.
 3. **How Puli Works.** "Just start writing. Puli takes it from there." The three pillars:
    - **People:** everyone you talk to has a page.
    - **Projects:** every project keeps its own thread.
-   - **Promises:** every one in one place.
-4. **Pricing.** "Free. Forever." Taking notes and capturing tasks are always free. Lessons teach Puli new tricks.
-5. **Three promises.** We will never abuse your privacy. We will never steal your attention. We will never revoke your purchases.
-6. **Questions,** then **About:** Alan's note, signed.
-7. **The mailing list:** "Hear when Puli learns new tricks." Until launch, a plain "Coming soon to the Mac App Store." stands in for Apple's badge.
+   - **Promises:** every task in one place.
+4. **Lessons.** "Lessons teach Puli new tricks." A row each for Today, Triage, Progress, Explore, Themes, and Typography, with its screenshot.
+5. **Pricing.** "Free. Forever." Taking notes and capturing tasks are always free. Lessons teach Puli new tricks.
+6. **Trust.** "We promise." We will never abuse your privacy. We will never steal your attention. We will never revoke your purchases.
+7. **Questions,** then **About:** Alan's note, signed.
+8. **The mailing list:** "Hear when Puli learns new tricks." Until launch, a plain "Coming soon to the Mac App Store." stands in for Apple's badge.
 
 ## The look
 
@@ -69,7 +70,7 @@ Painted illustrations, not photos, so the site feels like software: grass, poppi
   - **Forever Home:** every lesson so far, and every one to come, bought once.
 - Today, Triage, Progress, and Explore are free in Job Search journals, and the sample journals have every lesson.
 - Prices live only in the App Store. Never put them on the site or in these notes, so a change is made in one place.
-- Puli is Mac only, macOS 15 or later. Some features use Apple Intelligence, which needs a Mac with Apple silicon and macOS 26 or later. Don't promise an iPhone app.
+- Puli is Mac only, macOS 15 or later. Don't promise an iPhone app.
 
 ## Who it's for
 
