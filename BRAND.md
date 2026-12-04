@@ -18,9 +18,9 @@ Puli is named for a Hungarian herding dog with a corded coat. Say it POO-lee. A 
 
 Every section has one job. If a line fits none of them, cut it.
 
-1. **The hero.** Headline: "Herd your thoughts." Subhead: "Puli is a private note-taking app for Mac that lets you recall your notes through the people, projects, and promises in your life. Organized as you write. Context, when and where you need it most. Free forever." Then a "Join the beta" button and a real screenshot of the app.
+1. **The hero.** Headline: "Herd your thoughts." Subhead: "Puli is a private note-taking app for Mac that lets you recall your notes through the people, projects, and promises in your life. Organized as you write. The context you need, when and where you need it. Free forever." Then a "Join the beta" button and a real screenshot of the app.
 2. **Why Puli.** "Thoughts are fleeting. Write them down." Transcripts only capture what was said; a note captures what you thought. "Keep them in context, not folders." A note about Dana and the Q3 launch belongs to both.
-3. **How Puli Works.** "Just start writing. Puli takes it from there." The three pillars:
+3. **How Puli Works.** "Recall your thoughts through their connections." The three pillars:
    - **People:** everyone you talk to has a page.
    - **Projects:** every project keeps its own thread.
    - **Promises:** every task in one place.
