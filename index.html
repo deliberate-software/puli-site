@@ -30,7 +30,7 @@ body_class: is-puli
     <div class="q-hero__head">
       <h1 class="q-hero__title" id="q-title">Herd your thoughts.</h1>
       <div class="q-hero__aside">
-        <p class="q-hero__sub">Your notes about the people you work with, the projects you work on, and the promises made&nbsp;along&nbsp;the&nbsp;way.<br class="q-hero__break"> Organized as you write. Ready when you need&nbsp;them. In the privacy of your own&nbsp;Mac. <strong>Free&nbsp;forever.</strong></p>
+        <p class="q-hero__sub">Puli is a private note-taking app for Mac that lets you recall your notes through the people, projects, and promises in your&nbsp;life.<br class="q-hero__break"> Organized as you write. Context, when and where you need it&nbsp;most. <strong>Free&nbsp;forever.</strong></p>
         {%- comment -%} Join the beta (Alan, Dec 3): down to the sign-up in the closing meadow, the cursor in its field. {%- endcomment %}
         <p class="q-hero__actions"><a class="nav__cta q-hero__cta" href="{{ '/' | relative_url }}#join">Join the beta</a></p>
       </div>
@@ -423,7 +423,9 @@ body_class: is-puli
     var shot = document.querySelector(".q-hero .q-shot img");
     var left = document.querySelector(".q-pasture__left"), right = document.querySelector(".q-pasture__right");
     if (!shot || !left || !right) return;
+    var wide = window.matchMedia("(min-width: 1200px)");
     function place() {
+      if (!wide.matches) { left.style.left = ""; right.style.right = ""; return; }   // at the hero's foot instead (Alan, Dec 3)
       var r = shot.getBoundingClientRect(), w = document.documentElement.clientWidth;
       left.style.left = Math.max(0, r.left / 2 - left.offsetWidth / 2) + "px";
       right.style.right = Math.max(0, (w - r.right) / 2 - right.offsetWidth / 2) + "px";
