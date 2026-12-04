@@ -132,11 +132,15 @@ body_class: is-puli
   <div class="q-wrap">
     <header class="q-head">
       <p class="q-caps q-caps--body"><span class="q-num">03</span>Lessons</p>
-      <h2 class="q-h2" id="lessons-heading">Lessons teach Puli new&nbsp;tricks.</h2>
+      <h2 class="q-h2" id="lessons-heading">Teach Puli new&nbsp;tricks.</h2>
+      <p class="q-lede">Puli already knows how to herd your thoughts. Lessons are paid features that teach Puli new&nbsp;tricks.</p>
     </header>
     {%- comment -%} Section 03 (Alan, Dec 2): a row for each lesson, as in How Puli Works, each with its screenshot from How
       Lessons Work. Suggestions isn't here. {%- endcomment %}
     <div class="q-pens" aria-label="The lessons">
+      {%- comment -%} Two kinds of lesson, each under its own heading: the ones that prepare you, and the ones that make
+        Puli yours (Alan, Dec 4). The lead under Preparation is still to come. {%- endcomment %}
+      <header class="q-pens__head"><h3 class="q-caps q-caps--body">Preparation · Be ready for what’s next</h3></header>
       <article class="q-pen">
         <div class="q-pen__copy">
           <p class="q-pen__kicker">Today</p>
@@ -164,11 +168,12 @@ body_class: is-puli
       <article class="q-pen">
         <div class="q-pen__copy">
           <p class="q-pen__kicker">Explore</p>
-          <h3 class="q-pen__title">See the bigger picture.</h3>
+          <h3 class="q-pen__title">Bring in the experts every&nbsp;time.</h3>
           <p>The Graph draws every person, group, and project in your notes, sized by how often they come up. The more notes two share, the closer they sit. Click one to see who and what it’s tied to most.</p>
         </div>
         {% include lesson-shot.html name="explore" alt="The Graph: the journal’s people, orgs, and projects, joined by the notes they share." %}
       </article>
+      <header class="q-pens__head"><h3 class="q-caps q-caps--body">Personalization · Make Puli your own</h3></header>
       <article class="q-pen">
         <div class="q-pen__copy">
           <p class="q-pen__kicker">Themes</p>
@@ -208,34 +213,43 @@ body_class: is-puli
     <header class="q-head">
       <p class="q-caps q-caps--body"><span class="q-num">04</span>Pricing</p>
       <h2 class="q-h2" id="pricing-heading">Free. Forever.</h2>
-      <p class="q-lede">Notes, people and project pages, and tasks are always free. During the beta, unlock every lesson to try them. At launch, teach Puli new tricks with a yearly plan, or give Puli a forever home with a one-time purchase. See <a href="{{ '/lessons/' | relative_url }}">How Lessons Work</a>.</p>
+      <p class="q-lede">Everything you need to capture, organize, and recall your thoughts is free, forever. Lessons teach Puli new tricks to help you prepare for what’s next, or make Puli your own. See <a href="{{ '/lessons/' | relative_url }}">How Lessons&nbsp;Work</a>.</p>
     </header>
     <div class="q-plans">
       <div class="q-plan">
         <div class="q-plan__head"><h3>Free</h3></div>
+        {%- comment -%} Each plan in two groups (Alan, Dec 4): Free's recall and essentials, and the lessons' kinds, as in
+          section 03. {%- endcomment %}
+        <h4 class="q-plan__group">Recall</h4>
         <ul>
-          <li>Notes in Markdown</li>
-          <li>People and projects, filed as you write</li>
-          <li>Their pages beside your note, when you need them</li>
+          <li>People and projects, connected as you write</li>
+          <li>Contextual recall beside your notes</li>
           <li>Every task from every note in one place</li>
-          <li>Multiple journals, with templates</li>
-          <li>Import from Notes and Markdown</li>
-          <li>Export to Markdown</li>
-          <li>Encrypted backup to your iCloud account</li>
-          <li>VoiceOver, Voice Control, and the keyboard for everything</li>
+        </ul>
+        <h4 class="q-plan__group">Essentials</h4>
+        <ul>
+          <li>Markdown support</li>
+          <li>Multiple journals and templates</li>
+          <li>Job Search template (includes Preparation lessons)</li>
+          <li>Import and export</li>
+          <li>Encrypted iCloud backup</li>
+          <li>Accessibility</li>
         </ul>
       </div>
       <div class="q-plan q-plan--lessons">
         <div class="q-plan__head"><h3>Lessons</h3></div>
+        <h4 class="q-plan__group">Preparation</h4>
         <ul>
           <li><strong>Today</strong> Walk into every meeting prepared</li>
           <li><strong>Triage</strong> Know who’s on the hook for what</li>
           <li><strong>Progress</strong> Track where every project stands</li>
-          <li><strong>Explore</strong> See the bigger picture</li>
+          <li><strong>Explore</strong> Bring in the experts every time</li>
+        </ul>
+        <h4 class="q-plan__group">Personalization</h4>
+        <ul>
           <li><strong>Themes</strong> Make each journal feel like home</li>
           <li><strong>Typography</strong> Make every word a pleasure to read</li>
         </ul>
-        <a class="q-link" href="{{ '/lessons/' | relative_url }}">How Lessons Work <span aria-hidden="true">→</span></a>
       </div>
     </div>
   </div>

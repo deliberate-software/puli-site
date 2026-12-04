@@ -31,7 +31,7 @@
   --muted: #44514E;
   --line: #B1C9C4;
   --hair: #8DACA6;
-  --accent: #8A4B08;                                                 /* the app's amber */
+  --accent: #A3440E;                                                 /* burnt poppy: poppy orange, deep enough to read on the pale teal (Alan, Dec 4; was the app's amber, #8A4B08) */
   --on-accent: var(--b-paper);
   /* Tags, in the app's own pill colors (Look.swift, Cream): people blue, organizations plum, projects green. */
   --person: #27282B;       --person-pill: #D9E8F7;
@@ -54,7 +54,7 @@
 
 /* The menu bar is the app's editor: its cream with charcoal text. */
 .is-puli .site-header {
-  --paper: #FBF9F4; --ink: #27282B; --muted: #5C5D61; --line: #DCD7CF; --hair: #BDB9B2; --accent: #8A4B08; --on-accent: #FBF8F3;
+  --paper: #FBF9F4; --ink: #27282B; --muted: #5C5D61; --line: #DCD7CF; --hair: #BDB9B2; --accent: #A3440E; --on-accent: #FBF8F3;
   background: var(--paper);  /* solid (Alan, Nov 19) */
   color: var(--ink); border-bottom: 1px solid var(--edge, #323537); }  /* a graphite line along its foot (Alan, Nov 19) */
 /* Once the page scrolls, a slight shadow under the menu bar (Alan, Nov 18), so content reads as passing beneath it. */
@@ -145,7 +145,7 @@
 .q-point .q-h2 { margin-top: 0; font-size: clamp(32px, 3.2vw, 44px); }  /* sized for half the page */
 .q-point .q-lede { margin-top: 28px; }  /* room under each point's title */
 /* Why Puli on dark teal (Alan, Nov 18), with warm white text and light amber. */
-.q-section--teal { --paper: #173F3C; --ink: #FBF8F3; --muted: #C3D3CF; --line: #2E5754; --hair: #4F7773; --accent: #FAC775; --on-accent: #27282B;
+.q-section--teal { --paper: #173F3C; --ink: #FBF8F3; --muted: #C3D3CF; --line: #2E5754; --hair: #4F7773; --accent: #F9A66C; --on-accent: #27282B;
   background: var(--paper); color: var(--ink); }
 .q-section.q-section--teal, .q-section--teal + .q-section { border-top: 0; }  /* the color change is the edge */
 /* A sheep in the icon's painted style on the bottom edge of Why, How, Pricing and Questions, each centered in a margin and
@@ -346,7 +346,7 @@
 .q-quotes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; margin-top: 48px; }
 .q-quote { display: flex; flex-direction: column; margin: 0; padding: 32px 32px 28px; border-radius: 8px; background: #FBF9F4; color: #27282B;
   box-shadow: 0 0 0 1px #BDB9B2, 0 12px 24px rgba(39, 40, 43, 0.08); }
-.q-quote::before { content: "\201C"; display: block; height: 30px; margin-bottom: 8px; font-family: var(--serif); font-size: 72px; line-height: 0.6; color: #8A4B08; }
+.q-quote::before { content: "\201C"; display: block; height: 30px; margin-bottom: 8px; font-family: var(--serif); font-size: 72px; line-height: 0.6; color: var(--accent); }
 .q-quote blockquote { margin: 0 0 28px; }
 .q-quote blockquote p { margin: 0; font-family: var(--serif); font-weight: 300; font-size: 24px; line-height: 1.3; letter-spacing: -0.01em; }
 .q-quote figcaption { margin-top: auto; padding-top: 16px; border-top: 1px solid #DCD7CF; font-size: 15px; line-height: 1.5; }
@@ -365,8 +365,12 @@
 .q-pens { display: flex; flex-direction: column; gap: 80px; margin-top: 80px; }
 .q-head + .q-pens { margin-top: 80px; }  /* the same distance from the heading as between the screenshots */
 .q-pen { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 56px; align-items: center; }
-.q-pen:nth-child(even) { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
-.q-pen:nth-child(even) .q-pen__copy { order: 2; }  /* the screenshot changes sides each row, and keeps the wide column */
+.q-pen:nth-of-type(even) { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
+.q-pen:nth-of-type(even) .q-pen__copy { order: 2; }  /* the screenshot changes sides each row, and keeps the wide column */
+/* Lessons' two kinds, Preparation and Personalization, each a heading among the rows (Alan, Dec 4): of-type above, so
+   the rows keep alternating. Each a label, its title in it, over a thin rule the column's full width. */
+.q-pen + .q-pens__head { margin-top: 40px; }
+.q-pens__head .q-caps { margin: 0; padding-bottom: 16px; border-bottom: 1px solid var(--hair); }
 .q-pen__kicker { font-size: 13px; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); }
 .q-pen__title { margin: 12px 0 18px; font-family: var(--serif); font-weight: 300; font-size: clamp(32px, 3.4vw, 46px); line-height: 1.08; letter-spacing: -0.02em; }
 .q-pen__copy p:not(.q-pen__kicker) { color: var(--muted); }
@@ -398,10 +402,20 @@
 .q-plan__head h3 { font-family: var(--sans); font-size: 22px; font-weight: 500; letter-spacing: -0.01em; }
 
 .q-plan ul { list-style: none; margin: 0; padding: 0; }
+.q-plan__group { margin: 20px 0 0; padding: 0 0 4px; font-family: var(--sans); font-size: 11px; font-weight: 500; line-height: 1.4; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); }  /* Recall, Essentials, Preparation, Personalization (Alan, Dec 4) */
+.q-plan__head + .q-plan__group { margin-top: 16px; }
 .q-plan li { padding: 11px 0; border-bottom: 1px solid var(--line); font-size: 16px; line-height: 1.5; }
 .q-plan--lessons li { display: grid; grid-template-columns: 6.5em minmax(0, 1fr); gap: 12px; }  /* just past "Suggestions", the longest name (Alan, Nov 19) */
 .q-plan li strong { font-weight: 500; }
+/* A check before each free feature (Alan, Dec 4), drawn, so it never falls back to another font's glyph */
+.q-plan:not(.q-plan--lessons) li { position: relative; padding-left: 30px; }
+.q-plan:not(.q-plan--lessons) li::before { content: ""; position: absolute; left: 4px; top: calc(8px + 0.75em - 9px); width: 6px; height: 12px;
+  border: solid var(--accent); border-width: 0 2px 2px 0; transform: rotate(45deg); }
 .q-plan--lessons li { color: var(--muted); }
+/* A plus before each lesson (Alan, Dec 4): an add-on, where Free's checks are included; drawn, like the checks */
+.q-plan--lessons li, .q-pricing .q-plan--lessons li { position: relative; padding-left: 30px; }
+.q-plan--lessons li::before { content: ""; position: absolute; left: 3px; top: calc(8px + 0.75em - 6px); width: 12px; height: 12px;
+  background: linear-gradient(var(--accent), var(--accent)) center / 100% 2px no-repeat, linear-gradient(var(--accent), var(--accent)) center / 2px 100% no-repeat; }
 .q-plan--lessons li strong { color: var(--ink); }
 
 /* ---------- founder: the one serif voice ---------- */
@@ -447,7 +461,7 @@
 /* The last section wears the menu bar's colors (Alan, Nov 19): its cream with charcoal, so the page ends as it
    begins. The color change is its edge. */
 .is-puli .waitlist {
-  --paper: #FBF9F4; --ink: #27282B; --muted: #5C5D61; --line: #DCD7CF; --hair: #BDB9B2; --accent: #8A4B08; --on-accent: #FBF8F3; --glass: #FFFFFF;
+  --paper: #FBF9F4; --ink: #27282B; --muted: #5C5D61; --line: #DCD7CF; --hair: #BDB9B2; --accent: #A3440E; --on-accent: #FBF8F3; --glass: #FFFFFF;
   background: var(--paper); color: var(--ink); border-top: 0; }
 .is-puli .waitlist__inner { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 8px; padding-top: 72px; padding-bottom: 128px; }
 .waitlist__icon { display: block; width: 200px; height: auto; margin-bottom: 32px; border-radius: 22.37%; box-shadow: 0 10px 24px rgba(23, 63, 60, 0.28); }  /* the app icon, as the Dock shows it, its corners already cut away in the image (Nov 21), so it never shows as a square while it loads; the radius stays so the shadow follows the corners */
@@ -555,8 +569,8 @@
   .q-pair { grid-template-columns: minmax(0, 1fr); gap: 56px; }
   .q-pens { margin-top: 56px; gap: 56px; }
   .q-head + .q-pens { margin-top: 56px; }
-  .q-pen, .q-pen:nth-child(even) { grid-template-columns: minmax(0, 1fr); gap: 24px; }
-  .q-pen:nth-child(even) .q-pen__copy { order: 0; }
+  .q-pen, .q-pen:nth-of-type(even) { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .q-pen:nth-of-type(even) .q-pen__copy { order: 0; }
   .q-plans { grid-template-columns: minmax(0, 1fr); gap: 56px; }
   .q-founder { padding: 64px 0; }
   .q-faq { grid-template-columns: minmax(0, 1fr); gap: 32px; }
@@ -585,7 +599,7 @@
   #free .q-tuft-at { --k: 1.1; left: calc(var(--cx) - var(--w) / 2 + var(--w) * var(--f) - var(--tws) / 2); }
 }
 /* Where she's pushed toward the window's edge, under the Free list's foot, the section leaves her room (as for Questions). */
-@media (min-width: 1380px) and (max-width: 1499px) { #free { padding-bottom: 96px; } }
+@media (min-width: 1380px) and (max-width: 1499px) { #free { padding-bottom: 124px; } }  /* room for Puli under the longer, grouped lists (Alan, Dec 4) */
 
 /* The dogs at the foot of their sections where the margins are too narrow for them (Alan, Dec 3): below 1380px, each
    section's Puli, her grass, her shadow, and its poppies stand in the section's bottom padding, full size, as Questions'

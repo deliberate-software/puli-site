@@ -24,8 +24,8 @@ Every section has one job. If a line fits none of them, cut it.
    - **People:** everyone you talk to has a page.
    - **Projects:** every project keeps its own thread.
    - **Promises:** every task in one place.
-4. **Lessons.** "Lessons teach Puli new tricks." A row each for Today, Triage, Progress, Explore, Themes, and Typography, with its screenshot.
-5. **Pricing.** "Free. Forever." Taking notes and capturing tasks are always free. Lessons teach Puli new tricks.
+4. **Lessons.** "Teach Puli new tricks." Lead: "Puli already knows how to herd your thoughts. Lessons are paid features that teach Puli new tricks." Then two groups, each under a label: "Preparation · Be ready for what’s next" (Today, Triage, Progress, Explore), and "Personalization · Make Puli your own" (Themes, Typography). A row each for Today, Triage, Progress, Explore, Themes, and Typography, with its screenshot.
+5. **Pricing.** "Free. Forever." Lead: "Everything you need to capture, organize, and recall your thoughts is free, forever. Lessons teach Puli new tricks to help you prepare for what’s next, or make Puli your own. See How Lessons Work."
 6. **Trust.** "We promise." We will never abuse your privacy. We will never steal your attention. We will never revoke your purchases.
 7. **Questions,** then **Proof:** "Who’s a good dog?" Testers' words, a quote to a card, and an invitation to join the beta.
 8. **About:** Alan's note, signed.
@@ -35,7 +35,7 @@ Every section has one job. If a line fits none of them, cut it.
 
 The page is pale teal, with light screenshots and a cream menu bar. There's no dark version: the site looks the same whatever the visitor's Mac is set to (Dec 3).
 
-- **Colors:** pale teal `#CFE1DD`, charcoal `#1F2023` text, muted `#44514E`, lines `#B1C9C4`. The app's amber `#8A4B08` is the one accent.
+- **Colors:** pale teal `#CFE1DD`, charcoal `#1F2023` text, muted `#44514E`, lines `#B1C9C4`. The accent is poppy: burnt poppy `#A3440E` on the light bands and cream, apricot `#F9A66C` on dark teal, and poppy orange `#F28A24` on every button.
 - **Menu bar:** the app editor's cream `#FBF9F4` with charcoal `#27282B` text. It shows the icon, "Puli for Mac", and the links.
 - **Tags:** pills in the app's colors. People are blue, organizations plum, projects green.
 - **Type:** headings in IBM Plex Serif Light; text in Instrument Sans, the app's text face. On pages, h2 is 44px and h3 is Plex Serif Light at 26px, with no bold lead-ins.

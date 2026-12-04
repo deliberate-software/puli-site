@@ -24,7 +24,7 @@
   --line: #dcd7cf;
   --inv-muted: #bdb9b2;
   --inv-line: #6a6b70;
-  --accent: #8a4b08;      /* Puli's accent: its primary buttons are this amber */
+  --accent: #a3440e;      /* Puli's accent: burnt poppy (Alan, Dec 4) */
   --on-accent: var(--warm);
 
   --serif: "IBM Plex Serif", Georgia, serif;
