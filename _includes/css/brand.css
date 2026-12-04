@@ -397,6 +397,9 @@
 .q-pricing { padding-top: 64px; }
 .q-pricing .q-plan li { padding: 5px 0; }  /* tighter, so Pricing fits a 1440×900 screen (Alan, Dec 4) */
 .q-pricing .q-lede { max-width: none; }  /* the whole column, for the longer lede (Alan, Dec 3) */
+.q-lessons .q-head { max-width: none; }
+.q-lessons .q-head .q-lede { max-width: 60%; }  /* 60% of the column, for the longer lede (Alan, Dec 4) */
+@media (max-width: 760px) { .q-lessons .q-head .q-lede { max-width: none; } }  /* the whole width on a phone */
 .q-plans { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px; }
 .q-plan__head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding-bottom: 16px; border-bottom: 1px solid var(--ink); }
 .q-plan__head h3 { font-family: var(--serif); font-size: 26px; font-weight: 300; line-height: 1.2; letter-spacing: -0.01em; }  /* the headings' serif (Alan, Dec 4) */

@@ -24,7 +24,7 @@ Every section has one job. If a line fits none of them, cut it.
    - **People:** everyone you talk to has a page.
    - **Projects:** every project keeps its own thread.
    - **Promises:** every task in one place.
-4. **Lessons.** "Teach Puli new tricks." Lead: "Puli already knows how to herd your thoughts. Lessons are paid features that teach Puli new tricks." Then two groups, each under a label: "Preparation · Be ready for what’s next" (Today, Triage, Progress, Explore), and "Personalization · Make Puli your own" (Themes, Typography). A row each for Today, Triage, Progress, Explore, Themes, and Typography, with its screenshot.
+4. **Lessons.** "Teach Puli new tricks." Lead: "Puli already knows how to herd your thoughts. Lessons are paid features that prepare you for what’s next and help you make Puli your own." Then two groups, each under a label: "Preparation · Be ready for what’s next" (Today, Triage, Progress, Explore), and "Personalization · Make Puli your own" (Themes, Typography). A row each for Today, Triage, Progress, Explore, Themes, and Typography, with its screenshot.
 5. **Pricing.** "Free. Forever." Lead: "Everything you need to capture, organize, and recall your thoughts is free, forever. Lessons teach Puli new tricks to help you prepare for what’s next, or make Puli your own. See How Lessons Work."
 6. **Trust.** "We promise." We will never abuse your privacy. We will never steal your attention. We will never revoke your purchases.
 7. **Questions,** then **Proof:** "Who’s a good dog?" Testers' words, a quote to a card, and an invitation to join the beta.
