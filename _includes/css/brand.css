@@ -284,7 +284,8 @@
 .q-hero__sub { margin: 0 auto; text-align: center; max-width: 58em; font-size: 19px; line-height: 1.5; color: var(--muted); }
 /* Two lines on a wide screen, broken after "the way." (Alan, Dec 2); narrower, it wraps where it falls. */
 .q-hero__sub strong { font-weight: 550; }
-.q-hero__actions { margin: 28px 0 0; text-align: center; }  /* Join the beta, between the lede and the screenshot (Alan, Dec 3) */
+.q-hero__actions { margin: 28px 0 0; text-align: center; }
+.q-hero__soon { margin: 12px 0 0; text-align: center; font-size: 14px; line-height: 1.4; color: var(--muted); }  /* Join the beta, between the lede and the screenshot (Alan, Dec 3) */
 /* The sign-up in the closing scene (Alan, Dec 3): just the field and the poppy button, centered near the scene's foot,
    in the grass, in front of the meadow. The field is framed like the message box in the Claude app (white, round 16px
    corners, a faint gray edge, a soft wide shadow), 300px wide (Alan, Dec 3); its text a little smaller than the page's. */
@@ -319,7 +320,6 @@
 }
 @media (max-width: 480px) { .q-join { gap: 8px; } .q-join__email { padding: 0 16px; } .q-join .q-join__button { padding: 0 16px; font-size: 16px; } }
 .q-hero__cta { height: 48px; padding: 0 24px; font-size: 17px; }
-@media (max-width: 1160px) { .q-hero__break { display: none; } }
 
 .q-shot { margin: 48px 0 0; }
 .q-shot img { display: block; width: 100%; height: auto; border-radius: 1.3% / 2.1%;
@@ -411,6 +411,9 @@
    and Join the beta beneath. */
 .q-plan__try { margin-top: 12px; padding: 18px 24px; }
 .q-plan__try .q-invite__actions { padding-top: 12px; }  /* a little snugger than Proof's, so Pricing fits a 1440×900 screen */
+.q-plan__cta { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
+.q-plan__cta .nav__cta { flex: none; }
+.q-invite p.q-plan__note { flex: 1 1 220px; margin: 0; font-size: 14px; line-height: 1.45; }
 .q-plan li { padding: 11px 0; border-bottom: 1px solid var(--line); font-size: 16px; line-height: 1.5; }
 .q-plan--lessons li { display: grid; grid-template-columns: 6.5em minmax(0, 1fr); gap: 12px; }  /* just past "Suggestions", the longest name (Alan, Nov 19) */
 .q-plan li strong { font-weight: 500; }
