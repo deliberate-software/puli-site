@@ -22,7 +22,7 @@ Every page wears Puli's brand (`_config.yml` defaults). Pages marked `published:
 | `_includes/marks/` | `puli.html` (Puli, the herding dog: sitting in the hero, standing by the waitlist, black or white to stand out from what's behind it). |
 | `privacy.html` | Puli's privacy policy, at `/privacy/`, for the app and this site's mailing list (App Store Connect links here). Keep it matching the App Store's "Data Not Collected" label, and update its date when it changes. |
 | `terms.html` | Puli's terms, at `/terms/`: Apple's standard license agreement. |
-| `trademarks.html` | Every trademark notice, at `/trademarks/` (the footer links here). Add any brand name a published page mentions. |
+| `marks.html` | Every trademark and service mark notice, at `/marks/` (the footer links here; `/trademarks/` forwards to it). Add any brand name a published page mentions. |
 | `support.html` | Puli's support page, at `/support/` (App Store Connect's support URL). |
 | `guide/` | Puli's Handler's Guide, at `/guide/`: `index.html` is its contents, and each page beside it is one topic of the free app, or one lesson (today, triage, progress, explore, themes, typography; suggestions is kept but unpublished, as that lesson isn't in this release). Written from Puli's STORIES.md; keep it matching what ships. |
 | `lessons.html` | How Lessons Work, at `/lessons/` (Puli's Tricks links here): the plans, and each lesson with a blurb and a screenshot (`_includes/lesson-shot.html`, from `assets/images/puli/lessons/`). How to use each lesson is in the guide, at `/guide/<lesson>/`. |
