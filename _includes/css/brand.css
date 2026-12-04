@@ -390,31 +390,35 @@
 .q-section--teal .q-pen__stand-in { --glass: color-mix(in srgb, var(--ink) 5%, transparent); }  /* a stand-in on dark teal: see-through, not cream */
 .q-pricing { box-sizing: border-box; min-height: calc(100svh - var(--menu-h) + 2px); display: flex; flex-direction: column; justify-content: center; }
 .q-pricing > .q-wrap { width: 100%; }
-.q-pricing .q-head { margin-bottom: 40px; }  /* a little closer to the plans, so the whole section fits a laptop screen */
+.q-pricing .q-head { margin-bottom: 24px; }  /* a little closer to the plans, so the whole section fits a laptop screen */
 .q-pricing .q-head { max-width: none; }
 /* Room enough for the whole section on one laptop screen, the walking Puli and her poppies at its foot (Alan, Dec 3):
    less above, and the plans' rows a little closer. */
-.q-pricing { padding-top: 72px; }
-.q-pricing .q-plan li { padding: 8px 0; }
+.q-pricing { padding-top: 64px; }
+.q-pricing .q-plan li { padding: 5px 0; }  /* tighter, so Pricing fits a 1440×900 screen (Alan, Dec 4) */
 .q-pricing .q-lede { max-width: none; }  /* the whole column, for the longer lede (Alan, Dec 3) */
 .q-plans { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px; }
 .q-plan__head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding-bottom: 16px; border-bottom: 1px solid var(--ink); }
-.q-plan__head h3 { font-family: var(--sans); font-size: 22px; font-weight: 500; letter-spacing: -0.01em; }
+.q-plan__head h3 { font-family: var(--serif); font-size: 26px; font-weight: 300; line-height: 1.2; letter-spacing: -0.01em; }  /* the headings' serif (Alan, Dec 4) */
 
 .q-plan ul { list-style: none; margin: 0; padding: 0; }
 .q-plan__group { margin: 20px 0 0; padding: 0 0 4px; font-family: var(--sans); font-size: 11px; font-weight: 500; line-height: 1.4; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); }  /* Recall, Essentials, Preparation, Personalization (Alan, Dec 4) */
 .q-plan__head + .q-plan__group { margin-top: 16px; }
+/* The beta's offer, a callout under the lessons, laid out and colored as Proof's Your turn (Alan, Dec 4): the offer,
+   and Join the beta beneath. */
+.q-plan__try { margin-top: 12px; padding: 18px 24px; }
+.q-plan__try .q-invite__actions { padding-top: 12px; }  /* a little snugger than Proof's, so Pricing fits a 1440×900 screen */
 .q-plan li { padding: 11px 0; border-bottom: 1px solid var(--line); font-size: 16px; line-height: 1.5; }
 .q-plan--lessons li { display: grid; grid-template-columns: 6.5em minmax(0, 1fr); gap: 12px; }  /* just past "Suggestions", the longest name (Alan, Nov 19) */
 .q-plan li strong { font-weight: 500; }
 /* A check before each free feature (Alan, Dec 4), drawn, so it never falls back to another font's glyph */
 .q-plan:not(.q-plan--lessons) li { position: relative; padding-left: 30px; }
-.q-plan:not(.q-plan--lessons) li::before { content: ""; position: absolute; left: 4px; top: calc(8px + 0.75em - 9px); width: 6px; height: 12px;
+.q-plan:not(.q-plan--lessons) li::before { content: ""; position: absolute; left: 4px; top: calc(5px + 0.75em - 9px); width: 6px; height: 12px;
   border: solid var(--accent); border-width: 0 2px 2px 0; transform: rotate(45deg); }
 .q-plan--lessons li { color: var(--muted); }
 /* A plus before each lesson (Alan, Dec 4): an add-on, where Free's checks are included; drawn, like the checks */
 .q-plan--lessons li, .q-pricing .q-plan--lessons li { position: relative; padding-left: 30px; }
-.q-plan--lessons li::before { content: ""; position: absolute; left: 3px; top: calc(8px + 0.75em - 6px); width: 12px; height: 12px;
+.q-plan--lessons li::before { content: ""; position: absolute; left: 3px; top: calc(5px + 0.75em - 6px); width: 12px; height: 12px;
   background: linear-gradient(var(--accent), var(--accent)) center / 100% 2px no-repeat, linear-gradient(var(--accent), var(--accent)) center / 2px 100% no-repeat; }
 .q-plan--lessons li strong { color: var(--ink); }
 
@@ -593,13 +597,14 @@
 /* Pricing's walking Puli (Alan, Dec 2), 175px, between the margin's other dogs and Questions' running one, with her
    wall of grass a little bigger too: centered in the margin where it's wide enough, otherwise 12px in from the window's edge. */
 @media (min-width: 1380px) {
-  #free .q-ewe, #free .q-tuft-at, #free .q-ewe-shadow { --w: 175px; --cx: max(calc(var(--w) / 2 + 12px), calc(var(--gutter) / 2)); right: auto; }
+  #free .q-ewe, #free .q-tuft-at, #free .q-ewe-shadow { --w: min(175px, calc((100vw - 1160px) / 2 + 4px));  /* only as wide as the margin, so she clears the Free list (Alan, Dec 4) */
+    --cx: max(calc(var(--w) / 2 + 12px), calc(var(--gutter) / 2)); right: auto; }
   #free .q-ewe { left: calc(var(--cx) - var(--w) / 2); }
   #free .q-ewe-shadow { width: calc(var(--w) * 0.78); left: calc(var(--cx) - var(--w) / 2 + var(--w) * 0.08); }  /* under her paws, tail to nose */
   #free .q-tuft-at { --k: 1.1; left: calc(var(--cx) - var(--w) / 2 + var(--w) * var(--f) - var(--tws) / 2); }
 }
 /* Where she's pushed toward the window's edge, under the Free list's foot, the section leaves her room (as for Questions). */
-@media (min-width: 1380px) and (max-width: 1499px) { #free { padding-bottom: 124px; } }  /* room for Puli under the longer, grouped lists (Alan, Dec 4) */
+@media (min-width: 1380px) { #free { padding-bottom: 64px; } }  /* Puli, in the left margin, clears the Free list, which now ends well above the Lessons column; so Pricing fits a 1440×900 screen (Alan, Dec 4) */
 
 /* The dogs at the foot of their sections where the margins are too narrow for them (Alan, Dec 3): below 1380px, each
    section's Puli, her grass, her shadow, and its poppies stand in the section's bottom padding, full size, as Questions'
