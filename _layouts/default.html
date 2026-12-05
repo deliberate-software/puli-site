@@ -14,32 +14,26 @@
 </main>
 {% include footer.html %}
 <script>
-  // Which of our links brought a visitor (Alan, Dec 4). Kit's Attribution needs what its own form script sends: the
-  // page's address (host), its utm_ tags (search), and the page the visitor came from (referrer); without a referrer
-  // Kit records nothing. They're taken from the first page of the visit with tags, kept for this tab only (no
-  // cookies), and filled into the sign-up form. As it's sent, the address carries the tags again and may go to Kit whole.
+  // Which of our links brought a visitor (Alan, Dec 4–5). Kit credits a sign-up's tags (utm_) from the address of the
+  // page before the form, its referrer, not from the form's own page (Kit's report, Dec 5: Kit's own embed was credited
+  // only when the tags were in the referrer). So the first page of the visit with tags is kept for this tab only (no
+  // cookies) and sent as the referrer; with no tags, the referrer is the page the visitor came from.
   (function () {
     try {
       var key = "puli-landing";
       if (/[?&]utm_/.test(location.search) && !sessionStorage.getItem(key))
-        sessionStorage.setItem(key, JSON.stringify({ host: location.href, search: location.search, referrer: document.referrer }));
-      var saved = null;
-      try { saved = JSON.parse(sessionStorage.getItem(key)); } catch (e) {}
-      var landing = saved && saved.search ? saved : { host: location.href, search: location.search, referrer: document.referrer };
+        sessionStorage.setItem(key, location.href);
+      var tagged = sessionStorage.getItem(key);
       var form = document.getElementById("join");
       if (!form) return;
-      form.elements.host.value = landing.host; form.elements.search.value = landing.search; form.elements.referrer.value = landing.referrer;
+      var page = { host: location.href, search: location.search, referrer: tagged || document.referrer };
+      form.elements.host.value = page.host; form.elements.search.value = page.search; form.elements.referrer.value = page.referrer;
       // Kit joins a sign-up to a visit record with the same ID; its own script sends one when the form appears. Ours
       // sends it only as someone signs up, with an ID made for that sign-up and kept nowhere, then sends the form.
       var match = form.action.match(/forms\/(\d+)\//);
       form.addEventListener("submit", function (e) {
         if (form.dataset.sent) return;
         e.preventDefault();
-        if (landing.search && !/[?&]utm_/.test(location.search))
-          history.replaceState(history.state, "", location.pathname + landing.search + location.hash);
-        var meta = document.createElement("meta");
-        meta.name = "referrer"; meta.content = "no-referrer-when-downgrade";
-        document.head.appendChild(meta);
         var id = window.crypto && crypto.randomUUID ? crypto.randomUUID() : Date.now() + "-" + Math.random().toString(16).slice(2);
         form.elements.user.value = id;
         var sent = false;
@@ -47,7 +41,7 @@
         if (!match) return send();
         fetch("https://app.convertkit.com/forms/" + match[1] + "/visit", { method: "POST",
           headers: { "Content-Type": "application/json", Accept: "application/json", "X-CKJS-Version": "6" },
-          body: JSON.stringify({ host: landing.host, referrer: landing.referrer, search: landing.search, user: id }) }).then(send, send);
+          body: JSON.stringify({ host: page.host, referrer: page.referrer, search: page.search, token: "", user: id }) }).then(send, send);
         setTimeout(send, 2500);   // never hold up a sign-up for long
       }, true);
     } catch (e) {}
