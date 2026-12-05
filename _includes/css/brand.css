@@ -343,7 +343,7 @@
 /* 06 Proof (Alan, Dec 3): each tester's words on a cream card, the menu bar's cream, with the screenshots' soft shadow
    and the app's 8px corners: a big amber opening mark, the quote in Plex Serif Light (no italics), and who said it
    beneath a rule. Two to a row; on phones, one. */
-.q-quotes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; margin-top: 48px; }
+.q-quotes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; margin-top: 48px; }
 .q-quote { display: flex; flex-direction: column; margin: 0; padding: 32px 32px 28px; border-radius: 8px; background: #FBF9F4; color: #27282B;
   box-shadow: 0 0 0 1px #BDB9B2, 0 12px 24px rgba(39, 40, 43, 0.08); }
 .q-quote::before { content: "\201C"; display: block; height: 30px; margin-bottom: 8px; font-family: var(--serif); font-size: 72px; line-height: 0.6; color: var(--accent); }
@@ -358,7 +358,7 @@
 .q-invite__title { margin: 0; font-family: var(--serif); font-weight: 300; font-size: 24px; line-height: 1.3; letter-spacing: -0.01em; color: #FBF8F3; }
 .q-invite p { margin: 10px 0 0; font-size: 17px; line-height: 1.5; color: #C3D3CF; }
 .q-invite .q-invite__actions { margin-top: auto; padding-top: 24px; }
-@media (max-width: 900px) { .q-quotes { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 1023px) { .q-quotes { grid-template-columns: minmax(0, 1fr); } }
 
 /* ---------- where your notes end up: People, Projects, Promises, from The Field mock ---------- */
 
