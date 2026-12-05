@@ -13,5 +13,26 @@
 {%- endif %}
 </main>
 {% include footer.html %}
+<script>
+  // Which of our links brought a visitor (Alan, Dec 4). Kit's Attribution reads the sign-up's Referer: the address
+  // of the page the form was sent from, with its utm_ tags. Browsers send another site only our domain by default,
+  // so just as the form is sent, and only then, the page lets this one request carry its whole address. And if the
+  // visitor arrived on another page with tags, those tags (kept for this tab only, no cookies) go back on the address first.
+  (function () {
+    try {
+      var key = "puli-landing";
+      if (/[?&]utm_/.test(location.search) && !sessionStorage.getItem(key)) sessionStorage.setItem(key, location.search);
+      document.addEventListener("submit", function (e) {
+        if (e.target.id !== "join") return;
+        var tags = sessionStorage.getItem(key);
+        if (tags && tags.charAt(0) === "?" && !/[?&]utm_/.test(location.search))
+          history.replaceState(history.state, "", location.pathname + tags + location.hash);
+        var meta = document.createElement("meta");
+        meta.name = "referrer"; meta.content = "no-referrer-when-downgrade";
+        document.head.appendChild(meta);
+      }, true);
+    } catch (e) {}
+  })();
+</script>
 </body>
 </html>
