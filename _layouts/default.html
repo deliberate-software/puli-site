@@ -14,19 +14,24 @@
 </main>
 {% include footer.html %}
 <script>
-  // Which of our links brought a visitor (Alan, Dec 4). Kit's Attribution reads the sign-up's Referer: the address
-  // of the page the form was sent from, with its utm_ tags. Browsers send another site only our domain by default,
-  // so just as the form is sent, and only then, the page lets this one request carry its whole address. And if the
-  // visitor arrived on another page with tags, those tags (kept for this tab only, no cookies) go back on the address first.
+  // Which of our links brought a visitor (Alan, Dec 4). Kit's Attribution needs what its own form script sends: the
+  // page's address (host), its utm_ tags (search), and the page the visitor came from (referrer); without a referrer
+  // Kit records nothing. They're taken from the first page of the visit with tags, kept for this tab only (no
+  // cookies), and filled into the sign-up form. As it's sent, the address carries the tags again and may go to Kit whole.
   (function () {
     try {
       var key = "puli-landing";
-      if (/[?&]utm_/.test(location.search) && !sessionStorage.getItem(key)) sessionStorage.setItem(key, location.search);
-      document.addEventListener("submit", function (e) {
-        if (e.target.id !== "join") return;
-        var tags = sessionStorage.getItem(key);
-        if (tags && tags.charAt(0) === "?" && !/[?&]utm_/.test(location.search))
-          history.replaceState(history.state, "", location.pathname + tags + location.hash);
+      if (/[?&]utm_/.test(location.search) && !sessionStorage.getItem(key))
+        sessionStorage.setItem(key, JSON.stringify({ host: location.href, search: location.search, referrer: document.referrer }));
+      var saved = null;
+      try { saved = JSON.parse(sessionStorage.getItem(key)); } catch (e) {}
+      var landing = saved && saved.search ? saved : { host: location.href, search: location.search, referrer: document.referrer };
+      var form = document.getElementById("join");
+      if (!form) return;
+      form.elements.host.value = landing.host; form.elements.search.value = landing.search; form.elements.referrer.value = landing.referrer;
+      form.addEventListener("submit", function () {
+        if (landing.search && !/[?&]utm_/.test(location.search))
+          history.replaceState(history.state, "", location.pathname + landing.search + location.hash);
         var meta = document.createElement("meta");
         meta.name = "referrer"; meta.content = "no-referrer-when-downgrade";
         document.head.appendChild(meta);
