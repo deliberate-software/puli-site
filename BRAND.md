@@ -2,6 +2,8 @@
 
 Notes to ourselves, not a page. This file is getpuli.com's brand guide; the company's, Deliberate Software, is `~/dev/deliberate-software.github.io/BRAND.md`. Where this file and the live site disagree, the site wins, and this file needs updating.
 
+The strategy behind the copy (the Golden Circle, the customer payoff, free versus Lessons, and what each section of the home page is for) is in the Golden Circle PDF, kept private in the puli-assets repo: `~/dev/puli-assets/brand/Puli Golden Circle.pdf`. Read it before writing new copy. This file records what the site says; the PDF explains why.
+
 Copy is Alan's. Apply his line edits as he writes them, with the site's typography: curly quotes and apostrophes, the middle dot in eyebrows.
 
 The app. Its site, getpuli.com, is the home page, How Lessons Work, the Handler’s Guide (with a page per lesson), Support, Privacy, Terms, Marks, Acknowledgements, a 404, a sample meeting (`/meeting/`, kept out of search) that Join Meeting opens in Puli's sample journals, and a job posting for a herding dog (`/jobs/`, kept out of search) that Group Product Manager Search's Job posting link opens.
