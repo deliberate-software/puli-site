@@ -29,12 +29,26 @@
       var form = document.getElementById("join");
       if (!form) return;
       form.elements.host.value = landing.host; form.elements.search.value = landing.search; form.elements.referrer.value = landing.referrer;
-      form.addEventListener("submit", function () {
+      // Kit joins a sign-up to a visit record with the same ID; its own script sends one when the form appears. Ours
+      // sends it only as someone signs up, with an ID made for that sign-up and kept nowhere, then sends the form.
+      var match = form.action.match(/forms\/(\d+)\//);
+      form.addEventListener("submit", function (e) {
+        if (form.dataset.sent) return;
+        e.preventDefault();
         if (landing.search && !/[?&]utm_/.test(location.search))
           history.replaceState(history.state, "", location.pathname + landing.search + location.hash);
         var meta = document.createElement("meta");
         meta.name = "referrer"; meta.content = "no-referrer-when-downgrade";
         document.head.appendChild(meta);
+        var id = window.crypto && crypto.randomUUID ? crypto.randomUUID() : Date.now() + "-" + Math.random().toString(16).slice(2);
+        form.elements.user.value = id;
+        var sent = false;
+        function send() { if (sent) return; sent = true; form.dataset.sent = "1"; form.submit(); }
+        if (!match) return send();
+        fetch("https://app.convertkit.com/forms/" + match[1] + "/visit", { method: "POST",
+          headers: { "Content-Type": "application/json", Accept: "application/json", "X-CKJS-Version": "6" },
+          body: JSON.stringify({ host: landing.host, referrer: landing.referrer, search: landing.search, user: id }) }).then(send, send);
+        setTimeout(send, 2500);   // never hold up a sign-up for long
       }, true);
     } catch (e) {}
   })();

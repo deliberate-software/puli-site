@@ -442,10 +442,13 @@ body_class: is-puli
     <form class="q-join" id="join" action="{{ site.kit.form_action }}" method="post">
       <input type="hidden" name="tags[]" value="{{ app.kit_tag_id }}">
       {%- comment -%} For Kit's Attribution (Alan, Dec 4): the fields Kit's own form script sends (host, the page's address;
-        search, its utm_ tags; referrer, the page before it, without which Kit records nothing), filled by the layout's script. {%- endcomment %}
+        search, its utm_ tags; referrer, the page before it, without which Kit records nothing; user, one sign-up's own ID,
+        joining it to its visit record), filled by the layout's script. {%- endcomment %}
       <input type="hidden" name="host">
       <input type="hidden" name="search">
       <input type="hidden" name="referrer">
+      <input type="hidden" name="user">
+      <input type="hidden" name="ckjs_version" value="6">
       <label class="q-join__label" for="join-email">Email address</label>
       <input class="q-join__email" id="join-email" name="email_address" type="email" autocomplete="email" placeholder="you@example.com" required>
       <button class="nav__cta q-hero__cta q-join__button" type="submit">Join the beta</button>
