@@ -16,14 +16,15 @@
 <script>
   // Which of our links brought a visitor (Alan, Dec 4–5). Kit credits a sign-up's tags (utm_) from the address of the
   // page before the form, its referrer, not from the form's own page (Kit's report, Dec 5: Kit's own embed was credited
-  // only when the tags were in the referrer). So the first page of the visit with tags is kept for this tab only (no
-  // cookies) and sent as the referrer; with no tags, the referrer is the page the visitor came from.
+  // only when the tags were in the referrer). So the latest page of ours opened with tags is kept for this tab only
+  // (no cookies) and sent as the referrer; with no tags, the referrer is the page the visitor came from. (A new key:
+  // the Dec 4 script kept something else under "puli-landing", which a tab can still hold.)
   (function () {
     try {
-      var key = "puli-landing";
-      if (/[?&]utm_/.test(location.search) && !sessionStorage.getItem(key))
-        sessionStorage.setItem(key, location.href);
+      var key = "puli-tagged";
+      if (/[?&]utm_/.test(location.search)) sessionStorage.setItem(key, location.href);
       var tagged = sessionStorage.getItem(key);
+      if (tagged && tagged.indexOf(location.origin + "/") !== 0) tagged = null;
       var form = document.getElementById("join");
       if (!form) return;
       var page = { host: location.href, search: location.search, referrer: tagged || document.referrer };
