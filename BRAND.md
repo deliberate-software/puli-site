@@ -28,7 +28,7 @@ Every section has one job. If a line fits none of them, cut it.
    - **Promises:** every task in one place.
 4. **Lessons.** "Teach Puli new tricks." Lead: "Puli already knows how to herd your thoughts. Lessons are paid features that prepare you for what’s next and help you make Puli your own." Then two groups, each under a label: "Preparation · Be ready for what’s next" (Today, Triage, Progress, Explore), and "Personalization · Make Puli your own" (Themes, Typography). A row each for Today, Triage, Progress, Explore, Themes, and Typography, with its screenshot.
 5. **Pricing.** "Free. Forever." Lead: "Everything you need to capture, organize, and recall your thoughts is free, forever. Lessons teach Puli new tricks to help you prepare for what’s next, or make Puli your own. Pricing to be announced before launch. See How Lessons Work." The Lessons card ends with the beta callout: "Try every lesson for free during the beta.", then in small type, "Puli is ready for your feedback, today. Help us determine the final feature set and pricing.", with the "Join the beta" button beside it on the right.
-6. **Trust.** "We promise." (Not "Privacy": that's only the first promise, and the footer's Privacy link is the policy.) We will never abuse your privacy. We will never steal your attention. We will never revoke your purchases.
+6. **Principles** (called Trust until Dec 4). "We promise." (Not "Privacy": that's only the first promise, and the footer's Privacy link is the policy.) We will never abuse your privacy. We will never steal your attention. We will never revoke your purchases.
 7. **FAQ** (called Questions until Dec 4; its heading is still "Questions?"), then **Proof:** "Who’s a good dog?" Three columns: a tester's words, then Alan's ("I'm biased, of course…", as founder), a quote to a card, and an invitation to join the beta. More testers' words will come from the beta.
 8. **About:** Alan's note, signed.
 9. **The closing scene:** the icon, "Puli: A good dog for busy humans.", and the pasture, with the sign-up in the grass: just the email field and "Join the beta" (Dec 3). Every "Join the beta" button brings you down to it, so everyone reaches the pasture.
@@ -38,7 +38,7 @@ Every section has one job. If a line fits none of them, cut it.
 The page is pale teal, with light screenshots and a cream menu bar. There's no dark version: the site looks the same whatever the visitor's Mac is set to (Dec 3).
 
 - **Colors:** pale teal `#CFE1DD`, charcoal `#1F2023` text, muted `#44514E`, lines `#B1C9C4`. The accent is poppy: burnt poppy `#A3440E` on the light bands and cream, apricot `#F9A66C` on dark teal, and poppy orange `#F28A24` on every button.
-- **Menu bar:** the app editor's cream `#FBF9F4` with charcoal `#27282B` text. It shows the icon, "Puli for Mac", and the links: Why, How, Lessons, Pricing, Trust, FAQ (Dec 4). The footer still lists Proof and About too.
+- **Menu bar:** the app editor's cream `#FBF9F4` with charcoal `#27282B` text. It shows the icon, "Puli for Mac", and the links: Why, How, Lessons, Pricing, Principles, FAQ (Dec 4). The footer still lists Proof and About too.
 - **Tags:** pills in the app's colors. People are blue, organizations plum, projects green.
 - **Type:** headings in IBM Plex Serif Light; text in Instrument Sans, the app's text face. On pages, h2 is 44px and h3 is Plex Serif Light at 26px, with no bold lead-ins.
 - **No italics,** except Alan's About note on the home page, which reads like a quote.
