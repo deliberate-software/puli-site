@@ -96,7 +96,7 @@ They have three things in common:
 
 They run from meeting to meeting, managing several people and several projects. They have tasks of their own, and tasks they've handed to others. This is the primary audience, and the one the home page speaks to first.
 
-Likely objection: "Can I use this at work?" Puli's privacy answers it: everything stays on the Mac, encrypted, and nothing is sent to us or anyone.
+Likely objection: "Can I use this at work?" Puli encrypts notes on your Mac. iCloud backup is optional. Your journal contents are end-to-end encrypted in iCloud when Advanced Data Protection is on for your Apple Account. We never see your notes.
 
 ### Agency owners
 
