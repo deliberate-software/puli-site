@@ -9,15 +9,27 @@
       <span class="nav__toggle-bar"></span>
     </button>
     <div class="nav__links" id="nav-links">
-      {%- comment -%} The home page's sections, in short (Alan, Nov 19); Questions is FAQ, and Proof and About are left out (Alan, Dec 4). {%- endcomment %}
+      {%- comment -%} The home page's sections, in short (Alan, Nov 19); Questions is FAQ (Alan, Dec 4). {%- endcomment %}
+      {%- if page.nav_short %}
+      {%- comment -%} The home page's own short menu (Dec 6): its sections, on the page itself. {%- endcomment %}
+      <a class="nav__link" href="#why">Why</a>
+      <a class="nav__link" href="#how">How</a>
+      <a class="nav__link" href="#lessons">Lessons</a>
+      <a class="nav__link" href="#beliefs">Principles</a>
+      <a class="nav__link" href="#questions">FAQ</a>
+      <a class="nav__link" href="#about">About</a>
+      {%- else %}
+      {%- comment -%} The same sections, from any other page (Dec 6). {%- endcomment %}
       <a class="nav__link" href="{{ '/' | relative_url }}#why">Why</a>
-      <a class="nav__link" href="{{ '/' | relative_url }}#what">How</a>
+      <a class="nav__link" href="{{ '/' | relative_url }}#how">How</a>
       <a class="nav__link" href="{{ '/' | relative_url }}#lessons">Lessons</a>
-      <a class="nav__link" href="{{ '/' | relative_url }}#free">Pricing</a>
       <a class="nav__link" href="{{ '/' | relative_url }}#beliefs">Principles</a>
       <a class="nav__link" href="{{ '/' | relative_url }}#questions">FAQ</a>
+      <a class="nav__link" href="{{ '/' | relative_url }}#about">About</a>
+      {%- endif %}
     </div>
-    {%- comment -%} Until Puli is in the App Store, the menu bar's button leads to the mailing list at the foot of the home page (Alan, Nov 19). {%- endcomment %}
-    <div class="nav__badge"><a class="nav__cta" href="{{ '/' | relative_url }}#join">Join the beta</a></div>
+    {%- comment -%} Until Puli is in the App Store, the menu bar's button opens the beta's sign-up, a pop-up on the home page
+      (Alan, Dec 6); from another page it goes there, and the pop-up opens. {%- endcomment %}
+    <div class="nav__badge"><a class="nav__cta" href="{% unless page.nav_short %}{{ '/' | relative_url }}{% endunless %}#join">Join the beta</a></div>
   </nav>
 </header>

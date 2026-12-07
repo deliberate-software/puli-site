@@ -2,52 +2,56 @@
 layout: default
 full_title: Puli for Mac
 body_class: is-puli
+nav_short: true   # the header's and footer's short menus, to this page's own sections
 ---
 {%- assign app = site.apps | where: "name", "Puli" | first -%}
 {%- comment -%}
-  The home page, in the Quiet Instrument direction. BRAND.md sets out its sections, top to bottom; Alan sets the copy
-  line by line. If a line fits no section, cut it. The three pillars are How Puli Works (People, Projects, Promises).
-  The hero shows the screenshot at /assets/images/puli/hero.png (about 2400px wide). The site is light only (Alan,
-  Dec 3). (The typed stand-in note is gone: Alan, Nov 20.)
-  What the screenshot shows (Alan, Nov 18): meeting notes in the editor; the calendar and contextual
-  information in the context pane; and the sidebar, though maybe not the notes list.
+  The home page for the beta (Alan, Dec 6), which replaced the Quiet Instrument page. The hero names Puli's difference
+  (your thoughts, in context) and points at the beta; Why bills its two beliefs side by side, each against a rival; How
+  tells its story sideways, on cream; Lessons carries the beta's offer; Principles; FAQ, the beta's questions, opening
+  one at a time; About; and the closing meadow. Every Join the beta button opens the sign-up pop-up. Pricing and Proof
+  are gone. The screenshot is at /assets/images/puli/hero.png. The site is light only (Alan, Dec 3).
 {%- endcomment -%}
 
-<section class="q-hero" id="top" aria-labelledby="q-title">
+<section class="r-hero" id="top" aria-labelledby="r-title">
   <div class="q-pasture" aria-hidden="true">
     <img class="q-pasture__right" src="{{ '/assets/images/puli/meadow/poppies-flat-4.avif' | relative_url }}" alt="" width="397" height="221">
-    {%- comment -%} Puli at work on the left, crouched, eyes on the page, with short grass at her hind paws and a soft
-      shadow under her; the poppies on the right (Alan, Nov 22) {%- endcomment %}
     <div class="q-pasture__left q-pasture__puli">
     <span class="q-pasture__shadow"></span>
     <img class="q-pasture__dog" src="{{ '/assets/images/puli/pack/pack-herding.avif' | relative_url }}" alt="" width="300" height="226">
     <img class="q-pasture__tuft" src="{{ '/assets/images/puli/meadow/grass-flat-5.avif' | relative_url }}" alt="" width="158" height="85" style="--x: 2px; width: 34px">
     <img class="q-pasture__tuft q-pasture__tuft--flip" src="{{ '/assets/images/puli/meadow/grass-flat-1.avif' | relative_url }}" alt="" width="180" height="86" style="--x: 26px; width: 30px">
     <img class="q-pasture__tuft" src="{{ '/assets/images/puli/meadow/grass-flat-2.avif' | relative_url }}" alt="" width="167" height="95" style="--x: 50px; width: 22px">
+    {%- comment -%} more grass by her hind legs (Alan, Dec 6) {%- endcomment %}
+    <img class="q-pasture__tuft q-pasture__tuft--flip" src="{{ '/assets/images/puli/meadow/grass-flat-8.avif' | relative_url }}" alt="" width="368" height="235" style="--x: -8px; width: 44px">
+    <img class="q-pasture__tuft" src="{{ '/assets/images/puli/meadow/grass-flat-1.avif' | relative_url }}" alt="" width="180" height="86" style="--x: 14px; width: 38px">
+    <img class="q-pasture__tuft q-pasture__tuft--flip" src="{{ '/assets/images/puli/meadow/grass-flat-10.avif' | relative_url }}" alt="" width="128" height="126" style="--x: 36px; width: 30px">
+    <img class="q-pasture__tuft" src="{{ '/assets/images/puli/meadow/grass-flat-5.avif' | relative_url }}" alt="" width="158" height="85" style="--x: 60px; width: 34px">
+    <img class="q-pasture__tuft" src="{{ '/assets/images/puli/meadow/grass-flat-8.avif' | relative_url }}" alt="" width="368" height="235" style="--x: 24px; width: 42px">
+    <img class="q-pasture__tuft q-pasture__tuft--flip" src="{{ '/assets/images/puli/meadow/grass-flat-2.avif' | relative_url }}" alt="" width="167" height="95" style="--x: 46px; width: 32px">
     </div>
   </div>
-  <div class="q-wrap">
-    <div class="q-hero__head">
-      <h1 class="q-hero__title" id="q-title">Herd your thoughts.</h1>
-      <div class="q-hero__aside">
-        <p class="q-hero__sub">Puli is a private note-taking app for people who live in&nbsp;meetings. It organizes your notes as you write, then recalls them through the people, projects, and promises in your&nbsp;life. The context you need, when and where you need&nbsp;it. <strong>Free&nbsp;forever.</strong></p>
-        {%- comment -%} Join the beta (Alan, Dec 3): down to the sign-up in the closing meadow, the cursor in its field. {%- endcomment %}
-        <p class="q-hero__actions"><a class="nav__cta q-hero__cta" href="{{ '/' | relative_url }}#join">Join the beta</a></p>
-        <p class="q-hero__soon">Coming soon to the Mac App&nbsp;Store. Requires macOS&nbsp;15+.</p>
+  <div class="q-wrap r-hero__stack">
+    <div class="r-hero__head">
+      {%- comment -%} One line, no sub line; its room goes to the app (Alan, Dec 6). It was "Notes that connect the dots. /
+        For people who live in meetings." {%- endcomment %}
+      <h1 class="r-hero__title" id="r-title">Your thoughts. In&nbsp;context.</h1>
+      {%- comment -%} the sub line, and the button beside it (Alan, Dec 6) {%- endcomment %}
+      <div class="r-hero__offer">
+        <p class="r-hero__sub">Puli for Mac, in beta&nbsp;now.</p>
+        <a class="nav__cta q-hero__cta" href="#join">Join the beta</a>
       </div>
     </div>
-
-    {%- comment -%} AVIF first, a seventh the size of the PNGs, which stay for browsers without AVIF; a 1200px copy for
-      smaller windows. The hero is the first thing anyone sees, so it loads ahead of everything else. Click it to see it
-      enlarged, at full size (data-full; see marks.js). {%- endcomment %}
-    <figure class="q-shot"><picture>
+    {%- comment -%} The app beneath the title, as large as the screen allows, the sign-up under it (Alan, Dec 6). {%- endcomment %}
+    <figure class="q-shot r-hero__shot"><picture>
       <source srcset="{{ '/assets/images/puli/hero-1200.avif' | relative_url }} 1200w, {{ '/assets/images/puli/hero.avif' | relative_url }} 2122w" sizes="(min-width: 1100px) 1000px, 92vw" type="image/avif">
       <img src="{{ '/assets/images/puli/hero.png' | relative_url }}" width="2122" height="1404" fetchpriority="high" data-full="{{ '/assets/images/puli/hero.avif' | relative_url }}" alt="Puli on a Mac: a 1:1 note with Maya Chen, with her page open beside it.">
     </picture></figure>
   </div>
 </section>
 
-<section class="q-section q-section--teal" id="why" aria-labelledby="why-heading">
+<div class="r-hold">
+<section class="r-screen r-why q-section q-section--teal" id="why" aria-labelledby="why-heading">
   <img class="q-ewe q-ewe--low q-ewe--lower" src="{{ '/assets/images/puli/pack/pack-standing.avif' | relative_url }}" alt="" width="300" height="246" aria-hidden="true" loading="lazy">
   {%- comment -%} a wall of short grass along the border, a little longer than the sheep (Alan, Nov 19) {%- endcomment %}
   <img class="q-tuft-at" src="{{ '/assets/images/puli/meadow/grass-flat-1.avif' | relative_url }}" alt="" width="180" height="86" style="--f: 0; --tw: 46px; --b: 0px" aria-hidden="true" loading="lazy">
@@ -61,65 +65,108 @@ body_class: is-puli
   <img class="q-tuft-at" src="{{ '/assets/images/puli/meadow/grass-flat-2.avif' | relative_url }}" alt="" width="167" height="95" style="--f: 0.824; --tw: 46px; --b: 0px" aria-hidden="true" loading="lazy">
   <img class="q-tuft-at q-tuft-at--flip" src="{{ '/assets/images/puli/meadow/grass-flat-1.avif' | relative_url }}" alt="" width="180" height="86" style="--f: 0.932; --tw: 40px; --b: 0px" aria-hidden="true" loading="lazy">
   <img class="q-tuft-at" src="{{ '/assets/images/puli/meadow/grass-flat-5.avif' | relative_url }}" alt="" width="158" height="85" style="--f: 1.04; --tw: 44px; --b: 0px" aria-hidden="true" loading="lazy">
+  {%- comment -%} more grass beneath her (Alan, Dec 6): a second row between the first row's tufts, and fuller clumps {%- endcomment %}
+  <img class="q-tuft-at" src="{{ '/assets/images/puli/meadow/grass-flat-2.avif' | relative_url }}" alt="" width="167" height="95" style="--f: 0.12; --tw: 42px; --b: 0px" aria-hidden="true" loading="lazy">
+  <img class="q-tuft-at q-tuft-at--flip" src="{{ '/assets/images/puli/meadow/grass-flat-10.avif' | relative_url }}" alt="" width="128" height="126" style="--f: 0.23; --tw: 36px; --b: 0px" aria-hidden="true" loading="lazy">
+  <img class="q-tuft-at" src="{{ '/assets/images/puli/meadow/grass-flat-5.avif' | relative_url }}" alt="" width="158" height="85" style="--f: 0.34; --tw: 40px; --b: 0px" aria-hidden="true" loading="lazy">
+  <img class="q-tuft-at" src="{{ '/assets/images/puli/meadow/grass-flat-1.avif' | relative_url }}" alt="" width="180" height="86" style="--f: 0.56; --tw: 42px; --b: 0px" aria-hidden="true" loading="lazy">
+  <img class="q-tuft-at" src="{{ '/assets/images/puli/meadow/grass-flat-2.avif' | relative_url }}" alt="" width="167" height="95" style="--f: 0.77; --tw: 44px; --b: 0px" aria-hidden="true" loading="lazy">
+  <img class="q-tuft-at" src="{{ '/assets/images/puli/meadow/grass-flat-5.avif' | relative_url }}" alt="" width="158" height="85" style="--f: 0.99; --tw: 40px; --b: 0px" aria-hidden="true" loading="lazy">
+  {%- comment -%} poppies in the left margin, across from her (Alan, Dec 6) {%- endcomment %}
+  {% include poppy.html n=4 set="meadow" side="left" w=150 %}
   <div class="q-wrap">
-    <p class="q-caps q-caps--body" id="why-heading"><span class="q-num">01</span>Why Puli</p>
-    <div class="q-pair">
-      <div class="q-point">
-        <h2 class="q-h2">Thoughts are fleeting. Write them&nbsp;down.</h2>
-        <p class="q-lede">Everyone’s racing to record, transcribe, and summarize your meetings. But transcripts only capture what was said. A note captures what you thought. What mattered. The promises made. The ideas quietly sparked.</p>
+    {%- comment -%} Co-billed, like two stars on a movie poster (Alan, Dec 6): each belief takes on a rival, with equal
+      billing either side of a hairline, left-aligned and level; the paragraphs are each star's credit, and the foot
+      carries the Join the beta button; the left block is set right, against the hairline. {%- endcomment %}
+    <p class="q-caps q-caps--body r-bill__eyebrow" id="why-heading"><span class="q-num">01</span>Why Puli</p>
+    <div class="r-bill">
+      <div class="r-bill__star">
+        <p class="q-pen__kicker">vs. AI note takers</p>
+        <h2 class="r-bill__name"><span>Thoughts are fleeting.</span> <span>Write them down.</span></h2>
+        <p class="r-bill__credit">Everyone’s racing to record, transcribe, and summarize your meetings. But transcripts only capture what was said.</p>
+        <p class="r-bill__credit">A note captures what you thought. The context unspoken. The meetings unrecorded. The ideas quietly sparked.</p>
       </div>
-      <div class="q-point">
-        <h2 class="q-h2">Keep&nbsp;them&nbsp;in&nbsp;context, not&nbsp;folders.</h2>
-        <p class="q-lede">Most note-taking apps make you pick a folder. But a note about Dana and the Q3 launch belongs to both. Puli keeps your thoughts in context, and recalls them through the people, projects, and promises they touch, right when you need them.</p>
+      <div class="r-bill__star r-bill__star--high">
+        <p class="q-pen__kicker">vs. other notes apps</p>
+        <h2 class="r-bill__name"><span>Notes get buried.</span> <span>Puli digs them up.</span></h2>
+        <p class="r-bill__credit">Notes are only worth taking if you can find them again when you need them. Most note-taking apps leave that work to&nbsp;you.</p>
+        <p class="r-bill__credit">Puli is different. It follows the people and projects you mention, and resurfaces information when&nbsp;relevant.</p>
       </div>
     </div>
+    <div class="r-bill__cta"><a class="nav__cta q-hero__cta" href="#join">Join the beta</a></div>
   </div>
 </section>
+</div>
 
-<section class="q-section q-section--pasture" id="what" aria-labelledby="how-heading">
-  <span class="q-ewe-shadow" aria-hidden="true"></span>
-  <img class="q-ewe q-ewe--left q-ewe--grazing q-ewe--sniffing" src="{{ '/assets/images/puli/pack/pack-sniffer-480.avif' | relative_url }}" alt="" width="480" height="302" style="transform: scaleX(-1)" aria-hidden="true" loading="lazy">
-  <img class="q-tuft-at q-tuft-at--left q-tuft-at--flip" src="{{ '/assets/images/puli/meadow/grass-flat-5.avif' | relative_url }}" alt="" width="158" height="85" style="--f: 0.07; --tw: 24px; --b: 0px" aria-hidden="true" loading="lazy">
-  <img class="q-tuft-at q-tuft-at--left" src="{{ '/assets/images/puli/meadow/grass-flat-2.avif' | relative_url }}" alt="" width="167" height="95" style="--f: 0.21; --tw: 44px; --b: 0px" aria-hidden="true" loading="lazy">
-  <img class="q-tuft-at q-tuft-at--left" src="{{ '/assets/images/puli/meadow/grass-flat-1.avif' | relative_url }}" alt="" width="180" height="86" style="--f: 0.58; --tw: 40px; --b: 0px" aria-hidden="true" loading="lazy">
-  <img class="q-nibble" src="{{ '/assets/images/puli/meadow/grass-flat-5.avif' | relative_url }}" alt="" width="158" height="85" aria-hidden="true" loading="lazy">
-  {% include poppy.html n=6 set="meadow" side="right" w=170 %}
-  <div class="q-wrap">
-    <header class="q-head q-head--wide">
-      <p class="q-caps q-caps--body"><span class="q-num">02</span>How Puli Works</p>
-      <h2 class="q-h2 q-h2--oneline" id="how-heading">Recall your thoughts through their&nbsp;connections.</h2>
-    </header>
-    {%- comment -%} From The Field mock: where your notes end up, a row each, alternating sides. {%- endcomment %}
-    <div class="q-pens" aria-label="Where your notes end up">
-      <article class="q-pen">
-        <div class="q-pen__copy">
+<section class="q-section q-section--pasture r-how" id="how" aria-labelledby="how-heading">
+  {%- comment -%} The story, told sideways (Alan, Dec 6): one screen, the heading, tabs and panels together, held in place
+    while scrolling down glides from People to Projects to Promises, resting on each. On a small or short window, or with
+    reduced motion, the three simply stack. {%- endcomment %}
+  <div class="r-story" style="--n: 3">
+    <div class="r-story__stage">
+      {%- comment -%} Puli and the poppies in the held screen, so they stay in view the whole way through (Alan, Dec 6) {%- endcomment %}
+      <span class="q-ewe-shadow" aria-hidden="true"></span>
+      <img class="q-ewe q-ewe--left q-ewe--grazing q-ewe--sniffing" src="{{ '/assets/images/puli/pack/pack-sniffer-480.avif' | relative_url }}" alt="" width="480" height="302" style="transform: scaleX(-1)" aria-hidden="true" loading="lazy">
+      <img class="q-tuft-at q-tuft-at--left q-tuft-at--flip" src="{{ '/assets/images/puli/meadow/grass-flat-5.avif' | relative_url }}" alt="" width="158" height="85" style="--f: 0.07; --tw: 24px; --b: 0px" aria-hidden="true" loading="lazy">
+      <img class="q-tuft-at q-tuft-at--left" src="{{ '/assets/images/puli/meadow/grass-flat-2.avif' | relative_url }}" alt="" width="167" height="95" style="--f: 0.21; --tw: 44px; --b: 0px" aria-hidden="true" loading="lazy">
+      <img class="q-tuft-at q-tuft-at--left" src="{{ '/assets/images/puli/meadow/grass-flat-1.avif' | relative_url }}" alt="" width="180" height="86" style="--f: 0.58; --tw: 40px; --b: 0px" aria-hidden="true" loading="lazy">
+      {%- comment -%} more grass under her (Alan, Dec 6) {%- endcomment %}
+      <img class="q-tuft-at q-tuft-at--left" src="{{ '/assets/images/puli/meadow/grass-flat-1.avif' | relative_url }}" alt="" width="180" height="86" style="--f: -0.02; --tw: 30px; --b: 0px" aria-hidden="true" loading="lazy">
+      <img class="q-tuft-at q-tuft-at--left q-tuft-at--flip" src="{{ '/assets/images/puli/meadow/grass-flat-5.avif' | relative_url }}" alt="" width="158" height="85" style="--f: 0.14; --tw: 28px; --b: 0px" aria-hidden="true" loading="lazy">
+      <img class="q-tuft-at q-tuft-at--left" src="{{ '/assets/images/puli/meadow/grass-flat-8.avif' | relative_url }}" alt="" width="368" height="235" style="--f: 0.3; --tw: 36px; --b: 0px" aria-hidden="true" loading="lazy">
+      <img class="q-tuft-at q-tuft-at--left q-tuft-at--flip" src="{{ '/assets/images/puli/meadow/grass-flat-2.avif' | relative_url }}" alt="" width="167" height="95" style="--f: 0.42; --tw: 28px; --b: 0px" aria-hidden="true" loading="lazy">
+      <img class="q-tuft-at q-tuft-at--left" src="{{ '/assets/images/puli/meadow/grass-flat-5.avif' | relative_url }}" alt="" width="158" height="85" style="--f: 0.5; --tw: 30px; --b: 0px" aria-hidden="true" loading="lazy">
+      <img class="q-tuft-at q-tuft-at--left q-tuft-at--flip" src="{{ '/assets/images/puli/meadow/grass-flat-1.avif' | relative_url }}" alt="" width="180" height="86" style="--f: 0.68; --tw: 30px; --b: 0px" aria-hidden="true" loading="lazy">
+      <img class="q-tuft-at q-tuft-at--left" src="{{ '/assets/images/puli/meadow/grass-flat-2.avif' | relative_url }}" alt="" width="167" height="95" style="--f: 0.78; --tw: 26px; --b: 0px" aria-hidden="true" loading="lazy">
+      <img class="q-nibble" src="{{ '/assets/images/puli/meadow/grass-flat-5.avif' | relative_url }}" alt="" width="158" height="85" aria-hidden="true" loading="lazy">
+      {% include poppy.html n=6 set="meadow" side="right" w=170 %}
+      <div class="q-wrap r-story__inner">
+        <header class="q-head q-head--wide r-story__head">
+          <p class="q-caps q-caps--body"><span class="q-num">02</span>How Puli Works</p>
+          <h2 class="q-h2" id="how-heading">Herd your thoughts.</h2>
+          <p class="q-lede">Puli recalls your notes through the people, projects, and promises in your life, providing the context you need, when and where you need&nbsp;it.</p>
+        </header>
+        {%- comment -%} Where you are: three dots between the lede and the slides, at the left, the eyebrows naming each (Alan, Dec 6: no tabs). {%- endcomment %}
+        <div class="r-story__tabs" role="tablist" aria-label="Where your notes end up" hidden>
+          <button class="r-story__tab" type="button" role="tab" aria-controls="panel-people" aria-selected="true" aria-label="People"></button>
+          <button class="r-story__tab" type="button" role="tab" aria-controls="panel-projects" aria-selected="false" aria-label="Projects" tabindex="-1"></button>
+          <button class="r-story__tab" type="button" role="tab" aria-controls="panel-promises" aria-selected="false" aria-label="Promises" tabindex="-1"></button>
+        </div>
+        <div class="r-story__viewport">
+          <div class="r-story__track">
+      <article class="r-panel" id="panel-people" data-i="0">
+        <div class="r-panel__copy">
           <p class="q-pen__kicker">People</p>
-          <h3 class="q-pen__title">Everyone you talk to has a page.</h3>
+          <h3 class="q-pen__title">Never forget what&nbsp;matters.</h3>
           <p>Type <span class="q-person">@Luis-Ortega</span> in any note, and that line lands on Luis’s page, with everything else you’ve written about them. Before your next 1:1, it’s all there.</p>
         </div>
         {% include pen-shot.html name="people" label="a person’s page" alt="Luis Ortega’s page in Puli, beside a weekly staff meeting note." shot="Luis Ortega's page in the context pane, beside the Weekly staff note, from Fernwood in the free version: About and Mentioned with showing." %}
       </article>
-      <article class="q-pen">
-        <div class="q-pen__copy">
+      <article class="r-panel" id="panel-projects" data-i="1">
+        <div class="r-panel__copy">
           <p class="q-pen__kicker">Projects</p>
-          <h3 class="q-pen__title">Every project keeps its own thread.</h3>
-          <p>Type <span class="q-project">#Mobile-3</span>, and the note joins the project, whichever meeting it came from. See who it comes up with, and what’s been said lately.</p>
+          <h3 class="q-pen__title">Never fumble for relevant&nbsp;notes.</h3>
+          <p>Type <span class="q-project">#Mobile-3</span>, and the note joins the project. Clicking the tag pulls up the entire project’s history, including notes from status meetings, 1:1s, and any other related&nbsp;thoughts.</p>
         </div>
         {% include pen-shot.html name="projects" label="a project’s page" alt="The Mobile 3 project’s page in Puli, beside its launch note." shot="the Mobile 3 project page beside its launch note, from Fernwood in the free version: About, Mentioned with, and its notes showing." %}
       </article>
-      <article class="q-pen">
-        <div class="q-pen__copy">
+      <article class="r-panel" id="panel-promises" data-i="2">
+        <div class="r-panel__copy">
           <p class="q-pen__kicker">Promises</p>
-          <h3 class="q-pen__title">Every task in one place.</h3>
+          <h3 class="q-pen__title">Never lose track of a&nbsp;promise.</h3>
           <p>Start a line with <span class="q-code">[]</span>, and it’s a task. Give it a due date and a priority, and Puli gathers every task from every note into one list, so nothing wanders off.</p>
         </div>
         {% include pen-shot.html name="promises" label="the Tasks list" alt="Puli’s Tasks list: tasks and promises gathered from your notes, with priorities and due dates." shot="the free Tasks list, sorted by priority, from Fernwood: tasks and promises gathered from your notes, with priorities and due dates." %}
       </article>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="q-section q-section--teal q-lessons" id="lessons" aria-labelledby="lessons-heading">
+<div class="r-hold">
+<section class="r-screen q-section q-section--teal q-lessons" id="lessons" aria-labelledby="lessons-heading">
   {%- comment -%} Foliage in the left margin (Alan, Dec 2): poppies, with grass at either side {%- endcomment %}
   {% include poppy.html n=2 set="meadow" side="left" w=130 %}
   <img class="q-tuft-at q-tuft-at--left" src="{{ '/assets/images/puli/meadow/grass-flat-1.avif' | relative_url }}" alt="" width="180" height="86" style="--f: 0.15; --tw: 46px; --b: 0px" aria-hidden="true" loading="lazy">
@@ -130,155 +177,86 @@ body_class: is-puli
   <img class="q-tuft-at q-tuft-at--flip" src="{{ '/assets/images/puli/meadow/grass-flat-5.avif' | relative_url }}" alt="" width="158" height="85" style="--k: 0.75; --f: 0.9; --tw: 40px; --b: 0px" aria-hidden="true" loading="lazy">
   <img class="q-tuft-at" src="{{ '/assets/images/puli/meadow/grass-flat-1.avif' | relative_url }}" alt="" width="180" height="86" style="--k: 0.75; --f: 0.08; --tw: 40px; --b: 0px" aria-hidden="true" loading="lazy">
   <img class="q-tuft-at" src="{{ '/assets/images/puli/meadow/grass-flat-2.avif' | relative_url }}" alt="" width="167" height="95" style="--k: 0.75; --f: 0.5; --tw: 34px; --b: 0px" aria-hidden="true" loading="lazy">
+  {%- comment -%} more grass under her (Alan, Dec 6) {%- endcomment %}
+  <img class="q-tuft-at q-tuft-at--flip" src="{{ '/assets/images/puli/meadow/grass-flat-8.avif' | relative_url }}" alt="" width="368" height="235" style="--k: 0.75; --f: -0.25; --tw: 52px; --b: 0px" aria-hidden="true" loading="lazy">
+  <img class="q-tuft-at" src="{{ '/assets/images/puli/meadow/grass-flat-5.avif' | relative_url }}" alt="" width="158" height="85" style="--k: 0.75; --f: 0.28; --tw: 30px; --b: 0px" aria-hidden="true" loading="lazy">
+  <img class="q-tuft-at q-tuft-at--flip" src="{{ '/assets/images/puli/meadow/grass-flat-1.avif' | relative_url }}" alt="" width="180" height="86" style="--k: 0.75; --f: 0.72; --tw: 32px; --b: 0px" aria-hidden="true" loading="lazy">
+  <img class="q-tuft-at" src="{{ '/assets/images/puli/meadow/grass-flat-8.avif' | relative_url }}" alt="" width="368" height="235" style="--k: 0.75; --f: 1.2; --tw: 50px; --b: 0px" aria-hidden="true" loading="lazy">
+  {%- comment -%} thicker still, a clump across her paws (Alan, Dec 6) {%- endcomment %}
+  <img class="q-tuft-at q-tuft-at--flip" src="{{ '/assets/images/puli/meadow/grass-flat-2.avif' | relative_url }}" alt="" width="167" height="95" style="--k: 0.75; --f: -0.05; --tw: 44px; --b: 0px" aria-hidden="true" loading="lazy">
+  <img class="q-tuft-at" src="{{ '/assets/images/puli/meadow/grass-flat-1.avif' | relative_url }}" alt="" width="180" height="86" style="--k: 0.75; --f: 0.18; --tw: 46px; --b: 0px" aria-hidden="true" loading="lazy">
+  <img class="q-tuft-at q-tuft-at--flip" src="{{ '/assets/images/puli/meadow/grass-flat-5.avif' | relative_url }}" alt="" width="158" height="85" style="--k: 0.75; --f: 0.38; --tw: 40px; --b: 0px" aria-hidden="true" loading="lazy">
+  <img class="q-tuft-at" src="{{ '/assets/images/puli/meadow/grass-flat-2.avif' | relative_url }}" alt="" width="167" height="95" style="--k: 0.75; --f: 0.62; --tw: 44px; --b: 0px" aria-hidden="true" loading="lazy">
+  <img class="q-tuft-at q-tuft-at--flip" src="{{ '/assets/images/puli/meadow/grass-flat-1.avif' | relative_url }}" alt="" width="180" height="86" style="--k: 0.75; --f: 0.85; --tw: 46px; --b: 0px" aria-hidden="true" loading="lazy">
+  <img class="q-tuft-at" src="{{ '/assets/images/puli/meadow/grass-flat-5.avif' | relative_url }}" alt="" width="158" height="85" style="--k: 0.75; --f: 1.02; --tw: 42px; --b: 0px" aria-hidden="true" loading="lazy">
+  {%- comment -%} more again (Alan, Dec 6) {%- endcomment %}
+  <img class="q-tuft-at q-tuft-at--flip" src="{{ '/assets/images/puli/meadow/grass-flat-8.avif' | relative_url }}" alt="" width="368" height="235" style="--k: 0.75; --f: -0.12; --tw: 48px; --b: 0px" aria-hidden="true" loading="lazy">
+  <img class="q-tuft-at" src="{{ '/assets/images/puli/meadow/grass-flat-10.avif' | relative_url }}" alt="" width="128" height="126" style="--k: 0.75; --f: 0.05; --tw: 34px; --b: 0px" aria-hidden="true" loading="lazy">
+  <img class="q-tuft-at q-tuft-at--flip" src="{{ '/assets/images/puli/meadow/grass-flat-2.avif' | relative_url }}" alt="" width="167" height="95" style="--k: 0.75; --f: 0.3; --tw: 40px; --b: 0px" aria-hidden="true" loading="lazy">
+  <img class="q-tuft-at" src="{{ '/assets/images/puli/meadow/grass-flat-8.avif' | relative_url }}" alt="" width="368" height="235" style="--k: 0.75; --f: 0.5; --tw: 52px; --b: 0px" aria-hidden="true" loading="lazy">
+  <img class="q-tuft-at q-tuft-at--flip" src="{{ '/assets/images/puli/meadow/grass-flat-10.avif' | relative_url }}" alt="" width="128" height="126" style="--k: 0.75; --f: 0.7; --tw: 34px; --b: 0px" aria-hidden="true" loading="lazy">
+  <img class="q-tuft-at" src="{{ '/assets/images/puli/meadow/grass-flat-5.avif' | relative_url }}" alt="" width="158" height="85" style="--k: 0.75; --f: 0.95; --tw: 44px; --b: 0px" aria-hidden="true" loading="lazy">
+  <img class="q-tuft-at q-tuft-at--flip" src="{{ '/assets/images/puli/meadow/grass-flat-2.avif' | relative_url }}" alt="" width="167" height="95" style="--k: 0.75; --f: 1.12; --tw: 40px; --b: 0px" aria-hidden="true" loading="lazy">
   <div class="q-wrap">
-    <header class="q-head">
+    <header class="q-head r-lessons__head">
       <p class="q-caps q-caps--body"><span class="q-num">03</span>Lessons</p>
       <h2 class="q-h2" id="lessons-heading">Teach Puli new&nbsp;tricks.</h2>
       <p class="q-lede">Puli already knows how to herd your thoughts. Lessons are paid features that prepare you for what’s next and help you make Puli your&nbsp;own.</p>
     </header>
-    {%- comment -%} Section 03 (Alan, Dec 2): a row for each lesson, as in How Puli Works, each with its screenshot from How
-      Lessons Work. Suggestions isn't here. {%- endcomment %}
-    <div class="q-pens" aria-label="The lessons">
-      {%- comment -%} Two kinds of lesson, each under its own heading: the ones that prepare you, and the ones that make
-        Puli yours (Alan, Dec 4). The lead under Preparation is still to come. {%- endcomment %}
-      <header class="q-pens__head"><h3 class="q-caps q-caps--body">Preparation · Be ready for what’s next</h3></header>
-      <article class="q-pen">
-        <div class="q-pen__copy">
-          <p class="q-pen__kicker">Today</p>
-          <h3 class="q-pen__title">Walk into every meeting prepared.</h3>
-          <p>See your day beside your notes: your meetings, from your Mac’s calendar, and what’s due. Click a meeting to see who’s coming and what you wrote last time. Then click Take Notes, and the note starts with everyone tagged.</p>
-        </div>
-        {% include lesson-shot.html name="today" alt="Today beside a meeting note: the day’s schedule, with the 1:1 chosen, and the top tasks due, by priority." %}
-      </article>
-      <article class="q-pen">
-        <div class="q-pen__copy">
-          <p class="q-pen__kicker">Triage</p>
-          <h3 class="q-pen__title">Know who’s on the hook for what.</h3>
-          <p>Group your tasks by owner to see what each person promised you, or by project to see what each one is waiting on. Narrow the list to what’s past due, or due this week.</p>
-        </div>
-        {% include lesson-shot.html name="triage" alt="The Tasks list grouped by owner: your own tasks, then the promises others made to you." %}
-      </article>
-      <article class="q-pen">
-        <div class="q-pen__copy">
-          <p class="q-pen__kicker">Progress</p>
-          <h3 class="q-pen__title">Track where every project stands.</h3>
-          <p>Give your projects stages, like To do, Doing, and Done, and each one becomes a card on a board. Drag a card to move it along. Click it to see the project’s people, notes, and open tasks.</p>
-        </div>
-        {% include lesson-shot.html name="progress" alt="The Projects board: projects in To do, In progress, In review, and Done, each with its people and open tasks." %}
-      </article>
-      <article class="q-pen">
-        <div class="q-pen__copy">
-          <p class="q-pen__kicker">Explore</p>
-          <h3 class="q-pen__title">Bring in the right&nbsp;people.</h3>
-          <p>Need to know who’s involved in a project or who might have the answers? The Connections view reveals the ties between the people, groups, and projects in your notes. Click any one to see who and what it’s tied to&nbsp;most.</p>
-        </div>
-        {% include lesson-shot.html name="explore" alt="The Connections view: the journal’s people, orgs, and projects, joined by the notes they share." %}
-      </article>
-      <header class="q-pens__head"><h3 class="q-caps q-caps--body">Personalization · Make Puli your own</h3></header>
-      <article class="q-pen">
-        <div class="q-pen__copy">
-          <p class="q-pen__kicker">Themes</p>
-          <h3 class="q-pen__title">Make each journal feel like home.</h3>
-          <p>Give each journal its own colors, from five light themes and five dark, so you know at a glance which journal you’re in.</p>
-        </div>
-        {% include lesson-shot.html name="themes" alt="One note in six themes: Cream, Frost, and Sage, and beneath each, its dark partner, Graphite, Ink, and Pine." width="2122" height="947" %}
-      </article>
-      <article class="q-pen">
-        <div class="q-pen__copy">
-          <p class="q-pen__kicker">Typography</p>
-          <h3 class="q-pen__title">Make every word a pleasure to read.</h3>
-          <p>Give each journal its own fonts, from ten pairings of headings and text: serif, sans, mono, even handwriting.</p>
-        </div>
-        {% include lesson-shot.html name="typography" alt="One note in four typefaces: Editorial, Book, Modern, and Writer." width="2122" height="1400" %}
-      </article>
+    {%- comment -%} The lessons in two cards, one for each kind (Alan, Dec 6): the kind as the eyebrow, what it's for as the
+      title, and each lesson's outcome as a bullet, linking to its row on How Lessons Work. Outcomes only: no lesson
+      names, no how. {%- endcomment %}
+    {%- assign kinds = "Preparation|Be ready for what’s next.|today:Walk into every meeting prepared.;triage:Know who’s on the hook for what.;progress:Track where every project stands.;explore:Bring in the right people.~Personalization|Make Puli your own.|themes:Make each journal feel like home.;typography:Make every word a pleasure to read." | split: "~" -%}
+    <div class="r-kinds">
+      {%- for k in kinds %}{% assign f = k | split: "|" %}
+      <div class="r-kind">
+        <p class="q-pen__kicker">{{ f[0] }}</p>
+        <h3 class="r-kind__title">{{ f[1] }}</h3>
+        <ul class="r-kind__list">
+          {%- assign items = f[2] | split: ";" %}
+          {%- for it in items %}{% assign o = it | split: ":" %}
+          <li><a href="{{ '/lessons/' | relative_url }}#{{ o[0] }}">{{ o[1] }}</a></li>
+          {%- endfor %}
+        </ul>
+      </div>
+      {%- endfor %}
+    </div>
+    {%- comment -%} The beta's offer, under the cards: the offer above its button, both centered; no link to How Lessons Work (Alan, Dec 6). {%- endcomment %}
+    <div class="r-try">
+      <p>Try every lesson for free during the&nbsp;beta.</p>
+      <a class="nav__cta q-hero__cta" href="#join">Join the beta</a>
     </div>
   </div>
 </section>
+</div>
 
-<section class="q-section q-section--pasture q-pricing" id="free" aria-labelledby="pricing-heading">
-  {%- comment -%} Puli walking in the left margin, toward the text (Alan, Dec 2), behind a wall of short grass along the border, as in 06 {%- endcomment %}
-  <span class="q-ewe-shadow" aria-hidden="true"></span>
-  <img class="q-ewe q-ewe--left q-ewe--lower" src="{{ '/assets/images/puli/pack/pack-walking.avif' | relative_url }}" alt="" width="480" height="305" aria-hidden="true" loading="lazy">
-  <img class="q-tuft-at q-tuft-at--left q-tuft-at--flip" src="{{ '/assets/images/puli/meadow/grass-flat-5.avif' | relative_url }}" alt="" width="158" height="85" style="--f: -0.04; --tw: 44px; --b: 0px" aria-hidden="true" loading="lazy">
-  <img class="q-tuft-at q-tuft-at--left" src="{{ '/assets/images/puli/meadow/grass-flat-1.avif' | relative_url }}" alt="" width="180" height="86" style="--f: 0.068; --tw: 40px; --b: 0px" aria-hidden="true" loading="lazy">
-  <img class="q-tuft-at q-tuft-at--left q-tuft-at--flip" src="{{ '/assets/images/puli/meadow/grass-flat-2.avif' | relative_url }}" alt="" width="167" height="95" style="--f: 0.176; --tw: 46px; --b: 0px" aria-hidden="true" loading="lazy">
-  <img class="q-tuft-at q-tuft-at--left" src="{{ '/assets/images/puli/meadow/grass-flat-5.avif' | relative_url }}" alt="" width="158" height="85" style="--f: 0.284; --tw: 42px; --b: 0px" aria-hidden="true" loading="lazy">
-  <img class="q-tuft-at q-tuft-at--left q-tuft-at--flip" src="{{ '/assets/images/puli/meadow/grass-flat-1.avif' | relative_url }}" alt="" width="180" height="86" style="--f: 0.392; --tw: 44px; --b: 0px" aria-hidden="true" loading="lazy">
-  <img class="q-tuft-at q-tuft-at--left" src="{{ '/assets/images/puli/meadow/grass-flat-2.avif' | relative_url }}" alt="" width="167" height="95" style="--f: 0.5; --tw: 40px; --b: 0px" aria-hidden="true" loading="lazy">
-  <img class="q-tuft-at q-tuft-at--left q-tuft-at--flip" src="{{ '/assets/images/puli/meadow/grass-flat-5.avif' | relative_url }}" alt="" width="158" height="85" style="--f: 0.608; --tw: 48px; --b: 0px" aria-hidden="true" loading="lazy">
-  <img class="q-tuft-at q-tuft-at--left" src="{{ '/assets/images/puli/meadow/grass-flat-1.avif' | relative_url }}" alt="" width="180" height="86" style="--f: 0.716; --tw: 38px; --b: 0px" aria-hidden="true" loading="lazy">
-  <img class="q-tuft-at q-tuft-at--left q-tuft-at--flip" src="{{ '/assets/images/puli/meadow/grass-flat-2.avif' | relative_url }}" alt="" width="167" height="95" style="--f: 0.824; --tw: 44px; --b: 0px" aria-hidden="true" loading="lazy">
-  <img class="q-tuft-at q-tuft-at--left" src="{{ '/assets/images/puli/meadow/grass-flat-5.avif' | relative_url }}" alt="" width="158" height="85" style="--f: 0.932; --tw: 40px; --b: 0px" aria-hidden="true" loading="lazy">
-  {% include poppy.html n=5 set="meadow" side="right" w=140 %}
-  <div class="q-wrap">
-    <header class="q-head">
-      <p class="q-caps q-caps--body"><span class="q-num">04</span>Pricing</p>
-      <h2 class="q-h2" id="pricing-heading">Free. Forever.</h2>
-      <p class="q-lede">Everything you need to capture, organize, and recall your thoughts is free, forever. Lessons teach Puli new tricks to help you prepare for what’s next, or make Puli your own. Pricing to be announced before launch. See <a href="{{ '/lessons/' | relative_url }}">How Lessons&nbsp;Work</a>.</p>
-    </header>
-    <div class="q-plans">
-      <div class="q-plan">
-        <div class="q-plan__head"><h3>Free</h3></div>
-        {%- comment -%} Each plan in two groups (Alan, Dec 4): Free's recall and essentials, and the lessons' kinds, as in
-          section 03. {%- endcomment %}
-        <h4 class="q-plan__group">Recall</h4>
-        <ul>
-          <li>People and projects, connected as you write</li>
-          <li>Contextual recall beside your notes</li>
-          <li>Every task from every note in one place</li>
-        </ul>
-        <h4 class="q-plan__group">Essentials</h4>
-        <ul>
-          <li>Markdown support</li>
-          <li>Multiple journals and templates</li>
-          <li>Job Search template (includes Preparation Lessons for&nbsp;free)</li>
-          <li>Sample journals (including all Lessons for&nbsp;free)</li>
-          <li>Import and export</li>
-          <li>Optional encrypted iCloud backup</li>
-          <li>Accessibility</li>
-        </ul>
-      </div>
-      <div class="q-plan q-plan--lessons">
-        <div class="q-plan__head"><h3>Lessons</h3></div>
-        <h4 class="q-plan__group">Preparation</h4>
-        <ul>
-          <li><strong>Today</strong> Walk into every meeting prepared</li>
-          <li><strong>Triage</strong> Know who’s on the hook for what</li>
-          <li><strong>Progress</strong> Track where every project stands</li>
-          <li><strong>Explore</strong> Bring in the right people</li>
-        </ul>
-        <h4 class="q-plan__group">Personalization</h4>
-        <ul>
-          <li><strong>Themes</strong> Make each journal feel like home</li>
-          <li><strong>Typography</strong> Make every word a pleasure to read</li>
-        </ul>
-        {%- comment -%} The beta's offer, in the room under the lessons (Alan, Dec 4): as Proof's Your turn, with
-          Join the beta beneath; the plans at launch are left to Questions. {%- endcomment %}
-        <div class="q-invite q-plan__try">
-          <h4 class="q-invite__title">Try every lesson for free during the&nbsp;beta.</h4>
-          <div class="q-invite__actions q-plan__cta"><p class="q-plan__note">Puli is ready for your feedback, today. Help us determine the final feature set and&nbsp;pricing.</p><a class="nav__cta q-hero__cta" href="{{ '/' | relative_url }}#join">Join the beta</a></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="q-section q-section--teal" id="beliefs" aria-labelledby="beliefs-heading">
+<div class="r-hold">
+<section class="r-screen q-section q-section--pasture" id="beliefs" aria-labelledby="beliefs-heading">
   <img class="q-ewe q-ewe--lower q-ewe--lying" src="{{ '/assets/images/puli/pack/pack-lying.avif' | relative_url }}" alt="" width="300" height="201" aria-hidden="true" loading="lazy">
   {%- comment -%} grass at either end of the lying sheep, pinned to the border; its middle open (Alan, Nov 19) {%- endcomment %}
   <img class="q-tuft-at" src="{{ '/assets/images/puli/meadow/grass-flat-2.avif' | relative_url }}" alt="" width="167" height="95" style="--f: -0.107; --tw: 42px; --b: 0px" aria-hidden="true" loading="lazy">
   <img class="q-tuft-at q-tuft-at--flip" src="{{ '/assets/images/puli/meadow/grass-flat-5.avif' | relative_url }}" alt="" width="158" height="85" style="--f: 0.001; --tw: 46px; --b: 0px" aria-hidden="true" loading="lazy">
   <img class="q-tuft-at q-tuft-at--flip" src="{{ '/assets/images/puli/meadow/grass-flat-2.avif' | relative_url }}" alt="" width="167" height="95" style="--f: 1.0; --tw: 44px; --b: 0px" aria-hidden="true" loading="lazy">
   <img class="q-tuft-at" src="{{ '/assets/images/puli/meadow/grass-flat-5.avif' | relative_url }}" alt="" width="158" height="85" style="--f: 1.013; --tw: 40px; --b: 0px" aria-hidden="true" loading="lazy">
+  {%- comment -%} grass between the end clumps, under the sheep (Alan, Dec 6) {%- endcomment %}
+  <img class="q-tuft-at" src="{{ '/assets/images/puli/meadow/grass-flat-1.avif' | relative_url }}" alt="" width="180" height="86" style="--f: 0.12; --tw: 42px; --b: 0px" aria-hidden="true" loading="lazy">
+  <img class="q-tuft-at q-tuft-at--flip" src="{{ '/assets/images/puli/meadow/grass-flat-5.avif' | relative_url }}" alt="" width="158" height="85" style="--f: 0.24; --tw: 38px; --b: 0px" aria-hidden="true" loading="lazy">
+  <img class="q-tuft-at" src="{{ '/assets/images/puli/meadow/grass-flat-2.avif' | relative_url }}" alt="" width="167" height="95" style="--f: 0.36; --tw: 44px; --b: 0px" aria-hidden="true" loading="lazy">
+  <img class="q-tuft-at q-tuft-at--flip" src="{{ '/assets/images/puli/meadow/grass-flat-1.avif' | relative_url }}" alt="" width="180" height="86" style="--f: 0.48; --tw: 40px; --b: 0px" aria-hidden="true" loading="lazy">
+  <img class="q-tuft-at" src="{{ '/assets/images/puli/meadow/grass-flat-5.avif' | relative_url }}" alt="" width="158" height="85" style="--f: 0.6; --tw: 42px; --b: 0px" aria-hidden="true" loading="lazy">
+  <img class="q-tuft-at q-tuft-at--flip" src="{{ '/assets/images/puli/meadow/grass-flat-2.avif' | relative_url }}" alt="" width="167" height="95" style="--f: 0.72; --tw: 38px; --b: 0px" aria-hidden="true" loading="lazy">
+  <img class="q-tuft-at" src="{{ '/assets/images/puli/meadow/grass-flat-1.avif' | relative_url }}" alt="" width="180" height="86" style="--f: 0.86; --tw: 44px; --b: 0px" aria-hidden="true" loading="lazy">
+  {%- comment -%} poppies in the left margin, across from the lying sheep (Alan, Dec 6) {%- endcomment %}
+  {% include poppy.html n=6 set="meadow" side="left" w=150 %}
   <div class="q-wrap">
     <header class="q-head q-head--wide">
-      <p class="q-caps q-caps--body"><span class="q-num">05</span>Principles</p>
+      <p class="q-caps q-caps--body"><span class="q-num">04</span>Principles</p>
       <h2 class="q-h2" id="beliefs-heading">We promise.</h2>
     </header>
     <div class="q-cols">
       <div class="q-col">
         <h3>We will never abuse your privacy.</h3>
-        <p>No recordings, transcripts, or bots. Your notes are encrypted on your Mac. If you choose, Puli also backs them up to your own iCloud. We never see your notes. See our full <a href="{{ '/privacy/' | relative_url }}">Privacy&nbsp;Policy</a> for the&nbsp;details.</p>
+        <p>No recordings, transcripts, or bots. Your notes are encrypted on your Mac and, if you choose, synced to your iCloud account. We never see your notes. See our full <a href="{{ '/privacy/' | relative_url }}">Privacy&nbsp;Policy</a> for the&nbsp;details.</p>
       </div>
       <div class="q-col">
         <h3>We will never steal your attention.</h3>
@@ -291,8 +269,10 @@ body_class: is-puli
     </div>
   </div>
 </section>
+</div>
 
-<section class="q-section q-section--pasture" id="questions" aria-labelledby="questions-heading">
+<div class="r-hold">
+<section class="r-screen r-questions q-section q-section--teal" id="questions" aria-labelledby="questions-heading">
   <img class="q-ewe q-ewe--left q-ewe--low q-ewe--lower q-ewe--lowest q-ewe--running" src="{{ '/assets/images/puli/pack/pack-running.avif' | relative_url }}" alt="" width="300" height="166" aria-hidden="true" loading="lazy">
   {%- comment -%} a wall of short grass along the border, a little longer than the sheep (Alan, Nov 19) {%- endcomment %}
   <img class="q-tuft-at q-tuft-at--left q-tuft-at--flip" src="{{ '/assets/images/puli/meadow/grass-flat-5.avif' | relative_url }}" alt="" width="158" height="85" style="--f: -0.04; --tw: 44px; --b: 0px" aria-hidden="true" loading="lazy">
@@ -306,9 +286,13 @@ body_class: is-puli
   <img class="q-tuft-at q-tuft-at--left q-tuft-at--flip" src="{{ '/assets/images/puli/meadow/grass-flat-2.avif' | relative_url }}" alt="" width="167" height="95" style="--f: 0.824; --tw: 44px; --b: 0px" aria-hidden="true" loading="lazy">
   <img class="q-tuft-at q-tuft-at--left" src="{{ '/assets/images/puli/meadow/grass-flat-5.avif' | relative_url }}" alt="" width="158" height="85" style="--f: 0.932; --tw: 40px; --b: 0px" aria-hidden="true" loading="lazy">
   <img class="q-tuft-at q-tuft-at--left q-tuft-at--flip" src="{{ '/assets/images/puli/meadow/grass-flat-1.avif' | relative_url }}" alt="" width="180" height="86" style="--f: 1; --tw: 46px; --b: 0px" aria-hidden="true" loading="lazy">
+  {%- comment -%} poppies in the right margin, across from Puli (Alan, Dec 6) {%- endcomment %}
+  {% include poppy.html n=5 set="meadow" side="right" w=150 %}
+  {%- comment -%} Back to the questions alone, each answer opening on a click, the first one open (Alan, Dec 6: the grid
+    showed too much at once; answer only the questions a visitor has). {%- endcomment %}
   <div class="q-wrap q-faq">
     <header class="q-head">
-      <p class="q-caps q-caps--body"><span class="q-num">06</span>FAQ</p>
+      <p class="q-caps q-caps--body"><span class="q-num">05</span>FAQ</p>
       <h2 class="q-h2" id="questions-heading">Questions?</h2>
       <p class="q-lede">Still curious? <a href="mailto:{{ site.email }}">Ask us.</a></p>
     </header>
@@ -319,68 +303,34 @@ body_class: is-puli
         <p>A herding dog doesn’t replace the shepherd. The shepherd decides where the sheep go, and the dog keeps the flock together. You decide what matters. Puli makes sure none of it wanders off.</p>
       </details>
       <details name="faq">
-        <summary>Is Puli really free?</summary>
-        <p>Yes. Everything you need to capture and herd your notes is free, forever. You can teach Puli new tricks with a yearly plan, or give Puli a forever home with a one-time purchase. Pricing to be announced before launch. See <a href="{{ '/lessons/' | relative_url }}">How Lessons Work</a>.</p>
+        <summary>How do I join the beta?</summary>
+        <p>Click <a href="#join">Join the beta</a>, leave your email address, and confirm it. Within a couple of days, we’ll send you an invitation to install Puli through TestFlight. Puli works on any Mac running macOS 15 or later.</p>
       </details>
       <details name="faq">
-        <summary>Do I keep the lessons I buy?</summary>
-        <p>Yes. Puli never forgets a lesson you paid for. Cancel the yearly plan, and Puli keeps every lesson it learned while you were paying. A forever home is forever. See <a href="{{ '/lessons/' | relative_url }}">How Lessons Work</a>.</p>
+        <summary>Can I bring my notes with me?</summary>
+        <p>Yes. Puli imports from Apple Notes, Bear, Agenda, and Obsidian, or a folder of Markdown or plain text files. See <a href="{{ '/guide/importing/' | relative_url }}">Importing Notes</a>.</p>
       </details>
       <details name="faq">
         <summary>Does Puli record my meetings?</summary>
         <p>No. Absolutely not. No recordings. No transcripts. And no bots sending your notes to far-off data centers.</p>
       </details>
       <details name="faq">
-        <summary>Where are my notes kept?</summary>
-        <p>On your Mac, encrypted. You can also back them up to your own iCloud. Your journal contents are end-to-end encrypted in iCloud when Advanced Data Protection is on for your Apple Account.</p>
+        <summary>What happens when the beta ends?</summary>
+        <p>The beta is free, and so is every lesson during it. After launch, everything you need to capture, organize, and recall your thoughts stays free, forever. Lessons will be paid, with pricing announced before launch.</p>
       </details>
       <details name="faq">
-        <summary>Can I use Puli to manage my job search?</summary>
-        <p>Yes. Puli’s Job Search journal includes all four Preparation Lessons for free, so you can keep track of opportunities, remember your conversations, follow through on commitments, and prepare for&nbsp;interviews.</p>
-      </details>
-      <details name="faq">
-        <summary>What do I need?</summary>
-        <p>Puli works on any Mac running macOS 15 or later.</p>
+        <summary>Can I take my notes with me?</summary>
+        <p>Yes. Export any journal as a folder of Markdown files any app can read. Your notes are&nbsp;yours.</p>
       </details>
     </div>
   </div>
 </section>
+</div>
 
-<section class="q-section q-section--teal q-proof" id="proof" aria-labelledby="proof-heading">
-  {%- comment -%} Puli in a play bow in the right margin (Alan, Dec 2; moved from 03 and a fifth larger, --k, Dec 3), with grass at her front paws, under her, and at her back feet {%- endcomment %}
-  <img class="q-ewe q-ewe--lower" src="{{ '/assets/images/puli/pack/pack-bow.avif' | relative_url }}" alt="" width="480" height="382" style="--k: 1.2" aria-hidden="true" loading="lazy">
-  <img class="q-tuft-at" src="{{ '/assets/images/puli/meadow/grass-flat-2.avif' | relative_url }}" alt="" width="167" height="95" style="--k: 1.2; --f: 0.06; --tw: 44px; --b: 0px" aria-hidden="true" loading="lazy">
-  <img class="q-tuft-at q-tuft-at--flip" src="{{ '/assets/images/puli/meadow/grass-flat-5.avif' | relative_url }}" alt="" width="158" height="85" style="--k: 1.2; --f: 0.5; --tw: 36px; --b: 0px" aria-hidden="true" loading="lazy">
-  <img class="q-tuft-at" src="{{ '/assets/images/puli/meadow/grass-flat-1.avif' | relative_url }}" alt="" width="180" height="86" style="--k: 1.2; --f: 0.94; --tw: 42px; --b: 0px" aria-hidden="true" loading="lazy">
-  <div class="q-wrap">
-    <header class="q-head q-head--wide">
-      <p class="q-caps q-caps--body"><span class="q-num">07</span>Proof</p>
-      <h2 class="q-h2" id="proof-heading">Who’s a good dog?</h2>
-    </header>
-    {%- comment -%} Section 06 (Alan, Dec 3): the testers' words, each on a cream card, three to a row with the invite (Alan, Dec 4); the big opening mark
-      is drawn by the card, so each quote is written without its own marks. Beside them, a card in the app icon's teal asks the reader
-      to join the beta and say what they think. {%- endcomment %}
-    <div class="q-quotes">
-      <figure class="q-quote">
-        <blockquote><p>I need this. This is amazing! I can’t wait to use it at work!</p></blockquote>
-        <figcaption><span class="q-quote__name">Adolfo von Zastrow</span> <span class="q-quote__role">Principal Engineer, Cisco</span></figcaption>
-      </figure>
-      <figure class="q-quote">
-        <blockquote><p>I’m biased, of course. But I spent ten years looking for an app like Puli, because I needed one every day. I never found one, so I built it&nbsp;myself.</p></blockquote>
-        <figcaption><span class="q-quote__name">Alan Ridlehoover</span> <span class="q-quote__role">Founder, Deliberate Software</span></figcaption>
-      </figure>
-      <div class="q-invite">
-        <h3 class="q-invite__title">Your turn.</h3>
-        <p>Join the beta. Take Puli for a walk with one of our sample journals. Or better yet, import your own data and watch Puli get to work. Then tell us what Puli should learn next, and what it’s worth to&nbsp;you.</p>
-        <p class="q-invite__actions"><a class="nav__cta q-hero__cta" href="{{ '/' | relative_url }}#join">Join the beta</a></p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="q-founder q-section--pasture" id="about" aria-labelledby="about-heading">  {%- comment -%} pale, Questions teal, and no poppies (Alan, Dec 3) {%- endcomment %}
+<div class="r-hold">
+<section class="r-screen q-founder q-section--pasture" id="about" aria-labelledby="about-heading">  {%- comment -%} pale, Questions teal, and no poppies (Alan, Dec 3) {%- endcomment %}
   <div class="q-wrap q-founder__inner">
-    <p class="q-caps q-caps--body" id="about-heading"><span class="q-num">08</span>About</p>
+    <p class="q-caps q-caps--body" id="about-heading"><span class="q-num">06</span>About</p>
     <blockquote class="q-founder__quote">
       <p>After a decade of managing people and many years of recorded meetings, I realized I didn’t need to capture more information. And I didn’t need transcripts of everything that was said. What I needed was a place to capture my thoughts and surface them again when relevant.</p>
       <p>I built Puli to herd thoughts into all the right places, so relevant context arrives just in time, right where it’s needed.</p>
@@ -391,8 +341,10 @@ body_class: is-puli
     </div>
   </div>
 </section>
+</div>
 
-<section class="waitlist" id="download" aria-label="Download Puli" tabindex="-1">
+<div class="r-hold">
+<section class="waitlist r-close" id="download" aria-label="Join the Puli beta">
   {%- comment -%} The scene (Alan, Nov 25): the icon and the line from the App Store's closing frame in the sky, the
     whole pasture below, edge to edge, and the sign-up in the grass. {%- endcomment %}
   <div class="waitlist__scene">
@@ -434,47 +386,415 @@ body_class: is-puli
       <p class="waitlist__title">Puli: A good dog for busy humans.</p>
       <p class="waitlist__byline">Made on purpose by Deliberate Software</p>
     </div>
-    {%- comment -%} The sign-up (Alan, Dec 3), back at the foot of the page so the way there passes the pasture: just the
-      field and the button, centered near the bottom of the scene, in the grass. Kit's form, the one the old waitlist
-      used, with the same tag. The field is framed like the message box in the Claude app. Every Join the beta comes
-      down here and puts the cursor in the field (#join; a script below). Confirm and Thanks point to the privacy
-      policy. {%- endcomment %}
-    <form class="q-join" id="join" action="{{ site.kit.form_action }}" method="post">
-      <input type="hidden" name="tags[]" value="{{ app.kit_tag_id }}">
-      {%- comment -%} For Kit's Attribution (Alan, Dec 4): the fields Kit's own form script sends (host, the page's address;
-        search, its utm_ tags; referrer, which Kit reads the tags from, so it's the tagged page we were opened at; user, one
-        sign-up's own ID, joining it to its visit record), filled by the layout's script. {%- endcomment %}
-      <input type="hidden" name="host">
-      <input type="hidden" name="search">
-      <input type="hidden" name="referrer">
-      <input type="hidden" name="user">
-      <input type="hidden" name="ckjs_version" value="6">
-      <label class="q-join__label" for="join-email">Email address</label>
-      <input class="q-join__email" id="join-email" name="email_address" type="email" autocomplete="email" placeholder="you@example.com" required>
-      <button class="nav__cta q-hero__cta q-join__button" type="submit">Join the beta</button>
-    </form>
   </div>
 </section>
+</div>
+
+{%- comment -%} The sign-up, as a pop-up (Alan, Dec 6): every Join the beta button opens it, wherever the visitor is,
+  centered on the screen, on cream, which stands out on the teal and the pale green alike. The form keeps id="join",
+  which the layout's attribution script looks for. {%- endcomment %}
+<dialog class="r-join" id="join-dialog" aria-labelledby="join-title">
+  <form class="r-join__close-form" method="dialog"><button class="r-join__close" aria-label="Close">×</button></form>
+  <h2 class="r-join__title" id="join-title">Join the beta</h2>
+  <p class="r-join__copy">Leave your email address, and confirm it. Within a couple of days, we’ll send you an invitation to install Puli through TestFlight, Apple’s app for trying apps before they’re&nbsp;released.</p>
+  <form class="r-signup" id="join" action="{{ site.kit.form_action }}" method="post">
+    <input type="hidden" name="tags[]" value="{{ app.kit_tag_id }}">
+    {%- comment -%} For Kit's Attribution (Alan, Dec 4): the fields Kit's own form script sends (host, the page's address;
+      search, its utm_ tags; referrer, which Kit reads the tags from, so it's the tagged page we were opened at; user, one
+      sign-up's own ID, joining it to its visit record), filled by the layout's script. {%- endcomment %}
+    <input type="hidden" name="host">
+    <input type="hidden" name="search">
+    <input type="hidden" name="referrer">
+    <input type="hidden" name="user">
+    <input type="hidden" name="ckjs_version" value="6">
+    <label class="q-join__label" for="join-email">Email address</label>
+    <div class="r-signup__row">
+      <input class="r-signup__email" id="join-email" name="email_address" type="email" autocomplete="email" placeholder="you@example.com" required>
+      <button class="nav__cta q-hero__cta r-signup__button" type="submit">Join the beta</button>
+    </div>
+    <p class="r-signup__note">Requires macOS 15 or&nbsp;later.</p>
+  </form>
+</dialog>
+
+<style>
+  /* Draft styles (Dec 6). */
+
+  /* Every section a screen tall, its content centered in it (Alan, Dec 6). */
+  .r-screen { box-sizing: border-box; min-height: calc(var(--screen-h, 100svh) - var(--menu-h)); display: flex; flex-direction: column; justify-content: center; padding-top: 48px; padding-bottom: 48px; }
+  .r-screen > .q-wrap { width: 100%; box-sizing: border-box; }
+
+  /* The hero, one screen (Alan, Dec 6): the category at the top, large and centered; the sign-up beneath it; then the
+     app, centered and whole, in whatever height is left, so none of it runs into Why. Puli and the poppies at its foot. */
+  .r-hero { position: relative; z-index: 3; overflow-x: clip; box-sizing: border-box; height: calc(var(--screen-h, 100svh) - var(--menu-h)); min-height: 600px; padding: 64px 0 56px; display: flex; flex-direction: column; }
+  .r-hero > .q-wrap { position: relative; z-index: 1; width: 100%; box-sizing: border-box; flex: 1; min-height: 0; }
+  .r-hero__stack { display: flex; flex-direction: column; align-items: center; }
+  .r-hero__head { flex: none; width: 100%; text-align: center; }
+  .r-hero .q-pasture { z-index: 2; }  /* Puli and the poppies in front of the app, never under it (Alan, Dec 6) */
+  .r-hero__title { max-width: 26ch; margin: 0 auto; font-family: var(--serif); font-weight: 300; font-size: clamp(36px, 4.4vw, 60px); line-height: 1.1; letter-spacing: -0.03em; text-wrap: balance; }
+  .r-hero__offer { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px 20px; margin-top: 18px; }
+  .r-hero__offer .r-hero__sub { margin: 0; }
+  .r-hero__sub { margin: 14px auto 0; font-family: var(--serif); font-weight: 300; font-size: clamp(22px, 2vw, 28px); line-height: 1.25; letter-spacing: -0.01em; color: var(--ink); }  /* the audience, under the title (Alan, Dec 6) */
+  /* The sign-up pop-up (Alan, Dec 6): cream, centered, over a dimmed page. */
+  .r-join { box-sizing: border-box; width: min(100% - 32px, 520px); margin: auto; padding: 44px 44px 36px; border: 0; border-radius: 18px; background: #FBF9F4; color: var(--ink); text-align: left; box-shadow: 0 24px 80px rgba(16, 32, 30, 0.35); }
+  .r-join::backdrop { background: rgba(20, 38, 36, 0.55); backdrop-filter: blur(3px); -webkit-backdrop-filter: blur(3px); }
+  .r-join[open] { animation: r-join-in 0.2s ease-out; }
+  @keyframes r-join-in { from { opacity: 0; transform: translateY(8px); } }
+  @media (prefers-reduced-motion: reduce) { .r-join[open] { animation: none; } }
+  .r-join__close-form { position: absolute; top: 10px; right: 10px; margin: 0; }
+  .r-join__close { width: 36px; height: 36px; border: 0; border-radius: 50%; background: transparent; color: var(--muted); font: 300 26px/1 var(--sans); cursor: pointer; }
+  .r-join__close:hover, .r-join__close:focus-visible { background: rgba(39, 40, 43, 0.06); color: var(--ink); }
+  .r-join__title { margin: 0; font-family: var(--serif); font-weight: 300; font-size: 34px; line-height: 1.1; letter-spacing: -0.02em; }
+  .r-join__copy { margin: 16px 0 0; font-size: 16px; line-height: 1.55; color: var(--muted); text-wrap: pretty; }
+  .r-join .r-signup { width: 100%; margin-top: 28px; text-align: left; }
+  .r-join .r-signup__email { background: #fff; }
+  .r-join .r-signup__button { justify-content: center; text-align: center; }
+  @media (max-width: 480px) { .r-join { padding: 40px 24px 28px; } .r-join .r-signup__row { flex-direction: column; } }
+  .r-signup { flex: none; width: min(100%, 460px); margin: 56px auto 0; text-align: center; }
+  .r-signup__row { display: flex; gap: 8px; }
+  .r-signup__email { flex: 1 1 auto; min-width: 0; height: 48px; padding: 0 16px; border: 1px solid var(--hair); border-radius: 8px; background: #FBF9F4; color: var(--ink); font: 400 16px var(--sans); outline: none; }
+  .r-signup__email:focus { border-color: var(--ink); box-shadow: 0 0 0 3px rgba(39, 40, 43, 0.08); }
+  .r-signup__button { flex: none; height: 48px; border: 0; cursor: pointer; font-family: var(--sans); }
+  .r-signup__note { margin: 12px 0 0; font-size: 14px; line-height: 1.4; color: var(--muted); }
+  /* The app shrinks to fit the height but never grows past its own; the form stays right under it, any room to spare below (Alan, Dec 6) */
+  .r-hero__shot { flex: 0 1 auto; min-height: 0; width: 100%; margin: 56px 0 0; display: flex; justify-content: center; align-items: flex-start; }
+  .r-hero__shot picture { display: contents; }
+  .r-hero__shot img { width: auto; height: auto; max-width: 100%; max-height: 100%; }
+  @media (max-width: 899px) { .r-hero { padding-bottom: 150px; } }  /* where Puli and the poppies would reach the sign-up, it sits above them */
+  /* At every width, the hero stays a screen tall; only on a screen too short for it does it grow (Alan, Dec 6). */
+
+  /* Why: the live page's two columns, under the hero's title in size (Alan, Dec 6: keep a hierarchy of headings). */
+  /* The footer (Alan, Dec 6): the name at the left, the links centered, the copyright at the right; the trademarks
+     centered beneath, without the rule. */
+  .site-footer .footer__trademarks { border-top: 0; padding-top: 0; }
+  .site-footer .footer__copyright { font-size: 13px; }  /* 13px (Alan, Dec 6) */
+  @media (min-width: 761px) {
+    .site-footer .footer { grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); }
+    .site-footer .footer__links { grid-column: 2; justify-content: center; }
+    .site-footer .footer__copyright { grid-row: 1; grid-column: 3; }
+    .site-footer .footer__trademarks { grid-row: 2; text-align: center; }
+  }
+  .r-why { overflow-x: clip; }
+  /* Puli standing in Why, larger, near the hero Puli's scale (Alan, Dec 6), as far in from the edge as the hero's; her wall of grass grows with her */
+  .r-why { --k: 1.4; --gutter: calc(2 * var(--pad) + 185px); }
+  .r-why .q-ewe, .r-why .q-tuft-at { --w: 185px; }
+  /* Puli lying in Principles, at the same scale as the other dogs (Alan, Dec 6), as far in from the edge; her grass grows with her */
+  #beliefs { --k: 1.5; --gutter: calc(2 * var(--pad) + 200px); overflow-x: clip; }
+  #beliefs .q-ewe, #beliefs .q-tuft-at { --w: 200px; }  /* its last tuft hangs past the window's edge; no sideways scroll */
+  .r-why .q-h2 { line-height: 1.15; }  /* a little more room between the lines (Alan, Dec 6); the site's is 1.05 */
+  /* Why as a movie poster's co-billing (Alan, Dec 6): two stars of equal size, centered either side of a hairline,
+     the right one set higher (staggered billing), each with its rival above and its credit below; a release line
+     at the foot, in spaced caps. */
+  .r-bill__eyebrow { justify-content: center; }
+  .r-bill { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 48px; }  /* left-aligned, level (Alan, Dec 6) */
+  .r-bill__star { padding: 0 clamp(24px, 3.2vw, 56px) 0 0; }
+  .r-bill__star--high { padding: 0 0 0 clamp(24px, 3.2vw, 56px); border-left: 1px solid rgba(255,255,255,0.16); }
+  .r-bill__name { margin: 16px 0 0; font-family: var(--serif); font-weight: 300; font-size: clamp(31px, 3vw, 47px); line-height: 1.15; letter-spacing: -0.03em; }
+  .r-bill__name span { display: block; white-space: nowrap; }  /* each sentence on its own line, whole */
+  .r-bill__credit { max-width: 30em; margin: 24px 0 0; font-size: 17.5px; line-height: 1.55; color: var(--muted); text-wrap: pretty; }
+  .r-bill__credit + .r-bill__credit { margin-top: 12px; }  /* a second paragraph, closer (Alan, Dec 6) */
+  .r-bill__cta { margin-top: 48px; text-align: center; }  /* the button, in place of the release line (Alan, Dec 6) */
+  .r-bill__star:not(.r-bill__star--high) { text-align: right; }  /* the left block set against the hairline (Alan, Dec 6) */
+  .r-bill__star:not(.r-bill__star--high) .r-bill__credit { margin-left: auto; }
+  @media (max-width: 760px) {
+    .r-bill { grid-template-columns: 1fr; gap: 48px; }
+    .r-bill__star, .r-bill__star--high { padding: 0; border-left: 0; }
+    .r-bill__star:not(.r-bill__star--high) { text-align: left; }
+    .r-bill__star:not(.r-bill__star--high) .r-bill__credit { margin-left: 0; }
+    .r-bill__name { font-size: 28px; }
+    .r-bill__name span { white-space: normal; text-wrap: balance; }
+  }
+
+  /* How, on cream, where the tags stand out (Alan, Dec 6). */
+  .r-how { --paper: #FBF9F4; --line: #DCD7CF; background: var(--paper); padding: 0; }
+  /* Puli sniffing, at the hero Puli's scale (Alan, Dec 6): 205px, not the margin's 132px, standing as far in from the edge
+     as the hero's. Her grass and shadow scale with her (--k), and --gutter places them all. */
+  .r-how .r-story__stage { --k: 1.55; --gutter: calc(2 * var(--pad) + 205px); }
+  .r-how .q-ewe, .r-how .q-nibble, .r-how .q-tuft-at, .r-how .q-ewe-shadow { --w: 205px; }
+  .r-how .q-poppy { z-index: 2; }  /* the poppies over the gliding slides, as Puli is (Alan, Dec 6) */
+  /* Below 1380px, where the site hides margin art, How keeps Puli, her grass, shadow and poppies (Alan, Dec 6: she
+     "should not" disappear): at the foot of the held screen, at the page's edges, with room left under the shots for them.
+     The site's own rules for this are for the old How (#what); these place them the same way. Smaller on a phone. */
+  @media (max-width: 1379px) {
+    .r-how .r-story__stage { position: relative; }
+    .r-how .q-ewe { display: block; position: absolute; right: auto; left: calc(var(--gutter) / 2 - var(--w) / 2); bottom: calc(8px - var(--w) * 0.053);
+      width: var(--w); height: auto; z-index: 1; pointer-events: none; }
+    .r-how .q-nibble { display: block; position: absolute; bottom: 0; width: calc(48px * var(--k)); height: auto; pointer-events: none;
+      left: calc(var(--gutter) / 2 - var(--w) / 2 + var(--w) * 0.90 - 24px * var(--k)); }
+    .r-how .q-tuft-at { --tws: calc(var(--tw) * var(--k)); display: block; position: absolute; bottom: var(--b, 0px); width: var(--tws); height: auto;
+      z-index: 1; pointer-events: none; right: auto; left: calc(var(--gutter) / 2 - var(--w) / 2 + var(--w) * var(--f) - var(--tws) / 2); }
+    .r-how .q-tuft-at--flip { transform: scaleX(-1); }
+    .r-how .q-ewe-shadow { display: block; position: absolute; bottom: 4px; height: 10px; pointer-events: none;
+      width: calc(var(--w) * 0.80); left: calc(var(--gutter) / 2 - var(--w) / 2 + var(--w) * 0.11);
+      background: radial-gradient(closest-side, rgba(23, 63, 60, 0.26), rgba(23, 63, 60, 0.10) 60%, rgba(23, 63, 60, 0) 100%); }
+    .r-how .q-poppy--right { display: block; width: var(--pw); right: var(--pad); }
+    .r-how .r-story.is-on .r-story__inner { padding-bottom: 150px; }  /* Puli stands 129px tall */
+    .r-how .r-story:not(.is-on) { padding-bottom: 0; }
+    .r-how .r-story:not(.is-on) .r-story__stage { padding-bottom: 176px; }  /* stacked, she stands under the last panel */
+  }
+  @media (max-width: 640px) {
+    .r-how .r-story__stage { --k: 1.15; --gutter: calc(2 * var(--pad) + 150px); }
+    .r-how .q-ewe, .r-how .q-nibble, .r-how .q-tuft-at, .r-how .q-ewe-shadow { --w: 150px; }
+    .r-how .q-poppy--right { width: calc(var(--pw) * 0.7); }
+    .r-how .r-story:not(.is-on) .r-story__stage { padding-bottom: 136px; }
+  }
+  .r-story__head { margin-bottom: 0; }
+  .r-story__head .q-lede { max-width: 760px; }  /* two lines, not three, to leave the shots their room */
+  .r-panel { display: grid; grid-template-columns: minmax(0, 0.34fr) minmax(0, 0.66fr); gap: clamp(32px, 4vw, 56px); align-items: center; margin-top: 56px; }
+  .r-panel__copy p:last-child { color: var(--muted); }
+  .r-panel .q-pen__title { margin-top: 8px; }
+  .r-panel .q-shot { margin: 0; }
+  .r-panel .q-shot picture { display: block; }
+  .r-story:not(.is-on) { padding: 96px 0; }
+  @media (max-width: 899px) { .r-panel { grid-template-columns: minmax(0, 1fr); } }
+
+  /* The story, when it moves: as tall as three screens; the stage, a screen under the menu, stays put while the track
+     glides. The stage is a column: heading, tabs, then the panels in whatever height is left, so a shot always fits. */
+  /* Every section holds on screen for a while before the next comes up, as How does (Alan, Dec 6: "stop and hold on each
+     section to encourage people to stop and read"). Each sits in a frame taller than itself, and stays put
+     put while the page scrolls through the extra. A section taller than the screen scrolls until its end is in view,
+     then holds there (the script sets --stick). Only where How holds too. Held about five eighths of a screen
+     (Alan, Dec 6: "hold a little harder", then "slightly gentler"). The last, the closing section, holds before the footer. */
+  @media (min-width: 900px) and (min-height: 640px) and (prefers-reduced-motion: no-preference) {
+    .r-hold::after { content: ""; display: block; height: 62svh; }  /* a spacer, not padding: a sticky section can't move into its frame's padding */
+    .r-hold > section, .is-puli .r-hold > .waitlist.r-close { position: sticky; top: var(--stick, var(--menu-h)); }  /* the closing section's meadow rule sets it relative */
+  }
+  .r-story.is-on { height: calc((var(--n) + 0.5) * 100svh); }  /* half a screen more, to rest on the last panel before moving on (Alan, Dec 6) */
+  .r-story.is-on .r-story__stage { position: sticky; top: var(--menu-h); height: calc(var(--screen-h, 100svh) - var(--menu-h)); overflow: hidden; }
+  /* The title, the tabs, and the panel as one block, centered on the screen: the space above the title and below the shots shared alike (Alan, Dec 6) */
+  .r-story.is-on .r-story__inner { height: 100%; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; padding-top: 64px; padding-bottom: 48px; }
+  .r-story.is-on .r-story__viewport { flex: 0 1 auto; min-height: 0; overflow-x: clip; overflow-y: visible; margin: 0 calc(50% - 50vw); padding: 36px calc(50vw - 50%) 16px; }
+  /* The strip the slides glide along runs the window's full width (Alan, Dec 6): they're cut off only at the window's
+     edges, not in bands a little outside the page's column, and their shadows with them. The padding keeps each slide
+     where it was, in the page's column. */  /* clipped at the sides only, so the shots' shadows fall freely below (Alan, Dec 6) */  /* room for the shots' shadows, reaching into the margins (Alan, Dec 6) */
+  .r-story.is-on .r-story__track { display: flex; gap: 120px; will-change: transform; }
+  .r-story.is-on .r-panel { flex: 0 0 100%; margin: 0; align-items: start; will-change: opacity; }  /* each blurb level with the top of its shot (Alan, Dec 6) */
+  .r-story.is-on .r-panel .q-shot { display: flex; align-items: center; justify-content: flex-end; }
+  .r-story.is-on .r-panel .q-shot picture { display: contents; }
+  .r-story.is-on .r-panel .q-shot img { width: auto; height: auto; max-width: 100%; max-height: var(--shot-h, 60vh); }  /* --shot-h: the room left under the tabs, measured by the script */
+  /* The dots centered on a hairline across the page, the line stopping short of them (Alan, Dec 6: to bring back the
+     tab bar's edge between the header and the slides) */
+  .r-story__tabs { position: relative; display: flex; justify-content: center; }
+  .r-story__tabs::before { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 1px; background: var(--line); }
+  .r-story__tabs { --ground: var(--paper); }
+  .r-story__tab { position: relative; background: var(--ground); }
+  .r-story__tab:first-child { padding-left: 16px; }
+  .r-story__tab:last-child { padding-right: 16px; }
+  .r-story.is-on .r-story__tabs { margin-top: 28px; }
+  .r-story__tabs[hidden] { display: none; }
+  .r-story__tab { appearance: none; border: 0; padding: 8px; cursor: pointer; }   /* a dot, with room around it to click */
+  .r-story__tab::before { content: ""; display: block; width: var(--w, 8px); height: 8px; border-radius: 4px; background: color-mix(in srgb, var(--ink) calc(20% + 60% * var(--on, 0)), transparent); }
+  /* the keyboard focus ring hugs the dot itself, thin, not the button around it (Alan, Dec 6) */
+  .r-story__tab:focus-visible { outline: none; }
+  .r-story__tab:focus-visible::before { outline: 1.5px solid var(--accent); outline-offset: 3px; }
+
+  .q-lessons { overflow-x: clip; }  /* the grass past Puli's paws stays in the page */
+  /* Puli begging, at the hero Puli's scale (Alan, Dec 6): 135px wide, not 99px, standing as far in from the right edge
+     as the hero's from the left. Her grass grows with her; the left side's poppies and grass stay put. */
+  .q-lessons .q-ewe, .q-lessons .q-tuft-at:not(.q-tuft-at--left) { --w: 135px; --gutter: calc(2 * var(--pad) + 135px); --tws: calc(var(--tw) * 1.02); }
+  /* The lessons as cards, on the teal, all on one screen: the lede beside the title, and the offer in one row. */
+  .r-lessons__head { max-width: 80%; margin-bottom: 56px; }  /* the lede under the title, both across most of the page (Alan, Dec 6) */
+  .r-lessons__head .q-lede { max-width: none; margin-top: 20px; }
+  .r-kinds { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+  .r-kind { padding: 28px 32px 30px; border-radius: 16px; background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.12); }
+  .r-kind__title { margin: 10px 0 0; font-family: var(--serif); font-weight: 300; font-size: 28px; line-height: 1.15; }
+  .r-kind__list { margin: 18px 0 0; padding: 0; list-style: none; }
+  .r-kind__list li { position: relative; padding: 9px 0 9px 22px; border-top: 1px solid rgba(255, 255, 255, 0.10); font-size: 17px; line-height: 1.4; }
+  .r-kind__list li::before { content: ""; position: absolute; left: 2px; top: calc(9px + 0.7em - 3px); width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
+  .r-kind__list a { color: inherit; text-decoration: none; }
+  .r-kind__list a:hover { text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+  .r-try { display: flex; flex-direction: column; align-items: center; gap: 12px; margin-top: 28px; text-align: center; }  /* the offer above its button, both centered (Alan, Dec 6) */
+  @media (min-width: 1024px) and (max-height: 860px) { .r-lessons__head { margin-bottom: 40px; } }  /* a laptop's screen: still one screen */
+  .r-try p { margin: 0; font-size: 17px; }
+  @media (max-width: 1023px) { .r-lessons__head { max-width: none; } }
+  @media (max-width: 760px) { .r-kinds { grid-template-columns: 1fr; }  }
+
+
+  /* No room held under the questions for the running Puli (the site's 196px below 1560px wide): the answers sit in
+     the right column, clear of her, so FAQ stays one screen (Alan, Dec 6) */
+  @media (min-width: 1024px) { #questions.r-questions { padding-bottom: 32px; } }
+  /* FAQ held still as answers open and close (Alan, Dec 6): the screen centers its content, so a longer or shorter
+     answer moved everything; here it starts from the top, where the longest answer (the first, open on arrival)
+     would be centered, and the list grows down. */
+  @media (min-width: 1024px) {
+    #questions.r-questions { justify-content: flex-start; padding-top: max(48px, calc(48px + (var(--screen-h, 100svh) - var(--menu-h) - 646px) / 2)); }
+  }
+  /* darker grass under her in Why (Alan, Dec 6) */
+  #why .q-tuft-at { filter: saturate(1.3) brightness(0.8); }
+  /* deeper green grass under the running Puli (Alan, Dec 6) */
+  #questions .q-tuft-at { filter: saturate(1.3) brightness(0.86); }
+
+  /* The closing scene, with no button (Alan, Dec 6): on a phone the meadow keeps the room the button held under the byline */
+  @media (max-width: 640px) { .is-puli .waitlist.r-close:has(.waitlist__scene) .waitlist__inner { padding-bottom: 120px; } }
+
+</style>
 
 <script>
-  // The hero's Puli and poppies sit halfway between the page's edge and the screenshot, which changes width with the window.
+  // Every screen is the window less the menu, and a section jumped to lands just under the menu: both from the menu's
+  // own height, measured, so no sliver of the next section shows (Alan, Dec 6: Why was a few pixels short).
   (function () {
-    var shot = document.querySelector(".q-hero .q-shot img");
-    var left = document.querySelector(".q-pasture__left"), right = document.querySelector(".q-pasture__right");
-    if (!shot || !left || !right) return;
-    var wide = window.matchMedia("(min-width: 1200px)");
-    function place() {
-      if (!wide.matches) { left.style.left = ""; right.style.right = ""; return; }   // at the hero's foot instead (Alan, Dec 3)
-      var r = shot.getBoundingClientRect(), w = document.documentElement.clientWidth;
-      left.style.left = Math.max(0, r.left / 2 - left.offsetWidth / 2) + "px";
-      right.style.right = Math.max(0, (w - r.right) / 2 - right.offsetWidth / 2) + "px";
-    }
-    place();
-    if (window.ResizeObserver) new ResizeObserver(place).observe(shot);
-    window.addEventListener("resize", place);
-    shot.addEventListener("load", place);
+    // The menu's height is the whole bar's, its rule included; the screen's is the window's own, measured, not 100svh,
+    // which a browser may round or reckon differently (Alan, Dec 6: Lessons a few pixels short in Safari).
+    var bar = document.querySelector(".site-header") || document.querySelector(".nav"); if (!bar) return;
+    function fit() { var h = bar.getBoundingClientRect().height + "px";
+      document.body.style.setProperty("--menu-h", h); document.body.style.setProperty("--screen-h", innerHeight + "px");
+      document.documentElement.style.scrollPaddingTop = h; }
+    fit(); addEventListener("resize", fit);
   })();
 </script>
+<script>
+  // The story (Alan, Dec 6): while the section scrolls past, the stage holds still and the track glides from one panel
+  // to the next, resting on each for most of its share of the scroll, as Apple's product pages do. Only transforms and
+  // opacity change, once a frame at most. Small or short windows, and reduced motion, get the panels stacked.
+  (function () {
+    var story = document.querySelector(".r-story");
+    if (!story) return;
+    var track = story.querySelector(".r-story__track"), tabs = [].slice.call(story.querySelectorAll(".r-story__tab"));
+    var tablist = story.querySelector(".r-story__tabs");
+    var panels = [].slice.call(story.querySelectorAll(".r-panel")), n = panels.length;
+    var shots = panels.map(function (p) { return p.querySelector(".q-shot"); });
+    var motion = matchMedia("(min-width: 900px) and (min-height: 640px) and (prefers-reduced-motion: no-preference)");
+    var frame = 0, current = -1;
+    // Every shot loads now: off to the side, a lazy one might wait to be seen and show up blank.
+    // And each is drawn as large as the stage allows, so the browser picks the larger copy.
+    story.querySelectorAll("img").forEach(function (img) { img.loading = "eager"; });
+    story.querySelectorAll(".q-shot source").forEach(function (s) { s.sizes = "(min-width: 900px) 760px, 92vw"; });
+    function smooth(t) { return t * t * t * (t * (t * 6 - 15) + 10); }   // eases in and out, flat at both ends
+    // The scroll the panels move over: the held stretch, less half a screen at the end, where Promises lingers.
+    function span() { var stage = story.querySelector(".r-story__stage"); return Math.max(1, story.offsetHeight - stage.offsetHeight * 1.5); }
+    function position() {
+      var p = Math.min(1, Math.max(0, -story.getBoundingClientRect().top / span())) * (n - 1);
+      var i = Math.min(n - 2, Math.floor(p)), f = p - i;
+      return i + smooth(Math.min(1, Math.max(0, (f - 0.25) / 0.5)));   // rests for a quarter of each step at either end
+    }
+    function select(i) {
+      if (i === current) return;
+      current = i;
+      tabs.forEach(function (t, k) { t.setAttribute("aria-selected", String(k === i)); t.tabIndex = k === i ? 0 : -1; });
+      panels.forEach(function (p, k) { p.inert = motion.matches && k !== i; });
+    }
+    function draw() {
+      frame = 0;
+      if (!motion.matches) return;
+      var x = position();
+      var step = panels[0].offsetWidth + parseFloat(getComputedStyle(track).columnGap || 0);
+      track.style.transform = "translate3d(" + (-step * x) + "px, 0, 0)";
+      tabs.forEach(function (t, k) {   // the dot for the panel in view stretches into a pill, and darkens
+        var on = 1 - Math.min(1, Math.abs(x - k));
+        t.style.setProperty("--on", on.toFixed(3)); t.style.setProperty("--w", (8 + 16 * on).toFixed(1) + "px");
+      });
+      panels.forEach(function (p, k) {
+        var d = Math.min(1, Math.abs(x - k));
+        p.style.opacity = String(1 - 0.65 * d);
+        if (shots[k]) shots[k].style.transform = "scale(" + (1 - 0.04 * d) + ")";
+      });
+      select(Math.round(x));
+    }
+    var viewport = story.querySelector(".r-story__viewport");
+    // The shots get the room the stage leaves: its height, less its padding, the title, the tabs, and the viewport's own
+    // padding (kept for the shadows). The block is then centered, so whatever the shots don't use is shared above and below.
+    var inner = story.querySelector(".r-story__inner");
+    function fit() {
+      var ci = getComputedStyle(inner), cv = getComputedStyle(viewport), used = 0;
+      [].forEach.call(inner.children, function (c) { if (c === viewport) return; var cc = getComputedStyle(c);
+        used += c.offsetHeight + parseFloat(cc.marginTop) + parseFloat(cc.marginBottom); });
+      var room = inner.clientHeight - parseFloat(ci.paddingTop) - parseFloat(ci.paddingBottom) - used - parseFloat(cv.paddingTop) - parseFloat(cv.paddingBottom);
+      story.style.setProperty("--shot-h", Math.max(200, room) + "px");
+    }
+    function request() { if (!frame) frame = requestAnimationFrame(draw); }
+    function apply() {
+      story.classList.toggle("is-on", motion.matches);
+      tablist.hidden = !motion.matches;
+      if (!motion.matches) {
+        track.style.transform = "";
+        panels.forEach(function (p, k) { p.style.opacity = ""; p.inert = false; if (shots[k]) shots[k].style.transform = ""; });
+      }
+      current = -1; fit(); request();
+    }
+    // A tab scrolls to where its panel rests, slowly enough to watch (Alan, Dec 6: the browser's own smooth scroll was too
+    // quick, and the panels moved in only the middle of it). So the panels' own movement is what's timed: eased over
+    // about a second a panel, with the page scrolled each frame to where that movement falls.
+    function scrollFor(x) {   // the scroll position at which the panels stand at x
+      var i = Math.min(n - 2, Math.floor(x)), s = x - i, f;
+      if (s <= 0) f = 0; else if (s >= 1) f = 1;
+      else { var lo = 0, hi = 1; for (var j = 0; j < 24; j++) { var m = (lo + hi) / 2; if (smooth(m) < s) lo = m; else hi = m; } f = 0.25 + 0.5 * (lo + hi) / 2; }
+      return scrollY + story.getBoundingClientRect().top + span() * (i + f) / (n - 1);
+    }
+    var glide = 0;
+    function stop() { if (glide) { cancelAnimationFrame(glide); glide = 0; } }
+    // The reader's own scrolling takes over (but not the arrow keys on the tabs, which start a glide themselves)
+    ["wheel", "touchstart", "keydown"].forEach(function (e) { addEventListener(e, function (ev) {
+      if (ev.type === "keydown" && ev.target.closest && ev.target.closest(".r-story__tabs")) return; stop(); }, { passive: true }); });
+    function go(k, focus) {
+      var rest = scrollY + story.getBoundingClientRect().top + span() * k / (n - 1);
+      // Held on screen? (It is from the moment the stage reaches the menu, which is a little before the panels begin.)
+      var settled = story.getBoundingClientRect().top <= parseFloat(getComputedStyle(story.querySelector(".r-story__stage")).top) + 1;
+      stop();
+      if (focus) tabs[k].focus({ preventScroll: true });
+      if (!motion.matches || !settled) { scrollTo({ top: rest, behavior: motion.matches ? "smooth" : "auto" }); return; }
+      var from = position(), to = k, ms = 650 + 450 * Math.abs(to - from), t0 = performance.now();
+      if (Math.abs(to - from) < 0.001) { scrollTo({ top: rest, behavior: "instant" }); return; }
+      function ease(t) { return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; }
+      (function step(now) {
+        var t = Math.min(1, (now - t0) / ms), x = from + (to - from) * ease(t);
+        scrollTo({ top: t < 1 ? scrollFor(x) : rest, behavior: "instant" });
+        glide = t < 1 ? requestAnimationFrame(step) : 0;
+      })(t0);
+    }
+    tabs.forEach(function (t, k) {
+      t.addEventListener("click", function () { go(k, false); });
+      t.addEventListener("keydown", function (e) {
+        var to = { ArrowLeft: k - 1, ArrowRight: k + 1, Home: 0, End: n - 1 }[e.key];
+        if (to === undefined || to < 0 || to >= n) return;
+        e.preventDefault(); go(to, true);
+      });
+    });
+    motion.addEventListener("change", apply);
+    addEventListener("scroll", request, { passive: true });
+    addEventListener("resize", function () { fit(); request(); });
+    apply();
+  })();
+</script>
+
+<script>
+  // Where each held section stops: under the menu, or, for one taller than the screen, where its end meets the bottom
+  // of the window, so all of it has been seen when it holds.
+  (function () {
+    var held = [].slice.call(document.querySelectorAll(".r-hold > section"));
+    function fit() {
+      var menu = parseFloat(getComputedStyle(document.body).getPropertyValue("--menu-h")) || 80;
+      held.forEach(function (s) { s.style.setProperty("--stick", Math.min(menu, innerHeight - s.offsetHeight) + "px"); });
+    }
+    fit(); addEventListener("resize", fit); addEventListener("load", fit);
+    if (document.fonts) document.fonts.ready.then(fit);
+    document.addEventListener("toggle", fit, true);   // an FAQ answer opening or closing changes its section's height
+  })();
+</script>
+
+<script>
+  // Join the beta (Alan, Dec 6): every button that says it opens the sign-up pop-up where the visitor is, with the
+  // cursor in the email field; from another page, the link arrives with #join (or #download) and the pop-up opens.
+  (function () {
+    var dialog = document.getElementById("join-dialog"), field = document.getElementById("join-email");
+    if (!dialog || !field || !dialog.showModal) return;
+    // An empty field says what it wants, not the browser's "Fill out this field" (Alan, Dec 6); other messages stay the browser's
+    field.addEventListener("invalid", function () { field.setCustomValidity(field.validity.valueMissing ? "Enter your email address" : ""); });
+    field.addEventListener("input", function () { field.setCustomValidity(""); });
+    function join() { if (!dialog.open) dialog.showModal(); field.focus(); }
+    document.querySelectorAll('a[href$="#join"]').forEach(function (a) {
+      a.addEventListener("click", function (event) { event.preventDefault(); join(); });
+    });
+    // a click on the dimmed page, outside the card, closes it
+    dialog.addEventListener("click", function (event) {
+      var r = dialog.getBoundingClientRect();
+      if (event.target === dialog && (event.clientX < r.left || event.clientX > r.right || event.clientY < r.top || event.clientY > r.bottom)) dialog.close();
+    });
+    if (location.hash === "#join" || location.hash === "#download") {
+      history.replaceState(null, "", location.pathname + location.search);
+      join();
+    }
+  })();
+</script>
+
 
 <script>
   // Puli in the closing meadow (Alan, Nov 26), as in the app's About window: sitting; clicked, her next trick for 2
@@ -558,58 +878,4 @@ body_class: is-puli
   });
 </script>
 
-<script>
-  // Join the beta (Alan, Dec 3): every button that says it brings you down to the closing scene, the pasture and the
-  // sign-up in its grass, and puts the cursor in the email field. Here on the home page, a click scrolls down; from
-  // another page, the link arrives with #join (or the old #download) and the page opens there.
-  (function () {
-    var field = document.getElementById("join-email"), scene = document.getElementById("download");
-    if (!field || !scene) return;
-    function join(smooth) {
-      scene.scrollIntoView({ behavior: smooth ? "smooth" : "instant", block: "start" });   // instant, not auto: the page scrolls smoothly by default
-      field.focus({ preventScroll: true });
-    }
-    document.querySelectorAll('a[href$="#join"]').forEach(function (a) {
-      a.addEventListener("click", function (event) { event.preventDefault(); join(true); });
-    });
-    function arrive(smooth) {
-      if (location.hash !== "#join" && location.hash !== "#download") return;
-      history.replaceState(null, "", location.pathname + location.search);
-      join(smooth);
-    }
-    window.addEventListener("hashchange", function () { arrive(true); });
-    if (location.hash === "#join" || location.hash === "#download") {
-      arrive(false);
-      window.addEventListener("load", function () { join(false); });
-    }
-  })();
-</script>
-
-<script>
-  // Questions keeps one height (Alan, Nov 19): as tall as it gets with its longest answer open, so the page below
-  // doesn't jump as questions open and close. Measured again whenever the list's width changes.
-  (function () {
-    var list = document.querySelector(".q-faq__list");
-    if (!list) return;
-    var items = [].slice.call(list.querySelectorAll("details"));
-    var width = 0;
-    function measure() {
-      if (list.offsetWidth === width) return;
-      width = list.offsetWidth;
-      var was = items.map(function (d) { return d.open; });
-      list.style.minHeight = "";
-      var tallest = 0;
-      items.forEach(function (d) {
-        items.forEach(function (o) { o.open = o === d; });
-        tallest = Math.max(tallest, list.offsetHeight);
-      });
-      items.forEach(function (d, i) { d.open = was[i]; });
-      list.style.minHeight = tallest + "px";
-    }
-    measure();
-    if (window.ResizeObserver) new ResizeObserver(measure).observe(list);
-    window.addEventListener("resize", measure);
-    if (document.fonts) document.fonts.ready.then(function () { width = 0; measure(); });
-  })();
-</script>
 

@@ -9,19 +9,31 @@
     </div>
     <div class="footer__links">
       {%- comment -%} The home page's sections, as the menu bar names them (Alan, Nov 19). {%- endcomment %}
+      {%- if page.nav_short %}
+      {%- comment -%} The menu bar is always on screen, so the footer doesn't repeat it (Alan, Dec 6). {%- endcomment %}
+      <a href="{{ '/privacy/' | relative_url }}">Privacy</a>
+      <a href="{{ '/marks/' | relative_url }}">Marks</a>
+      <a href="mailto:{{ site.email }}">Contact</a>
+      {%- else %}
       <a href="{{ '/' | relative_url }}#why">Why</a>
-      <a href="{{ '/' | relative_url }}#what">How</a>
+      <a href="{{ '/' | relative_url }}#how">How</a>
       <a href="{{ '/' | relative_url }}#lessons">Lessons</a>
-      <a href="{{ '/' | relative_url }}#free">Pricing</a>
       <a href="{{ '/' | relative_url }}#beliefs">Principles</a>
       <a href="{{ '/' | relative_url }}#questions">FAQ</a>
-      <a href="{{ '/' | relative_url }}#proof">Proof</a>
       <a href="{{ '/' | relative_url }}#about">About</a>
+      {%- endif %}
     </div>
     {%- comment -%} Three rows (Alan, Dec 3): the name and the menu; the fine print as a sentence, with its links, and the
       copyright on its own; then the trademarks, on every page, since the menu no longer links to them. {%- endcomment %}
+    {%- if page.nav_short %}
+    {%- comment -%} Two rows (Alan, Dec 6): the name, its links centered, and the copyright at the right; then the
+      trademarks, centered beneath, with no rule. {%- endcomment %}
+    <p class="footer__copyright">© {{ site.time | date: "%Y" }} {{ site.legal_name }}</p>
+    <p class="footer__trademarks">Deliberate Software and Puli are trademarks of {{ site.legal_name }}.</p>
+    {%- else %}
     <p class="footer__fine">We value your <a href="{{ '/privacy/' | relative_url }}">Privacy</a>. Questions? <a href="mailto:{{ site.email }}">Write to us</a>.</p>
     <p class="footer__copyright">© {{ site.time | date: "%Y" }} {{ site.legal_name }}</p>
     <p class="footer__trademarks">Deliberate Software and Puli are trademarks of {{ site.legal_name }}. For other marks, see <a href="{{ '/marks/' | relative_url }}">Marks</a>.</p>
+    {%- endif %}
   </div>
 </footer>
