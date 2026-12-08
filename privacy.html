@@ -1,43 +1,62 @@
 ---
 layout: default
 title: Privacy Policy
-description: Puli does not collect any data whatsoever.
+description: Puli does not collect any data whatsoever. During the beta, Apple’s TestFlight does.
 permalink: /privacy/
 main_class: q-section--teal   # dark teal, like the 404 (Alan, Nov 19)
 ---
 <section class="hero hero--short container">
-  <p class="eyebrow">Updated 6 December 2026</p>
+  <p class="eyebrow">Updated 8 December 2026</p>
   <h1 class="hero__title">Privacy, plainly.</h1>
-  <p class="hero__lead">Puli does not collect any data whatsoever.</p>
+  <p class="hero__lead">Puli does not collect any data whatsoever. During the beta, Apple’s TestFlight <a href="#testing-the-beta">does</a>.</p>
   <div class="prose">
     <h2>What data do we collect?</h2>
     {%- comment -%} What a visitor might not know we see first, then the mailing list, then the app (Alan, Nov 19). {%- endcomment %}
     <p>Our web host, like any, sees your IP address when your browser asks for a page, but we don’t collect or keep it.</p>
-    <p>If you join our mailing list, we will collect your email address, and the addresses of the page you signed up from and the page before it, including any campaign tags in our links. We use your email address only to send you news about Puli, and the pages only to learn which links bring people here. The list runs on <a href="https://kit.com">Kit</a>, an email service provider, which stores your address and sends our emails.</p>
+    <p>If you join the beta, we’ll add your email address to our mailing list, and use it only to send you news about Puli. Our list runs on <a href="https://kit.com">Kit</a>, an email service provider, which stores your address and sends our emails.</p>
+    <p>When you join, we and Kit also see which page or link brought you here. We use that only to learn how people find Puli.</p>
     <p>If you email support, we have your address. We use it only to respond to you. Emailing support will not add your address to our mailing list.</p>
-    <p>We never sell, rent, or share email addresses (beyond Kit).</p>
+    <p>We never sell or rent your email address. We only share it with Kit (to send you email) and Apple (to register you for the beta).</p>
     <p>Puli itself does not collect any information. There are no accounts, no analytics, and no ads collecting metadata.</p>
+
+    <h2 id="testing-the-beta">What if you’re testing the beta?</h2>
+    {%- comment -%} For as long as Puli is tested through TestFlight (Dec 7), from Apple's TestFlight & Privacy page. When
+      the beta ends, take this out, and what mentions the beta elsewhere on
+      the page. Its id isn't "beta", which the home page's CSS styles. {%- endcomment %}
+    <p>We run the beta with TestFlight, Apple’s beta testing app. While you test Puli, Apple automatically collects the following and shares it with us. You can’t opt out.</p>
+    <ul>
+      <li>How you use the beta: how you were invited, which builds you install, and how many times you use Puli.</li>
+      <li>How often Puli crashes, and its crash logs, whatever your Mac’s settings say about sharing analytics.</li>
+      <li>Your Mac’s model, identifier, language, and macOS version.</li>
+    </ul>
+    <p>If you send us feedback through TestFlight, we get your comments and screenshots, and details of your Mac at the time, such as its time zone and free disk space.</p>
+    <p>Your journals aren’t part of any of this. Please leave private notes out of your feedback.</p>
+    <p>We use what TestFlight gives us only to improve Puli. Apple uses it, too. See Apple’s <a href="https://www.apple.com/legal/privacy/data/en/test-flight/">TestFlight &amp; Privacy</a>.</p>
 
     <h2>Where are your notes?</h2>
     <p>On your Mac, encrypted. You can also choose to sync them to your own iCloud account. We never see your notes.</p>
     <p>iCloud encrypts your journal contents in transit and on its servers. With standard data protection, Apple holds the encryption keys to help you recover your data. Your journal contents are end-to-end encrypted in iCloud when Advanced Data Protection is on for your Apple Account. Some iCloud service metadata still uses standard data protection. See <a href="https://support.apple.com/en-us/102651">Apple’s iCloud data security overview</a>.</p>
 
     <h2>Who do we share data with?</h2>
-    <p>Our email service provider, <a href="https://kit.com">Kit</a>, if you sign up for our mailing list.</p>
+    <p>Our email service provider, <a href="https://kit.com">Kit</a>, if you join the beta.</p>
+    <p>Apple, to register you for the beta. We give it your email address, and your name, if we know it.</p>
     <p>We do not share data with anyone else.</p>
-    <p>Puli never talks to us. It talks to Apple directly only when you ask it to:</p>
+    <p>Puli never talks to us. It only talks to Apple when you:</p>
     <ul>
-      <li>To sync with iCloud.</li>
-      <li>To buy lessons. Apple handles the payment, and tells Puli which lessons you own.</li>
-      <li>To send crash reports, if you share analytics with developers in your Mac’s settings.</li>
+      <li>Sync with iCloud.</li>
+      <li>Buy lessons. Apple handles the payment, and tells Puli which lessons you own.</li>
+      <li>Share crash reports with developers, in your Mac’s settings.</li>
+      <li><a href="#testing-the-beta">Test the beta</a>.</li>
     </ul>
-    <p>Apple never shares your personal information with us.</p>
+    <p>Apple doesn’t tell us who you are. During the beta, Apple shares <a href="#testing-the-beta">how you use Puli, how often it crashes, and details about your Mac</a>.</p>
 
     <h2>How long do we keep it?</h2>
-    <p>We keep your email addresses on our mailing list until you unsubscribe, or ask us to remove them.</p>
+    <p>We keep your email address on our mailing list until you unsubscribe, or ask us to remove it.</p>
+    <p>Apple keeps feedback sent through TestFlight for a year, and may keep crash logs and usage until bugs are fixed. We keep any copies of our own only while we need them to improve Puli.</p>
 
     <h2>What are your rights?</h2>
     <p>Ask what we have, and we’ll tell you. Ask us to delete it, and we will.</p>
+    <p>If you tested the beta, we’ll delete our own copies, and what we can in TestFlight. We can only delete what we can tell is yours. We can’t delete what Apple keeps for itself. To see and manage that, visit <a href="https://privacy.apple.com">privacy.apple.com</a>.</p>
 
     <h2>Changes</h2>
     <p>This policy may change. If it does, we’ll update this page and the date at the top.</p>

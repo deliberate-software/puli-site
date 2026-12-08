@@ -12,22 +12,34 @@ main_class: q-section--teal   # dark teal, like Privacy (Alan, Nov 20)
   <h1 class="hero__title">How lessons work.</h1>
   <p class="hero__lead">Puli is free, forever. Lessons teach Puli new tricks to help you prepare for what’s next, or make Puli your&nbsp;own.</p>
   <div class="prose">
-    <h2 id="instincts">Instincts</h2>
-    <p>Puli is an instinctive herder. It comes with everything you need to capture, organize, and recall your thoughts: people and projects, connected as you write; contextual recall beside your notes; and every task from every note in one place. It also comes with Markdown support, multiple journals and templates, import and export, optional encrypted iCloud backup, and accessibility. Those features are free, forever.</p>
+    <h2 id="whats-free">What’s free</h2>
+    <p>Everything you need to capture, organize, and recall your thoughts is free. It always will&nbsp;be.</p>
+    <ul>
+      <li>Take notes, with Markdown if you like.</li>
+      <li>Tag people, groups, and projects. Each one gets its own page.</li>
+      <li>See those pages beside your note as you write.</li>
+      <li>Find every task from every note in one list.</li>
+      <li>Keep more than one journal, and start each from a template.</li>
+      <li>Import notes from apps like Apple Notes and Obsidian. Export yours anytime.</li>
+      <li>Back up to iCloud if you like. Your backup is encrypted.</li>
+    </ul>
+    <p>Accessibility is never a paid feature.</p>
 
     <h2 id="lessons">Lessons</h2>
-    <p>Lessons are how Puli learns new tricks. When you retain our trainers, Puli immediately learns every trick in our book. Plus, Puli never forgets a lesson you paid for, even if you stop paying for future lessons.</p>
-    <p>We offer two plans:</p>
+    {%- comment -%} How lessons will be sold isn't decided (Alan, Dec 8): the question for testers, and the three options being
+      weighed, with no prices and no promises. When it's decided, describe it here in their place. {%- endcomment %}
+    <p>Lessons will be paid features when Puli launches. We’re still deciding how to sell them, and we’d like your help.</p>
+    <p><strong>Would you rather pay less and lose lessons when you stop, or pay more and keep&nbsp;them?</strong></p>
+    <p>We might offer a choice:</p>
     <ul>
-      <li>Our <strong>yearly plan</strong> includes every lesson in our book, plus 12 months of new lessons as they are released. This is a recurring plan. You can cancel anytime.</li>
-      <li>Our <strong>forever home plan</strong> provides Puli with a lifetime of learning. Puli will learn every lesson we ever release, for a one-time, fixed price.</li>
+      <li><strong>Pay the least.</strong> Subscribe by the month or the year. You have every lesson while you subscribe, and lose them when you stop.</li>
+      <li><strong>Pay a bit more.</strong> Subscribe by the year. When you stop, you keep the lessons you have, but you don’t get new ones.</li>
+      <li><strong>Pay once.</strong> It costs the most up front. You get every lesson, including new ones, and keep them all.</li>
     </ul>
-    <p>Pricing to be announced before launch.</p>
-    <p>During the beta, try every lesson for free. Puli is ready for your feedback, today. Help us determine the final feature set and pricing. <a href="{{ '/' | relative_url }}#join">Join the beta</a>.</p>
+    <p>During the beta, every lesson is free. <a href="{{ '/' | relative_url }}#join">Join the beta</a>, and tell us what you’d choose.</p>
 
-    <h2 id="the-lessons">The lessons</h2>
-    <p>There are six lessons available to Puli as of our launch, of two kinds. <strong>Preparation</strong> lessons help you be ready for what’s next: Today, Triage, Progress, and Explore. <strong>Personalization</strong> lessons help you make Puli your own: Themes and Typography.</p>
-    <p>Job Search journals include all four Preparation lessons for free, and the sample journals include every lesson for free.</p>
+    <h2 id="preparation">Preparation</h2>
+    <p>These four lessons help you get ready for what’s next. They’re free in Job Search journals.</p>
 
     <h3 id="today">Today</h3>
     <p>Walk into every meeting prepared. See your day beside your notes: your meetings, what’s due, and what you’ve written. Take notes for a meeting with one click.</p>
@@ -49,6 +61,9 @@ main_class: q-section--teal   # dark teal, like Privacy (Alan, Nov 20)
     {% include lesson-shot.html name="explore" alt="The Connections view: the journal’s people, orgs, and projects, joined by the notes they share." %}
     <p class="q-lesson__more"><a href="{{ '/guide/explore/' | relative_url }}">How to use Explore</a></p>
 
+    <h2 id="personalization">Personalization</h2>
+    <p>These two lessons help you make Puli your own.</p>
+
     <h3 id="themes">Themes</h3>
     <p>Make each journal feel like home. Give each journal its own colors, from five light themes and five dark.</p>
     {% include lesson-shot.html name="themes" alt="One note in six themes: Cream, Frost, and Sage, and beneath each, its dark partner, Graphite, Ink, and Pine." width="2122" height="947" %}
@@ -60,10 +75,15 @@ main_class: q-section--teal   # dark teal, like Privacy (Alan, Nov 20)
     <p class="q-lesson__more"><a href="{{ '/guide/typography/' | relative_url }}">How to use Typography</a></p>
 
     <h2 id="getting-lessons">Getting lessons</h2>
+    {%- comment -%} How to buy lessons, put away for the beta, which sells none (Dec 7). To bring it back when lessons go on
+      sale, put this in place of the paragraph beneath:
+      <p>Choose Help › Sign Up for Lessons… to sign up for lessons. Or, if you’ve previously purchased lessons, click Restore Purchases.</p>
+    {%- endcomment %}
+    <p>During the beta, lessons aren’t for sale, and they start turned off. Turn each one on or off in the Beta menu, at the top of your screen. It changes in all your journals on that Mac, though Job Search and sample journals always have their free lessons.</p>
     <p>Choose Help › Take Puli for a Walk… to try a fully trained Puli on a sample journal. You won’t be able to save the journal. But you will be able to see all of Puli’s lessons in action, for free.</p>
-    <p>Choose Help › Sign Up for Lessons… to sign up for lessons. Or, if you’ve previously purchased lessons, click Restore Purchases.</p>
 
     <h2 id="thank-you">Thank you!</h2>
-    <p>Thank you for adopting Puli. Our professional trainers are standing by to lovingly teach your Puli new tricks.</p>
+    <p>Thank you for trying Puli. We hope it makes your busy days a little easier.</p>
+    <p>Have a question, or an idea for a lesson? <a href="mailto:{{ site.email }}">Write to us</a>.</p>
   </div>
 </section>
