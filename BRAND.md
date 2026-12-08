@@ -67,11 +67,11 @@ Painted illustrations, not photos, so the site feels like software: grass, poppi
 ## Licensing and platform
 
 - The basics, taking notes and managing tasks, are free, forever. Lessons will be paid.
-- How lessons are sold isn't decided (Dec 8). The beta asks: "Would you rather pay less and lose lessons when you stop, or pay more and keep them?" Don't promise that people keep their lessons until it is.
-- Three options, which could be offered together, bought in the app through the App Store:
-  - **Pay the least:** a monthly or yearly subscription. Lessons end with it.
-  - **Pay a bit more:** a yearly subscription. People keep the lessons they have when they stop.
-  - **Pay once:** every lesson so far, and every one to come.
+- The plan for selling lessons (Dec 8) is two ways to get them, bought in the app through the App Store. Until they're for sale, call it a plan:
+  - **Rent:** a monthly or yearly subscription. People have every lesson, including new ones, until they stop.
+  - **Own:** one payment for a set of lessons, starting with the ones Puli launches with. People keep them, and improvements to them are free. New lessons come in new sets, sold separately.
+- Never offer every lesson to come for one payment.
+- The beta asks: "Would you rather pay less and lose lessons when you stop, or pay more and keep them?"
 - Today, Triage, Progress, and Explore are free in Job Search journals, and the sample journals have every lesson.
 - Prices live only in the App Store. Never put them on the site or in these notes, so a change is made in one place.
 - Puli is Mac only, macOS 15 or later. Don't promise an iPhone app.
