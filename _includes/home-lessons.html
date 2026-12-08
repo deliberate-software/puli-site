@@ -1,0 +1,30 @@
+{%- comment -%} The home page's Lessons section, put away for the beta (Alan, Dec 7). No page includes this. To bring it
+  back, put it in index.html's section in place of the beta's words, with id="lessons" and its heading's id. {%- endcomment %}
+    <header class="q-head r-lessons__head">
+      <p class="q-caps q-caps--body"><span class="q-num">03</span>Lessons</p>
+      <h2 class="q-h2" id="lessons-heading">Teach Puli new&nbsp;tricks.</h2>
+      <p class="q-lede">Puli already knows how to herd your thoughts. Lessons are paid features that prepare you for what’s next and help you make Puli your&nbsp;own.</p>
+    </header>
+    {%- comment -%} The lessons in two cards, one for each kind (Alan, Dec 6): the kind as the eyebrow, what it's for as the
+      title, and each lesson's outcome as a bullet, linking to its row on How Lessons Work. Outcomes only: no lesson
+      names, no how. {%- endcomment %}
+    {%- assign kinds = "Preparation|Be ready for what’s next.|today:Walk into every meeting prepared.;triage:Know who’s on the hook for what.;progress:Track where every project stands.;explore:Bring in the right people.~Personalization|Make Puli your own.|themes:Make each journal feel like home.;typography:Make every word a pleasure to read." | split: "~" -%}
+    <div class="r-kinds">
+      {%- for k in kinds %}{% assign f = k | split: "|" %}
+      <div class="r-kind">
+        <p class="q-pen__kicker">{{ f[0] }}</p>
+        <h3 class="r-kind__title">{{ f[1] }}</h3>
+        <ul class="r-kind__list">
+          {%- assign items = f[2] | split: ";" %}
+          {%- for it in items %}{% assign o = it | split: ":" %}
+          <li><a href="{{ '/lessons/' | relative_url }}#{{ o[0] }}">{{ o[1] }}</a></li>
+          {%- endfor %}
+        </ul>
+      </div>
+      {%- endfor %}
+    </div>
+    {%- comment -%} The beta's offer, under the cards: the offer above its button, both centered; no link to How Lessons Work (Alan, Dec 6). {%- endcomment %}
+    <div class="r-try">
+      <p>Try every lesson for free during the&nbsp;beta.</p>
+      <a class="nav__cta q-hero__cta" href="#join">Join the beta</a>
+    </div>

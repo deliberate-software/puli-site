@@ -1,6 +1,6 @@
 ---
 layout: default
-full_title: Puli for Mac
+full_title: "Puli for Mac: Private notes for people who live in meetings"
 body_class: is-puli
 nav_short: true   # the header's and footer's short menus, to this page's own sections
 ---
@@ -8,7 +8,8 @@ nav_short: true   # the header's and footer's short menus, to this page's own se
 {%- comment -%}
   The home page for the beta (Alan, Dec 6), which replaced the Quiet Instrument page. The hero names Puli's difference
   (your thoughts, in context) and points at the beta; Why bills its two beliefs side by side, each against a rival; How
-  tells its story sideways, on cream; Lessons carries the beta's offer; Principles; FAQ, the beta's questions, opening
+  tells its story sideways, on cream; The beta says who it's for, what we ask, and what testers get
+  (Dec 7; Lessons, which it replaced, is kept in _includes/home-lessons.html, on no page); Principles; FAQ, the beta's questions, opening
   one at a time; About; and the closing meadow. Every Join the beta button opens the sign-up pop-up. Pricing and Proof
   are gone. The screenshot is at /assets/images/puli/hero.png. The site is light only (Alan, Dec 3).
 {%- endcomment -%}
@@ -36,9 +37,9 @@ nav_short: true   # the header's and footer's short menus, to this page's own se
       {%- comment -%} One line, no sub line; its room goes to the app (Alan, Dec 6). It was "Notes that connect the dots. /
         For people who live in meetings." {%- endcomment %}
       <h1 class="r-hero__title" id="r-title">Your thoughts. In&nbsp;context.</h1>
-      {%- comment -%} the sub line, and the button beside it (Alan, Dec 6) {%- endcomment %}
+      {%- comment -%} the sub line: what it is, and who it's for (Alan, Dec 7; it was "Puli for Mac, in beta now."), then the beta, the button's reason, and the button beside it (Dec 6) {%- endcomment %}
       <div class="r-hero__offer">
-        <p class="r-hero__sub">Puli for Mac, in beta&nbsp;now.</p>
+        <p class="r-hero__sub">Private notes for people who live in&nbsp;meetings. <span class="r-hero__beta">Now in&nbsp;beta.</span></p>
         <a class="nav__cta q-hero__cta" href="#join">Join the beta</a>
       </div>
     </div>
@@ -77,7 +78,8 @@ nav_short: true   # the header's and footer's short menus, to this page's own se
   <div class="q-wrap">
     {%- comment -%} Co-billed, like two stars on a movie poster (Alan, Dec 6): each belief takes on a rival, with equal
       billing either side of a hairline, left-aligned and level; the paragraphs are each star's credit, and the foot
-      carries the Join the beta button; the left block is set right, against the hairline. {%- endcomment %}
+      carries the Join the beta button; the left block is set right, against the hairline. The last line repeats the hero’s headline, half
+      to a side, in the type of the Why Puli eyebrow (Alan, Dec 7). {%- endcomment %}
     <p class="q-caps q-caps--body r-bill__eyebrow" id="why-heading"><span class="q-num">01</span>Why Puli</p>
     <div class="r-bill">
       <div class="r-bill__star">
@@ -85,12 +87,14 @@ nav_short: true   # the header's and footer's short menus, to this page's own se
         <h2 class="r-bill__name"><span>Thoughts are fleeting.</span> <span>Write them down.</span></h2>
         <p class="r-bill__credit">Everyone’s racing to record, transcribe, and summarize your meetings. But transcripts only capture what was said.</p>
         <p class="r-bill__credit">A note captures what you thought. The context unspoken. The meetings unrecorded. The ideas quietly sparked.</p>
+        <p class="q-caps q-caps--body r-bill__line">Your thoughts</p>
       </div>
       <div class="r-bill__star r-bill__star--high">
         <p class="q-pen__kicker">vs. other notes apps</p>
         <h2 class="r-bill__name"><span>Notes get buried.</span> <span>Puli digs them up.</span></h2>
         <p class="r-bill__credit">Notes are only worth taking if you can find them again when you need them. Most note-taking apps leave that work to&nbsp;you.</p>
         <p class="r-bill__credit">Puli is different. It follows the people and projects you mention, and resurfaces information when&nbsp;relevant.</p>
+        <p class="q-caps q-caps--body r-bill__line">In context</p>
       </div>
     </div>
     <div class="r-bill__cta"><a class="nav__cta q-hero__cta" href="#join">Join the beta</a></div>
@@ -166,7 +170,7 @@ nav_short: true   # the header's and footer's short menus, to this page's own se
 </section>
 
 <div class="r-hold">
-<section class="r-screen q-section q-section--teal q-lessons" id="lessons" aria-labelledby="lessons-heading">
+<section class="r-screen q-section q-section--teal q-lessons" id="beta" aria-labelledby="beta-heading">
   {%- comment -%} Foliage in the left margin (Alan, Dec 2): poppies, with grass at either side {%- endcomment %}
   {% include poppy.html n=2 set="meadow" side="left" w=130 %}
   <img class="q-tuft-at q-tuft-at--left" src="{{ '/assets/images/puli/meadow/grass-flat-1.avif' | relative_url }}" alt="" width="180" height="86" style="--f: 0.15; --tw: 46px; --b: 0px" aria-hidden="true" loading="lazy">
@@ -199,31 +203,31 @@ nav_short: true   # the header's and footer's short menus, to this page's own se
   <img class="q-tuft-at q-tuft-at--flip" src="{{ '/assets/images/puli/meadow/grass-flat-2.avif' | relative_url }}" alt="" width="167" height="95" style="--k: 0.75; --f: 1.12; --tw: 40px; --b: 0px" aria-hidden="true" loading="lazy">
   <div class="q-wrap">
     <header class="q-head r-lessons__head">
-      <p class="q-caps q-caps--body"><span class="q-num">03</span>Lessons</p>
-      <h2 class="q-h2" id="lessons-heading">Teach Puli new&nbsp;tricks.</h2>
-      <p class="q-lede">Puli already knows how to herd your thoughts. Lessons are paid features that prepare you for what’s next and help you make Puli your&nbsp;own.</p>
+      <p class="q-caps q-caps--body"><span class="q-num">03</span>The beta</p>
+      <h2 class="q-h2" id="beta-heading">Help us train&nbsp;Puli.</h2>
+      <p class="q-lede">We’re looking for busy professionals who spend their days in meetings. If that’s you, we’d love your&nbsp;help.</p>
     </header>
-    {%- comment -%} The lessons in two cards, one for each kind (Alan, Dec 6): the kind as the eyebrow, what it's for as the
-      title, and each lesson's outcome as a bullet, linking to its row on How Lessons Work. Outcomes only: no lesson
-      names, no how. {%- endcomment %}
-    {%- assign kinds = "Preparation|Be ready for what’s next.|today:Walk into every meeting prepared.;triage:Know who’s on the hook for what.;progress:Track where every project stands.;explore:Bring in the right people.~Personalization|Make Puli your own.|themes:Make each journal feel like home.;typography:Make every word a pleasure to read." | split: "~" -%}
     <div class="r-kinds">
-      {%- for k in kinds %}{% assign f = k | split: "|" %}
       <div class="r-kind">
-        <p class="q-pen__kicker">{{ f[0] }}</p>
-        <h3 class="r-kind__title">{{ f[1] }}</h3>
+        <p class="q-pen__kicker">What we ask</p>
+        <h3 class="r-kind__title">Put Puli to work.</h3>
         <ul class="r-kind__list">
-          {%- assign items = f[2] | split: ";" %}
-          {%- for it in items %}{% assign o = it | split: ":" %}
-          <li><a href="{{ '/lessons/' | relative_url }}#{{ o[0] }}">{{ o[1] }}</a></li>
-          {%- endfor %}
+          <li>Take notes in your real meetings.</li>
+          <li>Try each of the <a class="r-kind__link" href="{{ '/lessons/' | relative_url }}">lessons</a>, Puli’s extra tricks.</li>
+          <li>Answer a few questions about how it went.</li>
         </ul>
       </div>
-      {%- endfor %}
+      <div class="r-kind">
+        <p class="q-pen__kicker">What you get</p>
+        <h3 class="r-kind__title">Help shape what’s next.</h3>
+        <ul class="r-kind__list">
+          <li>Every lesson, free during the beta.</li>
+          <li>A say in what Puli learns next and what lessons cost.</li>
+          <li>The chance to help an indie developer get off the ground.</li>
+        </ul>
+      </div>
     </div>
-    {%- comment -%} The beta's offer, under the cards: the offer above its button, both centered; no link to How Lessons Work (Alan, Dec 6). {%- endcomment %}
     <div class="r-try">
-      <p>Try every lesson for free during the&nbsp;beta.</p>
       <a class="nav__cta q-hero__cta" href="#join">Join the beta</a>
     </div>
   </div>
@@ -253,18 +257,20 @@ nav_short: true   # the header's and footer's short menus, to this page's own se
       <p class="q-caps q-caps--body"><span class="q-num">04</span>Principles</p>
       <h2 class="q-h2" id="beliefs-heading">We promise.</h2>
     </header>
+    {%- comment -%} On your Mac, encrypted, and never recorded (Alan, Dec 7). Till then: never abuse your privacy, steal your
+      attention, or revoke your purchases; the last may return at launch, when lessons are for sale. {%- endcomment %}
     <div class="q-cols">
       <div class="q-col">
-        <h3>We will never abuse your privacy.</h3>
-        <p>No recordings, transcripts, or bots. Your notes are encrypted on your Mac and, if you choose, synced to your iCloud account. We never see your notes. See our full <a href="{{ '/privacy/' | relative_url }}">Privacy&nbsp;Policy</a> for the&nbsp;details.</p>
+        <h3>On your Mac.</h3>
+        <p>There’s no account to create, and we have no servers to store your notes. If you choose, Puli syncs them to your own iCloud account. We never see&nbsp;them.</p>
       </div>
       <div class="q-col">
-        <h3>We will never steal your attention.</h3>
-        <p>The app is intentionally calm. There are no red bubbles and no advertisements to break your train of thought.</p>
+        <h3>Encrypted.</h3>
+        <p>Every journal is encrypted, with a key kept in your Mac’s Keychain. If you sync, it’s encrypted in iCloud, too, and end-to-end encrypted when Apple’s Advanced Data Protection is&nbsp;on.</p>
       </div>
       <div class="q-col">
-        <h3>We will never revoke your purchases.</h3>
-        <p>Once you purchase a lesson, it’s yours to keep. You paid for it. It’s yours.</p>
+        <h3>Never recorded.</h3>
+        <p>No recordings, transcripts, or bots. Puli doesn’t listen to your meetings. It remembers what you write&nbsp;down.</p>
       </div>
     </div>
   </div>
@@ -433,7 +439,9 @@ nav_short: true   # the header's and footer's short menus, to this page's own se
   .r-hero__title { max-width: 26ch; margin: 0 auto; font-family: var(--serif); font-weight: 300; font-size: clamp(36px, 4.4vw, 60px); line-height: 1.1; letter-spacing: -0.03em; text-wrap: balance; }
   .r-hero__offer { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px 20px; margin-top: 18px; }
   .r-hero__offer .r-hero__sub { margin: 0; }
-  .r-hero__sub { margin: 14px auto 0; font-family: var(--serif); font-weight: 300; font-size: clamp(22px, 2vw, 28px); line-height: 1.25; letter-spacing: -0.01em; color: var(--ink); }  /* the audience, under the title (Alan, Dec 6) */
+  .r-hero__beta { white-space: nowrap; }
+  @media (max-width: 640px) { .r-hero__beta { display: block; } }  /* on a phone, a line of its own over the button */
+  .r-hero__sub { text-wrap: balance; margin: 14px auto 0; font-family: var(--serif); font-weight: 300; font-size: clamp(22px, 2vw, 28px); line-height: 1.25; letter-spacing: -0.01em; color: var(--ink); }  /* the audience, under the title (Alan, Dec 6) */
   /* The sign-up pop-up (Alan, Dec 6): cream, centered, over a dimmed page. */
   .r-join { box-sizing: border-box; width: min(100% - 32px, 520px); margin: auto; padding: 44px 44px 36px; border: 0; border-radius: 18px; background: #FBF9F4; color: var(--ink); text-align: left; box-shadow: 0 24px 80px rgba(16, 32, 30, 0.35); }
   .r-join::backdrop { background: rgba(20, 38, 36, 0.55); backdrop-filter: blur(3px); -webkit-backdrop-filter: blur(3px); }
@@ -486,20 +494,23 @@ nav_short: true   # the header's and footer's short menus, to this page's own se
      at the foot, in spaced caps. */
   .r-bill__eyebrow { justify-content: center; }
   .r-bill { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 48px; }  /* left-aligned, level (Alan, Dec 6) */
-  .r-bill__star { padding: 0 clamp(24px, 3.2vw, 56px) 0 0; }
+  .r-bill__star { display: flex; flex-direction: column; padding: 0 clamp(24px, 3.2vw, 56px) 0 0; }
   .r-bill__star--high { padding: 0 0 0 clamp(24px, 3.2vw, 56px); border-left: 1px solid rgba(255,255,255,0.16); }
   .r-bill__name { margin: 16px 0 0; font-family: var(--serif); font-weight: 300; font-size: clamp(31px, 3vw, 47px); line-height: 1.15; letter-spacing: -0.03em; }
   .r-bill__name span { display: block; white-space: nowrap; }  /* each sentence on its own line, whole */
   .r-bill__credit { max-width: 30em; margin: 24px 0 0; font-size: 17.5px; line-height: 1.55; color: var(--muted); text-wrap: pretty; }
   .r-bill__credit + .r-bill__credit { margin-top: 12px; }  /* a second paragraph, closer (Alan, Dec 6) */
+  .r-bill__line { margin: auto 0 0; padding-top: 32px; }  /* at the foot of each column, so the two stay level (Alan, Dec 7) */
   .r-bill__cta { margin-top: 48px; text-align: center; }  /* the button, in place of the release line (Alan, Dec 6) */
   .r-bill__star:not(.r-bill__star--high) { text-align: right; }  /* the left block set against the hairline (Alan, Dec 6) */
   .r-bill__star:not(.r-bill__star--high) .r-bill__credit { margin-left: auto; }
+  .r-bill__star:not(.r-bill__star--high) .r-bill__line { justify-content: flex-end; }
   @media (max-width: 760px) {
     .r-bill { grid-template-columns: 1fr; gap: 48px; }
     .r-bill__star, .r-bill__star--high { padding: 0; border-left: 0; }
     .r-bill__star:not(.r-bill__star--high) { text-align: left; }
     .r-bill__star:not(.r-bill__star--high) .r-bill__credit { margin-left: 0; }
+    .r-bill__star:not(.r-bill__star--high) .r-bill__line { justify-content: flex-start; }
     .r-bill__name { font-size: 28px; }
     .r-bill__name span { white-space: normal; text-wrap: balance; }
   }
@@ -601,6 +612,7 @@ nav_short: true   # the header's and footer's short menus, to this page's own se
   .r-kind__list li { position: relative; padding: 9px 0 9px 22px; border-top: 1px solid rgba(255, 255, 255, 0.10); font-size: 17px; line-height: 1.4; }
   .r-kind__list li::before { content: ""; position: absolute; left: 2px; top: calc(9px + 0.7em - 3px); width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
   .r-kind__list a { color: inherit; text-decoration: none; }
+  .r-kind__list a.r-kind__link { text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 3px; }
   .r-kind__list a:hover { text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 3px; }
   .r-try { display: flex; flex-direction: column; align-items: center; gap: 12px; margin-top: 28px; text-align: center; }  /* the offer above its button, both centered (Alan, Dec 6) */
   @media (min-width: 1024px) and (max-height: 860px) { .r-lessons__head { margin-bottom: 40px; } }  /* a laptop's screen: still one screen */

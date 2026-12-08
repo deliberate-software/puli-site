@@ -6,8 +6,8 @@ email: puli@deliberate.software        # where "Ask us!" and the footer's Contac
 # Home, 404, Confirm and Thanks, and their link previews; the other pages have their own. While Puli is in beta it says
 # so, and how to join (Alan, Dec 4): when the beta ends, drop "Now in beta…" and the BETA badge in og-image.swift.
 description: >-
-  Puli is a private note-taking app for people who live in meetings.
-  Free forever. Now in beta, every lesson free. Join the beta at getpuli.com.
+  Puli is a private note-taking app for Mac that recalls what you wrote about people
+  and projects when it’s relevant. No recordings. Now in beta.
 url: "https://getpuli.com"
 baseurl: ""
 lang: en

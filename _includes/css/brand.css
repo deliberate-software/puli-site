@@ -621,37 +621,37 @@
    running Puli does, on the same side as in the margin. --s is the size against the margin's 150px; --x0 how far in from
    the window's edge the margin's 150px box starts. Each section leaves room below its content to hold them. */
 @media (max-width: 1379px) {
-  #why, #what, #lessons, #free, #beliefs, #proof { --s: 1; --x0: var(--pad); }
+  #why, #what, #beta, #free, #beliefs, #proof { --s: 1; --x0: var(--pad); }
   #what { --k: 1.25; }
   #why { padding-bottom: 160px; }  /* standing, 123px tall */
   #what { padding-bottom: 156px; }  /* sniffing, 118px tall */
-  #lessons { padding-bottom: 216px; }  /* begging, 185px tall */
+  #beta { padding-bottom: 216px; }  /* begging, 185px tall */
   #free { padding-bottom: 148px; }  /* walking, 111px tall */
   #beliefs { padding-bottom: 128px; }  /* lying, 100px tall */
   #proof { padding-bottom: 176px; }  /* the bow, 143px tall */
-  :is(#why, #what, #lessons, #free, #beliefs, #proof) :is(.q-ewe, .q-tuft-at, .q-ewe-shadow, .q-nibble) { --w: calc(150px * var(--s) * var(--k, 1)); }
+  :is(#why, #what, #beta, #free, #beliefs, #proof) :is(.q-ewe, .q-tuft-at, .q-ewe-shadow, .q-nibble) { --w: calc(150px * var(--s) * var(--k, 1)); }
   #free :is(.q-ewe, .q-tuft-at, .q-ewe-shadow) { --w: calc(175px * var(--s)); }
   #free .q-tuft-at { --k: 1.1; }
-  :is(#why, #what, #lessons, #free, #beliefs, #proof) .q-ewe { display: block; position: absolute; bottom: 6px; right: var(--x0);
+  :is(#why, #what, #beta, #free, #beliefs, #proof) .q-ewe { display: block; position: absolute; bottom: 6px; right: var(--x0);
     width: var(--w); height: auto; pointer-events: none; }
-  :is(#why, #what, #lessons, #free, #beliefs, #proof) .q-ewe--left { right: auto; left: var(--x0); }
-  #lessons .q-ewe--flip { transform: scaleX(-1); }
+  :is(#why, #what, #beta, #free, #beliefs, #proof) .q-ewe--left { right: auto; left: var(--x0); }
+  #beta .q-ewe--flip { transform: scaleX(-1); }
   #what .q-ewe--sniffing { bottom: calc(8px - var(--w) * 0.053); z-index: 1; }
   #beliefs .q-ewe--lying { bottom: 4px; }  /* her paws on the grass, not over the edge (Alan, Dec 3) */
-  :is(#why, #what, #lessons, #free, #beliefs, #proof) .q-tuft-at { --tws: calc(var(--tw) * var(--s) * var(--k, 1));
+  :is(#why, #what, #beta, #free, #beliefs, #proof) .q-tuft-at { --tws: calc(var(--tw) * var(--s) * var(--k, 1));
     display: block; position: absolute; bottom: var(--b, 0px); width: var(--tws); height: auto; z-index: 1; pointer-events: none;
     right: calc(var(--x0) + var(--w) * (1 - var(--f)) - var(--tws) / 2); }
-  :is(#why, #what, #lessons, #free, #beliefs, #proof) .q-tuft-at--left { right: auto; left: calc(var(--x0) + var(--w) * var(--f) - var(--tws) / 2); }
-  :is(#why, #what, #lessons, #free, #beliefs, #proof) .q-tuft-at--flip { transform: scaleX(-1); }
+  :is(#why, #what, #beta, #free, #beliefs, #proof) .q-tuft-at--left { right: auto; left: calc(var(--x0) + var(--w) * var(--f) - var(--tws) / 2); }
+  :is(#why, #what, #beta, #free, #beliefs, #proof) .q-tuft-at--flip { transform: scaleX(-1); }
   :is(#what, #free) .q-ewe-shadow { display: block; position: absolute; bottom: 4px; height: 10px; pointer-events: none;
     width: calc(var(--w) * 0.80); left: calc(var(--x0) + var(--w) * 0.11);
     background: radial-gradient(closest-side, rgba(23, 63, 60, 0.26), rgba(23, 63, 60, 0.10) 60%, rgba(23, 63, 60, 0) 100%); }
   #free .q-ewe-shadow { width: calc(var(--w) * 0.78); left: calc(var(--x0) + var(--w) * 0.08); }
   #what .q-nibble { display: block; position: absolute; bottom: 0; width: calc(48px * var(--k, 1)); height: auto; pointer-events: none;
     left: calc(var(--x0) + var(--w) * 0.90 - 24px * var(--k, 1)); }
-  :is(#what, #lessons, #free) :is(.q-poppy--left, .q-poppy--right) { display: block; width: calc(var(--pw) * var(--s)); }
-  :is(#what, #lessons, #free) .q-poppy--left { left: calc(var(--x0) + 75px * var(--s) - var(--pw) * var(--s) / 2); }
-  :is(#what, #lessons, #free) .q-poppy--right { right: calc(var(--x0) + 75px * var(--s) - var(--pw) * var(--s) / 2); }
+  :is(#what, #beta, #free) :is(.q-poppy--left, .q-poppy--right) { display: block; width: calc(var(--pw) * var(--s)); }
+  :is(#what, #beta, #free) .q-poppy--left { left: calc(var(--x0) + 75px * var(--s) - var(--pw) * var(--s) / 2); }
+  :is(#what, #beta, #free) .q-poppy--right { right: calc(var(--x0) + 75px * var(--s) - var(--pw) * var(--s) / 2); }
 }
 
 @media (prefers-reduced-motion: reduce) {
