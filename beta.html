@@ -1,0 +1,133 @@
+---
+layout: default
+title: Testing Puli
+description: "The Puli beta: how to get started, what to test, and what we’d like to know."
+permalink: /beta/
+sitemap: false   # for testers we point here, not one to list for search
+meadow_puli: herding
+meadow_puli_width: 170
+main_class: q-section--teal   # dark teal, like Support
+---
+{%- comment -%}
+  For beta testers: one page, three parts, each with an address of its own to link to: /beta/#get-started,
+  /beta/#what-to-test, and /beta/#what-wed-like-to-know. (Not #free or #lessons: the home page's styles use those.) The Beta menu's lessons and groups are as the app's menu has them.
+  TestFlight's steps and button names are from testflight.apple.com and TestFlight 4.4 for Mac (checked Dec 7).
+{%- endcomment %}
+<section class="hero hero--short container">
+  <p class="eyebrow">Puli · Beta</p>
+  <h1 class="hero__title">Welcome to the&nbsp;beta.</h1>
+  <p class="hero__lead">Thank you for helping us train Puli. Here’s how to <a href="#get-started">get started</a>, <a href="#what-to-test">what to test</a>, and <a href="#what-wed-like-to-know">what we’d like to&nbsp;know</a>.</p>
+  <div class="prose">
+
+    <h2 id="get-started">Get started</h2>
+    <p>You need a Mac running macOS 15 or later, and our invitation. It comes by email, within a couple of days of confirming your address. Not on the list yet? <a href="{{ '/' | relative_url }}#join">Join the beta</a>.</p>
+
+    <h3 id="install">Install Puli</h3>
+    <ol>
+      <li>On your Mac, install <a href="https://apps.apple.com/app/testflight/id899247664">TestFlight</a> from the App Store. It’s Apple’s beta testing app, and it’s free.</li>
+      <li>Open our invitation on the same Mac, and click its link to view Puli in TestFlight.</li>
+      <li>Click Accept, then Install.</li>
+      <li>When it’s installed, click Open.</li>
+    </ol>
+    <p>It’s fine if we wrote to a different address than your Apple Account’s. If you get stuck, see Apple’s <a href="https://testflight.apple.com/#installing-testing">guide to TestFlight</a>.</p>
+
+    <h3 id="first-minutes">Your first few minutes</h3>
+    <ol>
+      <li>Choose Start a New Journal, then the Work template. Give the journal a name, and choose Start writing.</li>
+      <li>Type a title, press <kbd>↩</kbd>, and write a line about someone you work with: <code>Met with @Diane-Okafor about the #Grant-Report</code>.</li>
+      <li>On the next line, write something you promised: <code>[] Send @Diane-Okafor the budget by Friday</code>.</li>
+      <li>Press <kbd>⌘S</kbd> to save, then click Diane’s name. Her page opens beside your note. Every note that tags her will be there.</li>
+      <li>Press <kbd>⇧⌘T</kbd> to see your promise in Tasks, which gathers the tasks from every note.</li>
+    </ol>
+
+    <h3 id="import">Bring in your notes</h3>
+    <p>Puli is most useful with your own notes in it, so do this next.</p>
+    <ol>
+      <li>Choose File › Import…, then where your notes are: Apple Notes, Bear, Agenda, Obsidian, or a folder.</li>
+      <li>Import them into the journal you just made. Puli doesn’t change the originals.</li>
+      <li>Open a few recent notes, and tag the people and projects in them. Each note joins the pages of everyone and everything it tags.</li>
+    </ol>
+    <p>Bear and Agenda need you to export your notes first. See <a href="{{ '/guide/importing/' | relative_url }}">Importing notes</a>.</p>
+    <p>No notes to bring? Choose Help › Take Puli for a Walk… to look around a sample journal that’s already full. Samples have six lessons turned on, so they do more than your own journal will at first.</p>
+
+    <h3 id="export">Keep a copy of your notes</h3>
+    <p>This is a beta, so export your journals now and then, and always before your build runs out. After that, you can’t open Puli to export them.</p>
+    <ul>
+      <li>For the journal you have open, choose File › Export…</li>
+      <li>For any other, choose File › Manage Journals…, then Export… from its ⋮&nbsp;menu.</li>
+    </ul>
+    <p>You get a folder of Markdown files that any app can read, and that Puli can import. The files aren’t encrypted, so keep them somewhere safe.</p>
+
+    <h3 id="update">Keep Puli up to date</h3>
+    <p>If TestFlight offers to turn on automatic updates, let it. To turn them on yourself, select Puli in TestFlight, then Automatic Updates, under App Settings.</p>
+    <p>Each build of Puli stops opening 90 days after we upload it. TestFlight shows how long yours has left. A newer build has 90 days of its own.</p>
+
+    <h2 id="what-to-test">What to test</h2>
+    <p>Put Puli to work. Use it in your real meetings, with the people and projects you have now.</p>
+
+    <h3 id="free-puli">First, the free Puli</h3>
+    <p>Puli starts with every lesson turned off. That’s the free Puli. Get to know it for a few days before you turn any on.</p>
+    <ul>
+      <li>Take notes in your meetings. Tag people with <code>@</code>, orgs with <code>!</code>, and projects with <code>#</code>.</li>
+      <li>Before your next 1:1, open that person’s page. Does it have what you need?</li>
+      <li>Write down promises, yours and theirs. <code>[] Send @Diane-Okafor the budget</code> is yours. <code>[] @Diane-Okafor to send the numbers</code> is Diane’s.</li>
+    </ul>
+    <p>Looking for a job? Choose the Job search template. Today, Triage, Progress, and Explore are already on in those journals.</p>
+
+    <h3 id="the-lessons">Then, the lessons</h3>
+    <p>Lessons are Puli’s extra tricks. Nothing is for sale in the beta. Turn each lesson on or off in the Beta menu, at the top of your screen, and it changes in all your journals.</p>
+    <p>Try one at a time, so you can tell what each one adds. Start with the six under Release 1.0:</p>
+    <ul>
+      <li><strong><a href="{{ '/guide/today/' | relative_url }}">Today</a></strong>: let Puli see your calendar, click your next meeting, then Take Notes.</li>
+      <li><strong><a href="{{ '/guide/triage/' | relative_url }}">Triage</a></strong>: in Tasks, group by Owner to see who promised you what.</li>
+      <li><strong><a href="{{ '/guide/progress/' | relative_url }}">Progress</a></strong>: add stages to your projects in Settings › Tags, then move a project across the board.</li>
+      <li><strong><a href="{{ '/guide/explore/' | relative_url }}">Explore</a></strong>: choose View › Connections, and click someone to see who and what they’re tied to most.</li>
+      <li><strong><a href="{{ '/guide/themes/' | relative_url }}">Themes</a></strong>: give each of your journals its own colors.</li>
+      <li><strong><a href="{{ '/guide/typography/' | relative_url }}">Typography</a></strong>: find the fonts and line spacing you like to read.</li>
+    </ul>
+
+    <h3 id="experimental">Last, the experiments</h3>
+    <p>The lessons under Experimental are unfinished. Expect rough edges, and expect them to change.</p>
+    <ul>
+      <li><strong>Focus</strong>: press <kbd>⇧⌘F</kbd> to clear away everything but your note. Press it again to bring everything back.</li>
+      <li><strong>Multitask</strong>: open two journals at once, each in its own window.</li>
+      <li><strong>Suggestions</strong>: write a note without tagging anything. Puli rings the names and tasks it spots. Accept the ones it got right, and decline the rest.</li>
+      <li><strong>Summaries</strong>: open the page of someone you’ve written about in the last two months, and check its summary against your notes. It needs Apple Intelligence, on macOS 26 or later.</li>
+    </ul>
+
+    <h2 id="what-wed-like-to-know">What we’d like to know</h2>
+    <p>Answer any of these, in your own words. What didn’t work helps us as much as what did.</p>
+
+    <h3 id="about-free">About the free Puli</h3>
+    <ul>
+      <li>What did you use for notes before Puli? Have you gone back to it?</li>
+      <li>When did Puli show you just what you needed? When did it let you down?</li>
+      <li>What was confusing, or hard to find?</li>
+      <li>What would keep you from using Puli every day?</li>
+    </ul>
+
+    <h3 id="about-lessons">About the lessons</h3>
+    <ul>
+      <li>Which did you leave on? Which did you turn off, and why?</li>
+      <li>Which would you pay for, and what would be a fair price?</li>
+      <li>Would you rather pay less and lose lessons when you stop, or pay more and keep them?</li>
+      <li>What should Puli learn next?</li>
+    </ul>
+
+    <h3 id="how-to-tell-us">How to tell us</h3>
+    <p>Write to us at <a href="mailto:{{ site.email }}?subject=Puli%20beta">{{ site.email }}</a>.</p>
+    <p>Or use TestFlight: select Puli, then click Send Beta Feedback. Apple gets a copy of what you send that way. If Puli crashes and your Mac offers to report it, click Report.</p>
+
+    <h3 id="problems">If something goes wrong</h3>
+    <p>Tell us right away, and include:</p>
+    <ul>
+      <li>What you did, what you expected, and what happened instead.</li>
+      <li>Puli’s version and build, such as “Version 0.12.0 (694)”. Choose About Puli from the Puli menu, then select and copy it.</li>
+      <li>Which lessons were on.</li>
+      <li>Your Mac’s model and macOS version, from About This Mac in the Apple menu.</li>
+    </ul>
+
+    <h3 id="screenshots">Keep private notes private</h3>
+    <p>A screenshot helps, but please don’t send us private notes, yours or anyone else’s. If you can, show us the problem in a sample journal instead: choose Help › Take Puli for a Walk…</p>
+  </div>
+</section>
