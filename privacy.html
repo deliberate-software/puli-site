@@ -1,23 +1,30 @@
 ---
 layout: default
 title: Privacy Policy
-description: Puli does not collect any data whatsoever. During the beta, Apple’s TestFlight does.
+description: The Puli app collects no data whatsoever. This website collects your email address if you join the beta. To give you access to the beta, we share your email address with Apple. While testing the app, Apple collects how you use Puli and how often it crashes.
 permalink: /privacy/
 main_class: q-section--teal   # dark teal, like the 404 (Alan, Nov 19)
 ---
 <section class="hero hero--short container">
-  <p class="eyebrow">Updated 8 December 2026</p>
+  <p class="eyebrow">Updated 9 December 2026</p>
   <h1 class="hero__title">Privacy, plainly.</h1>
-  <p class="hero__lead">Puli does not collect any data whatsoever. During the beta, Apple’s TestFlight <a href="#testing-the-beta">does</a>.</p>
+  <p class="hero__lead">The Puli app collects no data whatsoever. This website collects your email address if you join the beta. To give you access to the beta, we share your email address with Apple. While testing the app, Apple collects <a href="#testing-the-beta">how you use Puli and how often it crashes</a>.</p>
   <div class="prose">
-    <h2>What data do we collect?</h2>
-    {%- comment -%} What a visitor might not know we see first, then the mailing list, then the app (Alan, Nov 19). {%- endcomment %}
+    <h2 id="the-website">What does this website collect?</h2>
+    {%- comment -%} The website and the app apart (Dec 9). The site: what a visitor might not know we see first, then the
+      mailing list (Alan, Nov 19). {%- endcomment %}
     <p>Our web host, like any, sees your IP address when your browser asks for a page, but we don’t collect or keep it.</p>
     <p>If you join the beta, we’ll add your email address to our mailing list, and use it only to send you news about Puli. Our list runs on <a href="https://kit.com">Kit</a>, an email service provider, which stores your address and sends our emails.</p>
-    <p>When you join, we and Kit also see which page or link brought you here. We use that only to learn how people find Puli.</p>
+    <p>When you join, we and Kit also see which page or link brought you here. If you came by one of our own links, your browser remembers it until you close the tab, without a cookie, and sends it only if you join. We use it only to learn how people find Puli.</p>
     <p>If you email support, we have your address. We use it only to respond to you. Emailing support will not add your address to our mailing list.</p>
     <p>We never sell or rent your email address. We only share it with Kit (to send you email) and Apple (to register you for the beta).</p>
-    <p>Puli itself does not collect any information. There are no accounts, no analytics, and no ads collecting metadata.</p>
+
+    <h2 id="the-app">What does the app collect?</h2>
+    {%- comment -%} The App Store checks: LiveAppStore and LessonsStore.start() in ~/dev/puli, Release builds only; the beta
+      never reaches the App Store (Dec 9). {%- endcomment %}
+    <p>Nothing. Puli has no accounts, no analytics, and no ads collecting metadata.</p>
+    <p>Puli does check with the App Store on its own, as apps that sell in-app purchases do. Each time it opens, and whenever your purchases change, it asks which lessons you’ve bought, whether your yearly plan will renew, and what lessons cost where you are. Apple answers Puli, on your Mac. None of it comes to us.</p>
+    <p>The beta sells nothing, so it never checks.</p>
 
     <h2 id="testing-the-beta">What if you’re testing the beta?</h2>
     {%- comment -%} For as long as Puli is tested through TestFlight (Dec 7), from Apple's TestFlight & Privacy page. When
@@ -44,7 +51,8 @@ main_class: q-section--teal   # dark teal, like the 404 (Alan, Nov 19)
     <p>Puli never talks to us. It only talks to Apple when you:</p>
     <ul>
       <li>Sync with iCloud.</li>
-      <li>Buy lessons. Apple handles the payment, and tells Puli which lessons you own.</li>
+      <li>Open it, to <a href="#the-app">check which lessons you own</a>, except in the beta.</li>
+      <li>Buy lessons. Apple handles the payment.</li>
       <li>Share crash reports with developers, in your Mac’s settings.</li>
       <li><a href="#testing-the-beta">Test the beta</a>.</li>
     </ul>
