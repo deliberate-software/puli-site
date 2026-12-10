@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Journals
-description: Keeping more than one journal, switching between them, backing them up to iCloud, keeping them private, and managing them.
+description: Keeping more than one journal, switching between them, backing them up to iCloud, keeping them private, managing them, and what deleting, restoring, and exporting do.
 permalink: /guide/journals/
 main_class: q-section--teal   # dark teal, like Privacy (Alan, Nov 20)
 ---
@@ -50,10 +50,41 @@ main_class: q-section--teal   # dark teal, like Privacy (Alan, Nov 20)
         <p>Choose File › Manage Journals…, or press <kbd>⇧⌘J</kbd>, to see every journal, on this Mac and in iCloud. Click a journal’s ⋮ menu to:</p>
         <ul>
           <li><strong>Rename</strong> it.</li>
-          <li><strong>Archive</strong> it, for a journal you’re done with. It moves to Archived, out of your way.</li>
-          <li><strong>Export</strong> it, as a folder of Markdown files any app can read.</li>
-          <li><strong>Delete</strong> it. Choose Remove from This Mac to keep it in iCloud, or Delete from All Devices to delete it for good.</li>
+          <li><strong>Archive</strong> it, for a journal you’re done with. It moves to Archived, out of your way. Choose Restore from its ⋮ menu to bring it back.</li>
+          <li><strong>Export</strong> it. See <a href="#export-a-journal">Export a journal</a>.</li>
+          <li><strong>Delete</strong> it. See <a href="#delete-a-journal">Delete a journal</a>.</li>
         </ul>
+      </div>
+    </div>
+
+    {%- comment -%} Deleting, restoring, and exporting, from STORIES.md in ~/dev/puli: syncing a journal, the Journals
+      window, the Trash, and exporting a journal (Dec 9). {%- endcomment %}
+    <div class="topic">
+      <h2 id="deleted-notes-and-tags">Deleted notes and tags</h2>
+      <div class="topic__text">
+        <p>Notes, people, groups, and projects you delete go to the Trash, where you can restore them. See <a href="{{ '/guide/finding/#the-trash' | relative_url }}">The Trash</a>.</p>
+        <p>In a journal backed up to iCloud, the Trash syncs. What you delete, restore, or delete for good on one Mac, your other Macs do too.</p>
+        <p>Each Mac keeps deleted items for as long as its Settings › General › Keep deleted items says. When one Mac empties something from its Trash, it’s gone from your other Macs, too.</p>
+      </div>
+    </div>
+
+    <div class="topic">
+      <h2 id="delete-a-journal">Delete a journal</h2>
+      <div class="topic__text">
+        <p>Choose File › Manage Journals…, then Delete… from the journal’s ⋮ menu. A journal backed up to iCloud offers two choices:</p>
+        <ul>
+          <li><strong>Remove from This Mac</strong> backs it up to iCloud, then removes it from this Mac only. It stays on your other Macs. To bring it back, choose File › Open Journal… and find it under In iCloud.</li>
+          <li><strong>Delete from All Devices</strong> deletes it from this Mac, from iCloud, and from your other Macs, with any changes they haven’t backed up yet. It’s gone for good, and can’t be restored.</li>
+        </ul>
+        <p>A journal that’s only on this Mac is deleted for good.</p>
+      </div>
+    </div>
+
+    <div class="topic">
+      <h2 id="export-a-journal">Export a journal</h2>
+      <div class="topic__text">
+        <p>Choose File › Export…, or Export… from a journal’s ⋮ menu in Manage Journals. Puli writes a folder of Markdown files any app can read, with your pictures and PDFs. What’s in the Trash goes in a Trash folder of its own.</p>
+        <p>Exported notes are plain text, not encrypted. Anyone with the folder can read them, so keep it somewhere safe, or delete it when you’re done.</p>
       </div>
     </div>
 
